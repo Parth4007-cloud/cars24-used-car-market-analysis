@@ -1,0 +1,1231 @@
+Car_Name,Brand,City,Model_Year,Kilometers_Driven,Fuel_Type,Transmission,Price,Registration
+Maruti Swift LXI (O),Maruti,Delhi NCR,2017,"6,899",Petrol,Manual,3.64 lakh,DL-9C
+Maruti Wagon R 1.0 VXI,Maruti,Delhi NCR,2015,"67,539",Petrol,Manual,2.20 lakh,DL-2C
+Maruti Wagon R 1.0 VXI,Maruti,Delhi NCR,2018,"84,507",Petrol,Manual,2.67 lakh,UP-13
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2017,"49,977",Petrol,Manual,3.83 lakh,DL-14
+Maruti New Wagon-R VXI CNG 1.0,Maruti,Delhi NCR,2023,"31,337",CNG,Manual,5.33 lakh,HR-87
+Maruti Swift ZXi AMT,Maruti,Delhi NCR,2024,"62,904",Petrol,Auto,6.36 lakh,UP-13
+Maruti Vitara Brezza VDI (O),Maruti,Delhi NCR,2017,"76,228",Diesel,Manual,3.77 lakh,HR-52
+Maruti Alto STD (O),Maruti,Delhi NCR,2022,"44,413",Petrol,Manual,2.66 lakh,HR-24
+Maruti Baleno SIGMA PETROL 1.2,Maruti,Delhi NCR,2019,"47,930",Petrol,Manual,3.75 lakh,DL-3C
+Maruti Swift Dzire VXI,Maruti,Delhi NCR,2015,"1,05,981",CNG,Manual,2.85 lakh,UP-25
+Maruti New Wagon-R ZXI 1.2,Maruti,Delhi NCR,2025,"21,120",Petrol,Manual,5.35 lakh,UP-17
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2016,"59,563",Petrol,Manual,3.38 lakh,UP-16
+Maruti Swift VXI AMT,Maruti,Delhi NCR,2020,"1,00,188",Petrol,Auto,4.58 lakh,DL-9C
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2016,"58,564",Petrol,Manual,3.42 lakh,DL-5C
+Maruti Alto LXI,Maruti,Delhi NCR,2020,"48,543",Petrol,Manual,2.77 lakh,UP-85
+Maruti Baleno ALPHA 1.2 AGS,Maruti,Delhi NCR,2025,"2,327",Petrol,Auto,8.48 lakh,HR-26
+Maruti Eeco 7 STR STD 1.2,Maruti,Delhi NCR,2024,"68,727",Petrol,Manual,4.33 lakh,UP-38
+Maruti Alto VXI,Maruti,Delhi NCR,2020,"48,642",Petrol,Manual,2.79 lakh,HR-26
+Maruti Swift LXI,Maruti,Delhi NCR,2024,"30,258",Petrol,Manual,5.08 lakh,DL-4C
+Maruti Wagon R 1.0 LXI CNG,Maruti,Delhi NCR,2017,"1,06,827",CNG,Manual,2.42 lakh,HR-10
+Hyundai Creta S (O) 1.5 PETROL,Hyundai,Delhi NCR,2024,"48,934",Petrol,Manual,10.95 lakh,HR-26
+Hyundai Verna SX(O) 1.5 MPI IVT,Hyundai,Delhi NCR,2023,"85,455",Petrol,Auto,8.80 lakh,HR-12
+Hyundai AURA S 1.2 CNG,Hyundai,Delhi NCR,2021,"1,16,235",CNG,Manual,4.90 lakh,HR-12
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2017,"49,994",Petrol,Manual,4.89 lakh,UP-15
+Hyundai Creta EX 1.5 DIESEL,Hyundai,Delhi NCR,2023,"35,089",Diesel,Manual,9.63 lakh,DL-11
+Hyundai Creta SX (O) 1.6 PETROL,Hyundai,Delhi NCR,2018,"21,710",Petrol,Manual,6.71 lakh,UP-16
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2018,"64,662",Petrol,Manual,5.67 lakh,DL-8C
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Delhi NCR,2016,"64,988",Petrol,Manual,3.44 lakh,DL-2C
+Hyundai Creta SX PLUS 1.6 DIESEL DUAL TONE,Hyundai,Delhi NCR,2016,"90,922",Diesel,Manual,5.59 lakh,UP-16
+Hyundai Creta E PLUS 1.4 DIESEL,Hyundai,Delhi NCR,2019,"68,609",Diesel,Manual,6.42 lakh,UP-15
+Hyundai Elite i20 ASTA 1.2,Hyundai,Delhi NCR,2015,"51,732",Petrol,Manual,3.35 lakh,DL-8C
+Hyundai AURA S 1.2 CNG,Hyundai,Delhi NCR,2024,"69,437",CNG,Manual,5.88 lakh,HR-36
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Delhi NCR,2015,"82,479",Petrol,Manual,4.25 lakh,DL-11
+Hyundai Eon SPORTZ,Hyundai,Delhi NCR,2013,"79,912",CNG,Manual,1.51 lakh,HR-19
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Delhi NCR,2016,"50,201",Petrol,Manual,4.94 lakh,HR-12
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Delhi NCR,2019,"66,856",Petrol,Manual,3.60 lakh,DL-8C
+Hyundai Creta SX 1.6 PETROL,Hyundai,Delhi NCR,2019,"31,916",Petrol,Manual,6.09 lakh,DL-9C
+Hyundai Elite i20 ASTA (O) CVT,Hyundai,Delhi NCR,2019,"30,339",Petrol,Auto,5.70 lakh,DL-12
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2017,"51,245",Petrol,Manual,6.08 lakh,UP-16
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Delhi NCR,2016,"89,973",Petrol,Manual,2.98 lakh,UP-16
+Tata Tiago XZA PLUS PETROL,Tata,Delhi NCR,2022,"45,860",Petrol,Auto,5.01 lakh,UP-15
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,"46,796",Petrol,Manual,3.82 lakh,HR-10
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2019,"73,052",Petrol,Manual,3.03 lakh,UP-70
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,"37,458",Petrol,Manual,4.21 lakh,DL-9C
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,"58,843",Petrol,Manual,2.53 lakh,UP-85
+Tata NEXON XZ PLUS PETROL,Tata,Delhi NCR,2020,"46,138",Petrol,Manual,5.11 lakh,HR-06
+Tata TIGOR XZ PLUS PETROL,Tata,Delhi NCR,2022,"19,959",Petrol,Manual,5.10 lakh,UK-14
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Delhi NCR,2021,"72,043",CNG,Auto,6.58 lakh,DL-12
+Tata Tiago XZ PETROL,Tata,Delhi NCR,2020,"1,16,279",CNG,Manual,3.41 lakh,UP-14
+Tata Tiago XT (O) PETROL,Tata,Delhi NCR,2023,"23,630",CNG,Manual,4.99 lakh,HR-87
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,"1,14,467",Petrol,Manual,2.03 lakh,HR-26
+Tata NEXON XM PETROL,Tata,Delhi NCR,2022,"68,426",Petrol,Manual,4.70 lakh,HR-10
+Tata NEXON Fearless Plus PS 1.2 iCNG,Tata,Delhi NCR,2024,"40,745",CNG,Manual,10.07 lakh,DL-14
+Tata NEXON XZ PLUS PETROL DARK EDITION,Tata,Delhi NCR,2022,"1,14,589",Petrol,Manual,5.47 lakh,HR-60
+Tata Tiago XT CNG,Tata,Delhi NCR,2022,"64,693",CNG,Manual,4.43 lakh,UP-16
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,"21,570",Petrol,Manual,4.54 lakh,DL-11
+Tata NEXON XE PETROL,Tata,Delhi NCR,2023,"54,888",Petrol,Manual,5.82 lakh,UP-15
+Tata NEXON XE PETROL,Tata,Delhi NCR,2023,"41,535",Petrol,Manual,5.43 lakh,HR-79
+Tata Tiago XT PETROL,Tata,Delhi NCR,2017,"42,228",Petrol,Manual,3.01 lakh,DL-2C
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,"59,194",Petrol,Manual,2.44 lakh,DL-10
+KIA SONET HTX 1.5,KIA,Delhi NCR,2022,"46,354",Diesel,Manual,7.81 lakh,DL-10
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Delhi NCR,2022,"35,299",Petrol,Manual,8.88 lakh,HR-26
+KIA SONET HTK (O) 1.5 Diesel MT,KIA,Delhi NCR,2025,"30,407",Diesel,Manual,8.67 lakh,HR-76
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Delhi NCR,2024,"13,435",Petrol,Manual,7.80 lakh,UP-16
+KIA SONET HTK 1.2,KIA,Delhi NCR,2022,"35,525",Petrol,Manual,6.41 lakh,HR-98
+KIA SONET HTK PLUS 1.2 PETROL MT,KIA,Delhi NCR,2024,"44,277",Petrol,Manual,7.04 lakh,UP-14
+KIA SONET HTK 1.2,KIA,Delhi NCR,2021,"1,03,100",Petrol,Manual,4.60 lakh,HR-10
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Delhi NCR,2022,"72,169",Diesel,Manual,10.01 lakh,DL-4C
+KIA CARENS LUXURY PLUS 1.5 DIESEL 6 STR,KIA,Delhi NCR,2022,"88,918",Diesel,Manual,8.98 lakh,HR-14
+KIA SONET HTK PLUS 1.2,KIA,Delhi NCR,2023,"60,266",Petrol,Manual,6.95 lakh,UP-14
+KIA CARENS LUXURY PLUS 1.5 TURBO PETROL DCT 6 STR,KIA,Delhi NCR,2023,"43,794",Petrol,Auto,12.81 lakh,UP-16
+KIA SONET HTK PLUS 1.0 IMT,KIA,Delhi NCR,2021,"53,704",Petrol,Manual,4.91 lakh,HR-16
+KIA Carens Clavis HTE (O) 1.5 Diesel MT,KIA,Delhi NCR,2025,"38,826",Diesel,Manual,12.55 lakh,UP-15
+KIA CARENS PRESTIGE 1.5 DIESEL IMT 7 STR,KIA,Delhi NCR,2023,"1,05,080",Diesel,Manual,8.00 lakh,HR-30
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Delhi NCR,2024,"22,271",Petrol,Manual,7.71 lakh,UP-16
+KIA CARENS Premium 1.5 Diesel MT 7 STR,KIA,Delhi NCR,2024,"25,413",Diesel,Manual,10.00 lakh,HR-10
+KIA SONET HTK PLUS 1.0 DCT,KIA,Delhi NCR,2020,"90,160",Petrol,Auto,4.82 lakh,DL-14
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Delhi NCR,2023,"69,015",Diesel,Manual,10.06 lakh,UP-16
+KIA SONET HTK PLUS 1.0 DCT,KIA,Delhi NCR,2020,"56,477",Petrol,Auto,5.45 lakh,DL-14
+KIA SONET HTK 1.2 PETROL MT,KIA,Delhi NCR,2023,"67,207",Petrol,Manual,6.41 lakh,DL-3C
+Mahindra Thar LX HT PETROL 4WD MT,Mahindra,Delhi NCR,2023,"11,129",Petrol,Manual,11.38 lakh,DL-7C
+Mahindra BOLERO NEO N 8,Mahindra,Delhi NCR,2022,"61,400",Diesel,Manual,6.67 lakh,DL-8C
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Delhi NCR,2022,"56,203",Diesel,Manual,10.92 lakh,UP-51
+Mahindra SCORPIO-N Z4 DIESEL MT 2WD 7 STR,Mahindra,Delhi NCR,2024,"48,025",Diesel,Manual,13.37 lakh,HR-87
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Delhi NCR,2022,"60,351",Petrol,Auto,5.71 lakh,HR-98
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Delhi NCR,2022,"39,571",Petrol,Manual,6.41 lakh,HR-50
+Mahindra Thar LX  P 4WD AT CONVERTIBLE,Mahindra,Delhi NCR,2023,"64,223",Petrol,Auto,9.72 lakh,DL-2C
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Delhi NCR,2019,"89,359",Petrol,Manual,4.93 lakh,HR-35
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Delhi NCR,2022,"29,494",Petrol,Auto,9.13 lakh,UP-14
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Delhi NCR,2019,"47,910",Petrol,Manual,2.72 lakh,UP-85
+Mahindra Thar LX P 2WD AT HT,Mahindra,Delhi NCR,2023,"57,747",Petrol,Auto,10.35 lakh,HR-26
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Delhi NCR,2024,"32,736",Petrol,Auto,14.01 lakh,DL-10
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Delhi NCR,2022,"89,398",Petrol,Manual,11.20 lakh,UP-14
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Delhi NCR,2023,"65,021",Diesel,Auto,16.55 lakh,DL-12
+Mahindra XUV700 AX 7 P MT 7 STR,Mahindra,Delhi NCR,2023,"60,805",Petrol,Manual,12.06 lakh,HR-98
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Delhi NCR,2025,"28,770",Petrol,Auto,18.55 lakh,HR-29
+Mahindra XUV700 AX 5 P AT 5 STR,Mahindra,Delhi NCR,2022,"75,708",Petrol,Auto,10.90 lakh,DL-12
+Mahindra XUV700 AX 7 P MT 7 STR,Mahindra,Delhi NCR,2021,"96,170",Petrol,Manual,11.95 lakh,DL-8C
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Delhi NCR,2023,"77,791",Petrol,Auto,14.49 lakh,HR-05
+Mahindra XUV700 AX 7 LUXURY D MT 7 STR,Mahindra,Delhi NCR,2023,"64,379",Diesel,Manual,14.60 lakh,UP-15
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Delhi NCR,2019,"1,15,897",Petrol,Auto,3.94 lakh,DL-3C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,"49,987",Petrol,Manual,3.68 lakh,DL-10
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2023,"38,474",Petrol,Manual,5.73 lakh,UP-20
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2024,"21,642",Petrol,Manual,6.67 lakh,HR-26
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2018,"56,773",Petrol,Manual,3.51 lakh,DL-8C
+Honda Amaze 1.5L I-DTEC V CVT,Honda,Delhi NCR,2019,"97,178",Diesel,Auto,4.56 lakh,HR-02
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,"21,101",Petrol,Manual,3.40 lakh,DL-2C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,"28,301",Petrol,Manual,3.37 lakh,DL-1C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2015,"52,179",Petrol,Manual,2.25 lakh,DL-3C
+Honda Jazz 1.2L I-VTEC ZX CVT,Honda,Delhi NCR,2021,"93,161",Petrol,Auto,5.55 lakh,DL-11
+Honda Amaze 1.2L I-VTEC SX,Honda,Delhi NCR,2017,"64,759",Petrol,Manual,3.19 lakh,UP-14
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2015,"72,255",Petrol,Manual,2.59 lakh,UP-45
+Honda Jazz 1.2L I-VTEC V AT,Honda,Delhi NCR,2015,"1,12,041",Petrol,Auto,2.63 lakh,DL-4C
+Honda Brio S MT,Honda,Delhi NCR,2014,"47,372",Petrol,Manual,2.00 lakh,HR-51
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2015,"89,285",Petrol,Manual,2.15 lakh,DL-4C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2023,"27,533",Petrol,Manual,5.62 lakh,HR-26
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,"85,497",Petrol,Manual,2.68 lakh,DL-2C
+Honda City 1.5L I-VTEC ZX,Honda,Delhi NCR,2023,"40,622",Petrol,Manual,9.75 lakh,HR-26
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Delhi NCR,2017,"72,186",Petrol,Manual,3.03 lakh,HR-26
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2019,"63,428",Petrol,Manual,4.25 lakh,HR-12
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Delhi NCR,2022,"23,818",Petrol,Auto,8.72 lakh,HR-70
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Delhi NCR,2019,"88,475",Petrol,Manual,3.59 lakh,DL-10
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Delhi NCR,2023,"47,301",Petrol,Auto,10.54 lakh,UP-16
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Delhi NCR,2018,"74,871",Petrol,Manual,4.26 lakh,DL-10
+Volkswagen TAIGUN GT Line 1.0L TSI MT,Volkswagen,Delhi NCR,2024,"17,475",Petrol,Manual,9.20 lakh,HR-06
+Volkswagen Ameo TRENDLINE 1.0L,Volkswagen,Delhi NCR,2018,"77,791",Petrol,Manual,3.53 lakh,HR-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2014,"29,643",Petrol,Manual,2.97 lakh,HR-26
+Volkswagen Polo HIGHLINE PLUS 1.0,Volkswagen,Delhi NCR,2020,"1,15,313",Petrol,Manual,3.51 lakh,UP-16
+Volkswagen Polo GT TSI AT,Volkswagen,Delhi NCR,2019,"75,578",Petrol,Auto,4.67 lakh,UP-16
+Volkswagen Polo COMFORTLINE 1.0L TSI,Volkswagen,Delhi NCR,2022,"55,460",Petrol,Manual,5.57 lakh,UP-16
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2015,"58,958",Petrol,Manual,2.68 lakh,DL-3C
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2017,"57,495",Petrol,Manual,2.99 lakh,DL-12
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2014,"91,146",Petrol,Manual,2.71 lakh,HR-26
+Volkswagen TIGUAN ELEGANCE 2.0 TSI DSG,Volkswagen,Delhi NCR,2022,"83,993",Petrol,Auto,15.68 lakh,UP-16
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2015,"60,629",Petrol,Manual,2.98 lakh,DL-3C
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2016,"88,007",Petrol,Manual,3.09 lakh,HR-29
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2015,"62,320",Petrol,Manual,2.92 lakh,DL-10
+Volkswagen VIRTUS TOPLINE TSI 1.0 MT,Volkswagen,Delhi NCR,2023,"33,790",Petrol,Manual,8.94 lakh,DL-14
+Volkswagen VIRTUS COMFORTLINE TSI 1.0 MT,Volkswagen,Delhi NCR,2022,"48,600",Petrol,Manual,7.20 lakh,DL-7C
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Delhi NCR,2023,"82,721",Petrol,Auto,10.64 lakh,DL-7C
+Renault Kwid RXT 1.0 AMT (O),Renault,Delhi NCR,2018,"16,694",Petrol,Auto,2.87 lakh,DL-8C
+Renault Kwid RXL 1.0,Renault,Delhi NCR,2023,"16,313",Petrol,Manual,3.06 lakh,UP-25
+Renault Kiger RXT MT,Renault,Delhi NCR,2021,"69,635",Petrol,Manual,3.36 lakh,HR-36
+Renault Kwid RXT 0.8,Renault,Delhi NCR,2017,"1,15,640",Petrol,Manual,1.87 lakh,UP-86
+Renault Kwid RXT 1.0 (O),Renault,Delhi NCR,2017,"27,537",Petrol,Manual,2.22 lakh,DL-8C
+Renault Kwid 1.0 MARVEL IRON MAN EDITION,Renault,Delhi NCR,2016,"92,517",Petrol,Manual,1.66 lakh,HR-29
+Renault Kiger RXT (O) MT,Renault,Delhi NCR,2022,"51,469",Petrol,Manual,4.03 lakh,HR-24
+Renault Kiger RXE MT,Renault,Delhi NCR,2022,"61,108",Petrol,Manual,3.78 lakh,HR-05
+Renault Kwid CLIMBER 1.0 AMT,Renault,Delhi NCR,2018,"42,104",Petrol,Auto,2.67 lakh,DL-3C
+Renault Kwid RXL,Renault,Delhi NCR,2018,"62,563",Petrol,Manual,2.11 lakh,HR-08
+Renault Kwid RXL,Renault,Delhi NCR,2017,"65,843",Petrol,Manual,2.03 lakh,HR-12
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Delhi NCR,2020,"55,545",Petrol,Auto,2.87 lakh,HR-10
+Renault Kwid CLIMBER MT 1.0,Renault,Delhi NCR,2024,"10,007",CNG,Manual,4.08 lakh,HR-12
+Renault Kwid RXL 1.0,Renault,Delhi NCR,2017,"43,517",Petrol,Manual,1.95 lakh,DL-8C
+Renault Kwid RXT 1.0 AMT,Renault,Delhi NCR,2022,"48,122",Petrol,Auto,3.11 lakh,DL-8C
+Renault Kiger RXL MT,Renault,Delhi NCR,2021,"88,684",Petrol,Manual,3.33 lakh,HR-32
+Renault Duster RXS CVT,Renault,Delhi NCR,2017,"91,558",Petrol,Auto,3.31 lakh,DL-3C
+Renault Kwid CLIMBER MT 1.0,Renault,Delhi NCR,2022,"86,066",Petrol,Manual,2.91 lakh,DL-7C
+Renault Kwid RXT 1.0,Renault,Delhi NCR,2016,"74,894",Petrol,Manual,1.79 lakh,UP-16
+Renault Kwid RXL,Renault,Delhi NCR,2020,"65,453",Petrol,Manual,2.41 lakh,UP-27
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2014,"94,000",CNG,Manual,1.96 lakh,UP-78
+Maruti Vitara Brezza ZDI,Maruti,Kanpur,2019,"1,95,906",Diesel,Manual,5.77 lakh,UP-32
+Maruti Vitara Brezza ZDI,Maruti,Kanpur,2016,"1,31,661",Diesel,Manual,4.65 lakh,UP-32
+Maruti Swift Dzire VXI,Maruti,Kanpur,2013,"83,267",Petrol,Manual,2.00 lakh,UP-78
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2011,"84,205",CNG,Manual,1.20 lakh,UP-78
+Maruti Wagon R 1.0 LXI,Maruti,Kanpur,2013,"1,04,739",CNG,Manual,1.75 lakh,UP-78
+Maruti Alto K10 VXI (O) AMT,Maruti,Kanpur,2017,"54,251",Petrol,Auto,2.25 lakh,UP-78
+Maruti Omni 5 STR,Maruti,Kanpur,2016,"1,03,300",Petrol,Manual,0.80 lakh,UP-78
+Maruti Baleno DELTA PETROL 1.2,Maruti,Kanpur,2017,"49,590",Petrol,Manual,3.75 lakh,UP-78
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2013,"34,374",Petrol,Manual,2.03 lakh,UP-78
+Maruti Ciaz VXI+,Maruti,Kanpur,2016,"43,571",Petrol,Manual,4.28 lakh,UP-78
+Maruti Wagon R 1.0 LXI ABS,Maruti,Kanpur,2018,"48,673",Petrol,Manual,2.61 lakh,UP-78
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2013,"20,397",CNG,Manual,1.85 lakh,HR-26
+Maruti Wagon R 1.0 LXI,Maruti,Kanpur,2014,"13,097",Petrol,Manual,2.00 lakh,UP-78
+Maruti Eeco 7 STR,Maruti,Kanpur,2020,"72,055",CNG,Manual,2.70 lakh,UP-84
+Maruti New Wagon-R LXI CNG 1.0,Maruti,Kanpur,2019,"1,18,067",CNG,Manual,3.55 lakh,UP-78
+Maruti Swift VXI,Maruti,Kanpur,2019,"16,263",Petrol,Manual,4.00 lakh,UP-32
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2018,"1,02,668",CNG,Manual,2.68 lakh,UP-78
+Maruti Swift VDI,Maruti,Kanpur,2015,"2,19,685",Diesel,Manual,2.65 lakh,UP-78
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2013,"1,03,503",Petrol,Manual,1.74 lakh,UP-78
+Hyundai Elite i20 ASTA 1.2,Hyundai,Kanpur,2016,"21,651",Petrol,Manual,4.20 lakh,UP-78
+Hyundai Verna SX 1.5 VTVT,Hyundai,Kanpur,2022,"41,814",Petrol,Manual,8.94 lakh,UP-78
+Hyundai VENUE SX 1.0 TURBO,Hyundai,Kanpur,2019,"65,094",Petrol,Manual,5.30 lakh,UP-78
+Hyundai Creta SX (O) AT 1.5 DIESEL,Hyundai,Kanpur,2022,"95,000",Diesel,Auto,11.15 lakh,UP-78
+Hyundai Verna SX 1.5 l MPI,Hyundai,Kanpur,2023,"51,096",Petrol,Manual,9.69 lakh,UP-78
+Hyundai AURA SX 1.2 CNG,Hyundai,Kanpur,2023,"89,170",CNG,Manual,6.75 lakh,
+Hyundai i20 SPORTZ 1.2,Hyundai,Kanpur,2011,"1,12,873",Petrol,Manual,1.75 lakh,KA-51
+Hyundai Elite i20 MAGNA PLUS 1.2,Hyundai,Kanpur,2019,"53,000",Petrol,Manual,4.40 lakh,UP-78
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Kanpur,2023,"6,436",Petrol,Manual,7.20 lakh,UP-78
+Hyundai i20 SPORTZ 1.2,Hyundai,Kanpur,2011,"1,35,675",Petrol,Manual,1.05 lakh,UP-42
+Hyundai Verna 1.6 CRDI SX (O),Hyundai,Kanpur,2015,"91,365",Diesel,Manual,3.45 lakh,UP-78
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Kanpur,2015,"57,803",Petrol,Manual,2.57 lakh,UP-78
+Hyundai i10 SPORTZ 1.2,Hyundai,Kanpur,2013,"85,302",Petrol,Manual,1.38 lakh,UP-78
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Kanpur,2013,"70,282",CNG,Manual,1.97 lakh,UP-78
+Hyundai AURA SX PLUS 1.2 AMT CRDI,Hyundai,Kanpur,2020,"80,172",Diesel,Auto,6.20 lakh,UP-77
+Hyundai Grand i10 ASTA 1.1 CRDI,Hyundai,Kanpur,2015,"86,024",Diesel,Manual,1.98 lakh,UP-32
+Hyundai Creta E 1.5 DIESEL,Hyundai,Kanpur,2022,"81,564",Diesel,Manual,8.50 lakh,UP-78
+Hyundai Creta SX 1.6 PETROL,Hyundai,Kanpur,2019,"78,775",Petrol,Manual,7.50 lakh,MH-12
+Hyundai New Elantra 1.8 SX MT VTVT,Hyundai,Kanpur,2012,"1,38,332",Petrol,Manual,2.90 lakh,UP-78
+Hyundai Verna FLUIDIC 4S 1.6 VTVT S,Hyundai,Kanpur,2015,"48,831",Petrol,Manual,3.54 lakh,UP-78
+Tata NEXON EV XZ PLUS LUX,Tata,Kanpur,2021,"51,716",Electric,Auto,10.57 lakh,UP-78
+Tata NEXON XZ PLUS DIESEL SUNROOF,Tata,Kanpur,2023,"54,424",Diesel,Manual,9.30 lakh,UP-78
+Tata TIGOR XZ PLUS CNG,Tata,Kanpur,2022,"79,275",CNG,Manual,4.70 lakh,UP-78
+Tata Safari Storme 2.2 EX 4X2,Tata,Kanpur,2017,"1,84,358",Diesel,Manual,4.54 lakh,UP-90
+Tata ALTROZ XE PETROL,Tata,Kanpur,2023,"45,818",Petrol,Manual,4.20 lakh,UP-35
+Tata PUNCH ACCOMPLISHED MT,Tata,Kanpur,2023,"58,321",Petrol,Manual,5.22 lakh,UP-14
+Tata Tiago XZ PLUS CNG,Tata,Kanpur,2022,"72,784",CNG,Manual,4.20 lakh,UP-78
+Tata NEXON XZ PLUS DIESEL,Tata,Kanpur,2022,"1,18,009",Diesel,Manual,6.75 lakh,UP-78
+Tata Tiago XT PETROL,Tata,Kanpur,2018,"57,921",Petrol,Manual,2.63 lakh,UP-78
+Tata ALTROZ XT DIESEL,Tata,Kanpur,2021,"42,603",Diesel,Manual,5.67 lakh,UP-78
+Tata Tiago XM DIESEL,Tata,Kanpur,2017,"2,00,311",Diesel,Manual,1.83 lakh,UP-35
+Tata Curvv Pure Plus S 1.5 Diesel 6MT,Tata,Kanpur,2025,"29,020",Diesel,Manual,10.70 lakh,UP-78
+Tata NEXON XE PETROL,Tata,Kanpur,2021,"91,813",Petrol,Manual,4.72 lakh,UP-32
+Tata Harrier XZA PLUS 2.0L DARK EDITION,Tata,Kanpur,2021,"1,46,049",Diesel,Auto,13.90 lakh,UP-78
+Tata Safari Storme 2.2 VX 4X2,Tata,Kanpur,2014,"1,66,839",Diesel,Manual,3.00 lakh,UP-14
+Tata Zest XM 90PS DIESEL,Tata,Kanpur,2015,"93,040",Diesel,Manual,1.83 lakh,UP-78
+Tata NEXON XMA PLUS SUNROOF DIESEL,Tata,Kanpur,2022,"1,26,913",Diesel,Auto,8.25 lakh,UP-77
+Tata TIGOR XE PETROL,Tata,Kanpur,2022,"15,957",Petrol,Manual,4.15 lakh,UP-78
+Tata ALTROZ XZ DIESEL,Tata,Kanpur,2020,"51,405",Diesel,Manual,5.00 lakh,WB-08
+Tata PUNCH Adventure 5 Speed MT,Tata,Kanpur,2026,"13,008",Petrol,Manual,7.20 lakh,UP-78
+KIA SONET HTK PLUS 1.0 IMT,KIA,Kanpur,2020,"56,736",Petrol,Manual,6.15 lakh,UP-78
+KIA SELTOS X LINE 1.5 TURBO PETROL DCT,KIA,Kanpur,2023,"43,636",Petrol,Auto,19.00 lakh,JH-01
+KIA SELTOS HTX 1.5 DIESEL,KIA,Kanpur,2021,"63,486",Diesel,Manual,9.50 lakh,UP-78
+KIA SELTOS HTX PLUS 1.5 IMT DIESEL,KIA,Kanpur,2023,"39,418",Diesel,Manual,12.45 lakh,UP-78
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Kanpur,2022,"49,504",Diesel,Manual,11.85 lakh,UP-78
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Kanpur,2023,"44,842",Diesel,Auto,17.40 lakh,UP-78
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Kanpur,2020,"1,04,131",Diesel,Manual,8.47 lakh,UP-78
+Mahindra SCORPIO-N Z8 S Diesel MT 2WD 7 STR,Mahindra,Kanpur,2025,"51,195",Diesel,Manual,17.83 lakh,UP-78
+Mahindra KUV 100 NXT K2 P 6 STR,Mahindra,Kanpur,2018,"66,680",Petrol,Manual,2.14 lakh,UP-78
+Mahindra XUV500 W10,Mahindra,Kanpur,2015,"2,02,998",Diesel,Manual,3.70 lakh,UP-78
+Mahindra Quanto C2,Mahindra,Kanpur,2013,"1,00,122",Diesel,Manual,1.21 lakh,UP-91
+Mahindra Thar LX P 2WD AT HT,Mahindra,Kanpur,2023,"11,979",Petrol,Auto,8.73 lakh,UP-78
+Mahindra BOLERO NEO N10 R,Mahindra,Kanpur,2023,"1,22,344",Diesel,Manual,9.00 lakh,UP-78
+Mahindra XUV500 W6,Mahindra,Kanpur,2013,"1,09,990",Diesel,Manual,2.02 lakh,UP-78
+Mahindra XUV500 W11,Mahindra,Kanpur,2020,"1,12,859",Diesel,Manual,8.86 lakh,UP-32
+Mahindra XUV300 W4 1.5 DIESEL,Mahindra,Kanpur,2021,"1,04,597",Diesel,Manual,6.06 lakh,UP-32
+Mahindra XUV300 W6 1.5 Sunroof Diesel,Mahindra,Kanpur,2023,"1,04,745",Diesel,Manual,8.00 lakh,UP-78
+Mahindra BOLERO NEO N 8,Mahindra,Kanpur,2023,"1,08,988",Diesel,Manual,7.50 lakh,UP-78
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Kanpur,2021,"81,291",Diesel,Manual,8.00 lakh,UP-78
+Mahindra XUV700 AX 5 D MT 7 STR,Mahindra,Kanpur,2023,"1,10,281",Diesel,Manual,13.00 lakh,UP-78
+Mahindra XUV500 W6,Mahindra,Kanpur,2017,"1,25,448",Diesel,Manual,4.80 lakh,UP-71
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Kanpur,2023,"84,993",Diesel,Auto,18.57 lakh,UP-78
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Kanpur,2023,"91,758",Diesel,Manual,9.50 lakh,UP-78
+Mahindra MARAZZO M 6 + 8 STR,Mahindra,Kanpur,2020,"97,345",Diesel,Manual,8.00 lakh,UP-78
+Mahindra MARAZZO M8 7 STR,Mahindra,Kanpur,2018,"90,249",Diesel,Manual,5.10 lakh,UP-78
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Kanpur,2022,"76,288",Petrol,Manual,12.50 lakh,UP-78
+Mahindra Scorpio SLE,Mahindra,Kanpur,2013,"2,32,586",Diesel,Manual,2.24 lakh,UP-32
+Honda Amaze 1.5L I-DTEC E OPT,Honda,Kanpur,2017,"2,01,896",Diesel,Manual,2.00 lakh,UP-78
+Honda Amaze 1.5L I-DTEC S,Honda,Kanpur,2016,"1,46,016",Diesel,Manual,2.61 lakh,UP-78
+Honda Amaze 1.2L I-VTEC S,Honda,Kanpur,2015,"48,330",Petrol,Manual,2.04 lakh,UP-78
+Honda Amaze 1.5L I-DTEC SX,Honda,Kanpur,2016,"89,234",Diesel,Manual,2.55 lakh,UP-78
+Honda City 1.5L I-VTEC VX CVT,Honda,Kanpur,2016,"84,343",Petrol,Auto,4.41 lakh,UP-78
+Honda Brio E MT,Honda,Kanpur,2012,"1,04,892",Petrol,Manual,1.28 lakh,UP-78
+Honda Jazz 1.2L I-VTEC SV,Honda,Kanpur,2017,"33,336",Petrol,Manual,2.25 lakh,UP-78
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Kanpur,2018,"1,11,287",CNG,Manual,3.00 lakh,UP-78
+Honda City 1.5L I-VTEC V MT,Honda,Kanpur,2012,"70,565",CNG,Manual,1.90 lakh,DL-13
+Honda City 1.5L I-DTEC VX,Honda,Kanpur,2014,"1,40,607",Diesel,Manual,2.54 lakh,UP-78
+Honda Amaze 1.5L I-DTEC S,Honda,Kanpur,2014,"1,25,619",Diesel,Manual,1.66 lakh,UP-78
+Honda Amaze 1.2L I-VTEC S,Honda,Kanpur,2014,"93,521",Petrol,Manual,1.30 lakh,DL-4C
+Honda Brio S MT,Honda,Kanpur,2012,"1,34,497",CNG,Manual,1.20 lakh,UP-78
+Honda City 1.5L I-VTEC V MT,Honda,Kanpur,2017,"64,012",Petrol,Manual,5.12 lakh,UP-78
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Kanpur,2014,"1,58,273",Diesel,Manual,1.18 lakh,UP-84
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Kanpur,2018,"1,37,410",Diesel,Manual,4.20 lakh,UP-78
+Renault Kwid RXT 0.8,Renault,Kanpur,2016,"79,899",Petrol,Manual,1.56 lakh,UP-78
+Renault Kwid RXT 0.8,Renault,Kanpur,2016,"69,011",Petrol,Manual,1.73 lakh,UP-78
+Renault Kwid RXL,Renault,Kanpur,2018,"95,912",Petrol,Manual,1.60 lakh,UP-78
+Renault TRIBER RXT,Renault,Kanpur,2020,"86,988",Petrol,Manual,3.90 lakh,UP-78
+Renault TRIBER RXT,Renault,Kanpur,2020,"66,294",Petrol,Manual,2.60 lakh,HR-29
+Renault TRIBER RXL MT,Renault,Kanpur,2021,"75,000",CNG,Manual,4.70 lakh,UP-79
+Renault Scala RXZ DIESEL,Renault,Kanpur,2012,"79,162",Diesel,Manual,1.28 lakh,UP-78
+Maruti Swift ZXI,Maruti,Bangalore,2021,"27,016",Petrol,Manual,6.34 lakh,KA-05
+Maruti Ertiga VXI AT,Maruti,Bangalore,2017,"1,11,084",Petrol,Auto,6.12 lakh,KA-05
+Maruti Swift VXI,Maruti,Bangalore,2021,"89,783",Petrol,Manual,5.58 lakh,KA-22
+Maruti Swift VXI DECA LIMITED EDITION,Maruti,Bangalore,2016,"52,902",Petrol,Manual,4.71 lakh,KA-03
+Maruti Alto 800 VXI,Maruti,Bangalore,2018,"75,748",Petrol,Manual,2.69 lakh,KA-04
+Maruti Alto K10 VXI AMT,Maruti,Bangalore,2018,"25,841",Petrol,Auto,3.80 lakh,KA-04
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Bangalore,2021,"70,618",Petrol,Auto,6.60 lakh,KA-19
+Maruti Swift VXI,Maruti,Bangalore,2014,"1,22,403",Petrol,Manual,3.73 lakh,KA-14
+Maruti Celerio VXI AMT,Maruti,Bangalore,2014,"51,925",Petrol,Auto,3.49 lakh,KA-55
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Bangalore,2020,"52,514",Petrol,Manual,6.62 lakh,KA-04
+Maruti Vitara Brezza ZXI,Maruti,Bangalore,2021,"40,839",Petrol,Manual,7.82 lakh,KA-05
+Maruti IGNIS ALPHA 1.2,Maruti,Bangalore,2020,"58,657",Petrol,Manual,5.03 lakh,KA-17
+Maruti Swift LXI,Maruti,Bangalore,2021,"57,043",Petrol,Manual,5.18 lakh,KA-20
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Bangalore,2019,"1,36,231",Petrol,Auto,5.53 lakh,KA-05
+Maruti Baleno ZETA 1.2 AGS,Maruti,Bangalore,2025,"25,669",Petrol,Auto,8.25 lakh,KA-12
+Maruti Ertiga ZXI,Maruti,Bangalore,2017,"72,026",Petrol,Manual,6.90 lakh,KA-41
+Maruti Swift LXI,Maruti,Bangalore,2021,"97,374",Petrol,Manual,5.00 lakh,KA-09
+Maruti Swift ZXI PLUS AMT,Maruti,Bangalore,2020,"59,525",Petrol,Auto,6.72 lakh,KA-03
+Maruti Alto 800 LXI,Maruti,Bangalore,2016,"64,368",Petrol,Manual,2.52 lakh,KA-41
+Maruti Vitara Brezza VDI (O),Maruti,Bangalore,2017,"98,598",Diesel,Manual,5.52 lakh,KA-51
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Bangalore,2017,"50,311",Petrol,Manual,4.75 lakh,KA-20
+Hyundai Creta SX 1.6 PETROL,Hyundai,Bangalore,2018,"58,109",Petrol,Manual,7.28 lakh,OD-02
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Bangalore,2016,"50,170",Petrol,Manual,5.06 lakh,KA-20
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Bangalore,2018,"52,740",Petrol,Manual,4.76 lakh,KA-20
+Hyundai Verna 1.6 VTVT SX (O) AT,Hyundai,Bangalore,2018,"35,689",Petrol,Auto,7.48 lakh,KA-53
+Hyundai Creta SX 1.5 PETROL,Hyundai,Bangalore,2023,"63,911",Petrol,Manual,10.71 lakh,KA-22
+Hyundai Elite i20 SPORTZ PLUS 1.2,Hyundai,Bangalore,2020,"37,652",Petrol,Manual,6.80 lakh,KA-51
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Bangalore,2016,"59,381",Petrol,Auto,4.30 lakh,KA-02
+Hyundai Grand i10 ASTA (O) 1.2 KAPPA VTVT,Hyundai,Bangalore,2013,"74,374",Petrol,Manual,3.32 lakh,KA-53
+Hyundai GRAND I10 NIOS SPORTZ AMT 1.2 KAPPA VTVT,Hyundai,Bangalore,2021,"61,487",Petrol,Auto,5.89 lakh,KA-19
+Hyundai Grand i10 MAGNA U2 1.2 CRDI,Hyundai,Bangalore,2018,"1,27,597",Diesel,Manual,4.26 lakh,KA-19
+Hyundai Verna 1.6 VTVT SX (O) AT,Hyundai,Bangalore,2018,"75,578",Petrol,Auto,6.78 lakh,KA-53
+Hyundai Elite i20 ASTA 1.2,Hyundai,Bangalore,2017,"1,04,872",Petrol,Manual,5.28 lakh,KA-02
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Bangalore,2016,"58,255",Petrol,Manual,3.09 lakh,KA-11
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Bangalore,2017,"89,093",Petrol,Manual,5.63 lakh,KA-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Bangalore,2019,"34,986",Petrol,Manual,4.76 lakh,KA-19
+Hyundai Elite i20 MAGNA EXECUTIVE CVT,Hyundai,Bangalore,2018,"67,430",Petrol,Auto,5.33 lakh,KA-53
+Hyundai Elite i20 ASTA 1.2,Hyundai,Bangalore,2015,"56,658",Petrol,Manual,5.12 lakh,KA-19
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Bangalore,2014,"49,520",Petrol,Manual,4.38 lakh,KA-01
+Hyundai Verna 1.6 VTVT SX O,Hyundai,Bangalore,2018,"1,00,722",Petrol,Manual,7.10 lakh,KA-05
+Tata NEXON XZ PLUS LUX SUNROOF RED DARK PETROL,Tata,Bangalore,2023,"39,360",Petrol,Manual,9.69 lakh,KA-05
+Tata NEXON XZA PLUS (O) PETROL DARK EDITION,Tata,Bangalore,2021,"42,036",Petrol,Auto,7.91 lakh,KA-05
+Tata NEXON CREATIVE + 1.5 DIESEL,Tata,Bangalore,2024,"59,083",Diesel,Manual,10.74 lakh,KA-32
+Tata NEXON XZA PLUS PETROL,Tata,Bangalore,2020,"47,747",Petrol,Auto,7.16 lakh,KA-05
+Tata NEXON CREATIVE + 1.2 PETROL,Tata,Bangalore,2024,"1,07,276",Petrol,Manual,7.97 lakh,KA-16
+Tata NEXON XZA PLUS PETROL DUAL TONE,Tata,Bangalore,2019,"88,676",Petrol,Auto,6.35 lakh,KA-53
+Tata Harrier XZ PLUS 2.0L DUAL TONE,Tata,Bangalore,2021,"1,00,283",Diesel,Manual,11.90 lakh,KA-21
+Tata NEXON XMA PETROL,Tata,Bangalore,2019,"54,604",Petrol,Auto,5.67 lakh,KA-31
+Tata NEXON XMA SUNROOF PETROL,Tata,Bangalore,2023,"16,686",Petrol,Auto,7.77 lakh,KA-03
+Tata NEXON XZ PLUS PETROL,Tata,Bangalore,2021,"80,261",Petrol,Manual,6.72 lakh,KA-03
+Tata NEXON CREATIVE 1.5 DIESEL,Tata,Bangalore,2026,"3,578",Diesel,Manual,11.90 lakh,KA-37
+Tata NEXON XZA PLUS (PREMIUM) PETROL,Tata,Bangalore,2022,"31,147",Petrol,Auto,8.53 lakh,KA-04
+Tata NEXON XMA SUNROOF PETROL,Tata,Bangalore,2023,"41,146",Petrol,Auto,8.05 lakh,KA-02
+Tata NEXON XZ PLUS LUX SUNROOF DUAL TONE PETROL,Tata,Bangalore,2023,"43,727",Petrol,Manual,8.39 lakh,KA-09
+Tata PUNCH ADVENTURE MT,Tata,Bangalore,2023,"40,032",Petrol,Manual,6.42 lakh,KA-03
+Tata NEXON XZA PLUS PETROL,Tata,Bangalore,2021,"78,350",Petrol,Auto,7.62 lakh,KA-22
+Tata NEXON XZA PLUS (O) PETROL,Tata,Bangalore,2020,"44,410",Petrol,Auto,7.66 lakh,KA-05
+Tata NEXON FEARLESS + SUNROOF DUAL TONE 1.2 PETROL,Tata,Bangalore,2024,"36,733",Petrol,Manual,9.83 lakh,KA-09
+Tata Safari XT PLUS,Tata,Bangalore,2021,"89,286",Diesel,Manual,12.47 lakh,KA-17
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Bangalore,2023,"33,437",Petrol,Auto,9.11 lakh,KA-03
+KIA SONET GTX PLUS 1.5 AT,KIA,Bangalore,2022,"37,532",Diesel,Auto,10.99 lakh,KA-63
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Bangalore,2022,"23,176",Petrol,Manual,9.96 lakh,KA-03
+KIA SONET GTX PLUS 1.0 DCT,KIA,Bangalore,2022,"1,02,253",Petrol,Auto,7.31 lakh,KA-03
+KIA SELTOS HTX 1.5 PETROL,KIA,Bangalore,2020,"38,092",Petrol,Manual,9.87 lakh,KA-05
+KIA SELTOS GTK 1.4 PETROL,KIA,Bangalore,2020,"29,090",Petrol,Manual,8.97 lakh,KA-05
+KIA SYROS HTK (O) 1.5 Diesel 6MT,KIA,Bangalore,2025,"6,573",Diesel,Manual,10.06 lakh,KA-11
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2022,"28,220",Petrol,Auto,13.78 lakh,KA-03
+KIA SYROS HTX 1.0 Turbo 6MT,KIA,Bangalore,2025,"11,954",Petrol,Manual,10.06 lakh,KA-09
+KIA SELTOS HTX PLUS AT1.5 DIESEL,KIA,Bangalore,2020,"95,005",Diesel,Auto,10.12 lakh,KA-05
+KIA Carens Clavis HTE(O) 1.5 Petrol MT,KIA,Bangalore,2025,"49,676",Petrol,Manual,11.18 lakh,KA-15
+KIA SELTOS HTX PETROL 1.5,KIA,Bangalore,2022,"15,590",Petrol,Manual,11.07 lakh,KA-04
+KIA SELTOS GTX PLUS 1.4,KIA,Bangalore,2022,"18,989",Petrol,Manual,13.38 lakh,KA-05
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2021,"71,644",Petrol,Auto,10.62 lakh,KA-01
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2019,"65,608",Petrol,Auto,10.69 lakh,KA-19
+KIA SELTOS HTX PETROL 1.5,KIA,Bangalore,2023,"30,740",Petrol,Manual,11.86 lakh,KA-51
+KIA SELTOS HTK Plus 1.5 Diesel MT,KIA,Bangalore,2024,"47,373",Diesel,Manual,12.70 lakh,KA-04
+KIA SELTOS GTX PLUS AT 1.5 DIESEL,KIA,Bangalore,2019,"78,934",Diesel,Auto,10.88 lakh,KA-41
+KIA CARENS PRESTIGE 1.5 PETROL 7 STR,KIA,Bangalore,2023,"59,741",CNG,Manual,9.64 lakh,KA-33
+KIA SONET GTX PLUS 1.0 DCT,KIA,Bangalore,2023,"27,498",Petrol,Auto,11.02 lakh,KA-03
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2020,"57,763",Petrol,Auto,10.33 lakh,KA-42
+Mahindra Bolero B6,Mahindra,Bangalore,2023,"59,490",Diesel,Manual,8.63 lakh,KA-32
+Mahindra TUV300 T8,Mahindra,Bangalore,2016,"67,452",Diesel,Manual,5.26 lakh,KA-03
+Mahindra XUV700 AX 5 P MT 5 STR,Mahindra,Bangalore,2023,"17,072",Petrol,Manual,17.06 lakh,KA-09
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,"1,00,919",Diesel,Manual,7.62 lakh,KA-01
+Mahindra XUV500 W10,Mahindra,Bangalore,2017,"79,497",Diesel,Manual,8.51 lakh,KA-04
+Mahindra XUV500 W8,Mahindra,Bangalore,2016,"83,836",Diesel,Manual,6.94 lakh,KA-51
+Mahindra XUV500 W7 AT,Mahindra,Bangalore,2018,"89,647",Diesel,Auto,8.49 lakh,KA-01
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Bangalore,2020,"92,952",Diesel,Manual,10.94 lakh,KA-02
+Mahindra XUV700 AX 7 LUXURY D MT 7 STR,Mahindra,Bangalore,2023,"77,025",Diesel,Manual,16.47 lakh,KA-34
+Mahindra XUV300 W6 1.5 DIESEL AMT,Mahindra,Bangalore,2021,"1,02,318",Diesel,Auto,6.39 lakh,KA-68
+Mahindra XUV500 W7,Mahindra,Bangalore,2021,"68,093",Diesel,Manual,11.08 lakh,KA-53
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,"98,864",Diesel,Manual,7.55 lakh,KA-03
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Bangalore,2024,"78,906",Diesel,Auto,19.05 lakh,KA-17
+Mahindra XUV500 W6,Mahindra,Bangalore,2016,"41,536",Diesel,Manual,8.07 lakh,KA-51
+Mahindra XUV500 W8 AWD,Mahindra,Bangalore,2015,"78,888",Diesel,Manual,7.38 lakh,KA-51
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,"94,720",Diesel,Manual,8.41 lakh,KA-50
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Bangalore,2022,"36,368",Petrol,Manual,7.71 lakh,KA-14
+Mahindra XUV500 W7 AT,Mahindra,Bangalore,2018,"67,470",Diesel,Auto,9.01 lakh,KA-19
+Mahindra XUV500 W6,Mahindra,Bangalore,2014,"1,17,371",Diesel,Manual,6.32 lakh,KA-22
+Mahindra XUV500 W7,Mahindra,Bangalore,2019,"84,532",Diesel,Manual,9.63 lakh,KA-05
+Honda Brio VX AT,Honda,Bangalore,2018,"1,11,399",Petrol,Auto,4.33 lakh,KA-19
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2015,"55,921",Petrol,Auto,4.94 lakh,KA-01
+Honda Brio S MT,Honda,Bangalore,2013,"78,549",Petrol,Manual,2.28 lakh,KA-55
+Honda City 1.5L I-VTEC VX,Honda,Bangalore,2014,"85,367",Petrol,Manual,4.56 lakh,KA-03
+Honda City 1.5L I-VTEC V MT,Honda,Bangalore,2018,"95,331",Petrol,Manual,5.61 lakh,KA-01
+Honda City 1.5L I-VTEC ZX,Honda,Bangalore,2022,"81,543",Petrol,Manual,9.73 lakh,KA-09
+Honda City 1.5L I-VTE V CVT,Honda,Bangalore,2023,"72,028",Petrol,Auto,9.47 lakh,KA-01
+Honda City 1.5L I-VTEC VX,Honda,Bangalore,2021,"67,172",Petrol,Manual,8.38 lakh,KA-09
+Honda Amaze 1.2L I-VTEC VX,Honda,Bangalore,2022,"25,741",Petrol,Manual,6.91 lakh,KA-22
+Honda City EHEV ZX,Honda,Bangalore,2023,"78,299",Hybrid,Auto,13.80 lakh,KA-19
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2017,"1,04,435",Petrol,Auto,6.29 lakh,KA-03
+Honda Jazz 1.2L I-VTEC SV,Honda,Bangalore,2017,"93,222",Petrol,Manual,4.01 lakh,KA-20
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2015,"75,828",Petrol,Auto,5.47 lakh,KA-03
+Honda City 1.5L I-VTEC ZX CVT,Honda,Bangalore,2018,"84,832",Petrol,Auto,7.35 lakh,KA-01
+Honda City 1.5L I-DTEC SV,Honda,Bangalore,2014,"92,563",Diesel,Manual,4.55 lakh,KA-03
+Honda City 1.5L I-VTEC ZX,Honda,Bangalore,2022,"38,844",Petrol,Manual,11.09 lakh,KA-05
+Honda City 1.5L I-VTEC V MT 5TH GEN,Honda,Bangalore,2022,"99,860",Petrol,Manual,7.56 lakh,KA-14
+Honda City 1.5L I-VTEC ZX CVT,Honda,Bangalore,2021,"37,025",Petrol,Auto,9.69 lakh,KA-53
+Honda City 1.5L I-DTEC V,Honda,Bangalore,2019,"1,16,177",Diesel,Manual,6.89 lakh,KA-53
+Honda City 1.5L I-VTE V CVT,Honda,Bangalore,2021,"39,390",Petrol,Auto,9.41 lakh,KA-01
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Bangalore,2018,"56,903",Petrol,Manual,5.43 lakh,KA-32
+Volkswagen Polo TRENDLINE 1.0L,Volkswagen,Bangalore,2019,"1,01,069",Petrol,Manual,3.69 lakh,KA-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2014,"93,066",Petrol,Manual,4.05 lakh,KA-05
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2017,"43,832",Petrol,Manual,4.96 lakh,KA-04
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Bangalore,2016,"5,134",Diesel,Manual,4.28 lakh,KA-05
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Bangalore,2015,"68,601",Diesel,Manual,4.58 lakh,KA-04
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Bangalore,2015,"49,543",Petrol,Manual,4.42 lakh,KA-03
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Bangalore,2014,"1,14,701",Petrol,Manual,3.65 lakh,KA-53
+Volkswagen Polo HIGHLINE DIESEL,Volkswagen,Bangalore,2013,"1,29,799",Diesel,Manual,3.52 lakh,KA-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2014,"78,540",Petrol,Manual,4.32 lakh,KA-04
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Bangalore,2017,"1,12,349",Petrol,Auto,5.73 lakh,KA-19
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Bangalore,2023,"1,01,891",Petrol,Auto,10.79 lakh,KA-17
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2016,"1,07,461",Petrol,Manual,5.24 lakh,KA-03
+Volkswagen Polo COMFORTLINE 1.5L,Volkswagen,Bangalore,2014,"1,13,933",Diesel,Manual,3.38 lakh,KA-09
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Bangalore,2019,"1,31,150",Diesel,Manual,5.33 lakh,KA-13
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Bangalore,2022,"1,19,350",Petrol,Auto,11.69 lakh,KA-26
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Bangalore,2022,"77,330",Petrol,Auto,12.29 lakh,KA-09
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Bangalore,2021,"46,675",Petrol,Auto,10.33 lakh,KA-20
+Volkswagen TAIGUN COMFORTLINE 1.0 TSI MT,Volkswagen,Bangalore,2024,"33,603",Petrol,Manual,9.07 lakh,KA-19
+Volkswagen TIGUAN HIGHLINE TDI AT,Volkswagen,Bangalore,2018,"1,27,129",Diesel,Auto,12.16 lakh,KA-02
+Renault Kwid RXT 1.0,Renault,Bangalore,2023,"17,149",Petrol,Manual,4.48 lakh,KA-22
+Renault Kwid RXT 0.8,Renault,Bangalore,2022,"74,458",Petrol,Manual,3.15 lakh,KA-06
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,"30,092",Petrol,Manual,2.78 lakh,KA-53
+Renault Kwid CLIMBER 1.0 AMT,Renault,Bangalore,2019,"40,098",Petrol,Auto,3.20 lakh,KA-03
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,"1,02,564",Petrol,Manual,2.19 lakh,KA-20
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2022,"22,550",Petrol,Auto,4.02 lakh,KA-05
+Renault Kwid RXT 0.8 (O),Renault,Bangalore,2019,"65,629",Petrol,Manual,2.79 lakh,KA-49
+Renault Kwid RXT 0.8,Renault,Bangalore,2017,"60,933",Petrol,Manual,2.33 lakh,KA-03
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2018,"42,066",Petrol,Auto,3.05 lakh,KA-51
+Renault Kwid RXT 0.8 (O),Renault,Bangalore,2015,"55,173",Petrol,Manual,2.63 lakh,KA-36
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2022,"79,296",Petrol,Auto,3.70 lakh,KA-04
+Renault Kwid CLIMBER 1.0,Renault,Bangalore,2018,"39,820",Petrol,Manual,2.89 lakh,KA-50
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Bangalore,2020,"32,798",Petrol,Auto,4.19 lakh,KA-17
+Renault Kwid CLIMBER 1.0 (O),Renault,Bangalore,2019,"37,091",Petrol,Manual,3.54 lakh,KA-03
+Renault Kwid CLIMBER 1.0,Renault,Bangalore,2018,"69,962",Petrol,Manual,3.05 lakh,KA-05
+Renault Kwid RXT 1.0 AMT (O),Renault,Bangalore,2021,"38,198",Petrol,Auto,3.86 lakh,KA-20
+Renault Kwid CLIMBER 1.0 AMT,Renault,Bangalore,2019,"44,046",Petrol,Auto,3.17 lakh,KA-01
+Renault Kwid RXT 1.0 (O),Renault,Bangalore,2022,"86,517",Petrol,Manual,3.57 lakh,KA-19
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Bangalore,2020,"45,929",Petrol,Auto,3.71 lakh,KA-03
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,"42,421",Petrol,Manual,2.78 lakh,KA-19
+Maruti Ertiga VXI CNG,Maruti,Mumbai,2022,"45,591",CNG,Manual,9.40 lakh,MH-01
+Maruti Swift VDI,Maruti,Mumbai,2014,"85,921",Diesel,Manual,3.59 lakh,MH-49
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2017,"77,386",CNG,Manual,3.07 lakh,MH-05
+Maruti S Cross ALPHA 1.3,Maruti,Mumbai,2016,"80,774",Diesel,Manual,4.59 lakh,MH-03
+Maruti Swift VXI,Maruti,Mumbai,2016,"86,992",Petrol,Manual,3.10 lakh,MH-43
+Maruti Baleno DELTA PETROL 1.2,Maruti,Mumbai,2019,"56,484",Petrol,Manual,4.78 lakh,MH-04
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Mumbai,2018,"84,729",Petrol,Auto,4.44 lakh,MH-43
+Maruti Swift ZXI AMT,Maruti,Mumbai,2020,"70,332",Petrol,Auto,4.39 lakh,MH-06
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2017,"70,196",CNG,Manual,3.14 lakh,MH-04
+Maruti Ertiga VXI CNG,Maruti,Mumbai,2018,"63,061",CNG,Manual,5.49 lakh,MH-02
+Maruti Ertiga VXi (O),Maruti,Mumbai,2024,"17,786",Petrol,Manual,9.26 lakh,MH-04
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2018,"41,741",CNG,Manual,3.52 lakh,MH-47
+Maruti Ertiga VDI,Maruti,Mumbai,2014,"77,245",Diesel,Manual,5.68 lakh,MH-46
+Maruti Wagon R 1.0 VXI,Maruti,Mumbai,2018,"42,526",Petrol,Manual,3.38 lakh,MH-04
+Maruti Swift VDI,Maruti,Mumbai,2015,"1,24,350",Diesel,Manual,3.16 lakh,MH-43
+Maruti Swift LXI,Maruti,Mumbai,2016,"70,374",Petrol,Manual,3.32 lakh,MH-47
+Maruti Swift ZXI,Maruti,Mumbai,2015,"51,137",Petrol,Manual,3.52 lakh,MH-04
+Maruti Ertiga ZXI,Maruti,Mumbai,2014,"74,575",Petrol,Manual,4.40 lakh,MH-48
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2014,"67,833",CNG,Manual,2.19 lakh,MH-04
+Maruti Wagon R 1.0 VXI,Maruti,Mumbai,2015,"18,660",Petrol,Manual,2.35 lakh,MH-04
+Hyundai Creta SX AT 1.6 PETROL,Hyundai,Mumbai,2020,"31,625",Petrol,Auto,9.49 lakh,MH-03
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2015,"54,198",Petrol,Manual,3.56 lakh,MH-02
+Hyundai Creta SX (O) IVT 1.5 PETROL,Hyundai,Mumbai,2021,"48,346",Petrol,Auto,10.49 lakh,MH-04
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Mumbai,2017,"56,343",Petrol,Manual,4.34 lakh,MH-02
+Hyundai VENUE S 1.0 TURBO DCT,Hyundai,Mumbai,2021,"93,182",Petrol,Auto,5.71 lakh,MH-48
+Hyundai VENUE S 1.2,Hyundai,Mumbai,2021,"8,357",Petrol,Manual,6.38 lakh,MH-04
+Hyundai New Elantra 1.6 SX MT DIESEL,Hyundai,Mumbai,2013,"1,22,572",Diesel,Manual,3.78 lakh,MH-01
+Hyundai Elite i20 MAGNA EXECUTIVE CVT,Hyundai,Mumbai,2018,"41,986",Petrol,Auto,4.91 lakh,MH-47
+Hyundai AURA SX 1.2,Hyundai,Mumbai,2020,"26,815",Petrol,Manual,5.02 lakh,MH-47
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Mumbai,2016,"37,112",Petrol,Manual,5.01 lakh,MH-01
+Hyundai Elite i20 ASTA 1.2  CVT,Hyundai,Mumbai,2018,"28,587",Petrol,Auto,4.27 lakh,MH-04
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2014,"70,440",Petrol,Manual,3.49 lakh,MH-02
+Hyundai VENUE S 1.2,Hyundai,Mumbai,2022,"47,419",Petrol,Manual,6.55 lakh,MH-43
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Mumbai,2016,"61,943",Petrol,Manual,5.35 lakh,MH-03
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2016,"73,859",Petrol,Manual,3.66 lakh,MH-43
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Mumbai,2014,"1,29,974",CNG,Manual,3.62 lakh,MH-46
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Mumbai,2013,"67,475",Petrol,Manual,2.52 lakh,MH-01
+Hyundai Creta S 1.6 PETROL,Hyundai,Mumbai,2016,"87,625",Petrol,Manual,4.64 lakh,MH-01
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2016,"38,015",Petrol,Manual,4.29 lakh,MH-47
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Mumbai,2016,"1,10,798",Petrol,Manual,3.27 lakh,MH-43
+Tata PUNCH ADVENTURE RHYTHM CNG,Tata,Mumbai,2024,"15,278",CNG,Manual,7.24 lakh,MH-05
+Tata NEXON XZ PLUS (L),Tata,Mumbai,2023,"34,366",Petrol,Manual,7.13 lakh,MH-12
+Tata PUNCH CREATIVE AMT 1.2 RTN DUAL TONE,Tata,Mumbai,2024,"15,601",Petrol,Auto,7.86 lakh,MH-43
+Tata NEXON XZ PLUS (O) PETROL DUAL TONE,Tata,Mumbai,2020,"62,430",Petrol,Manual,5.84 lakh,MH-15
+Tata PUNCH CREATIVE  AMT,Tata,Mumbai,2021,"85,641",Petrol,Auto,5.29 lakh,MH-01
+Tata TIGOR XZ PLUS CNG,Tata,Mumbai,2022,"39,715",CNG,Manual,5.43 lakh,MH-05
+Tata PUNCH ADVENTURE MT,Tata,Mumbai,2023,"12,773",Petrol,Manual,6.30 lakh,MH-03
+Tata PUNCH ACCOMPLISHED DAZZLE SUNROOF CNG MT,Tata,Mumbai,2024,"11,664",CNG,Manual,8.25 lakh,MH-04
+Tata PUNCH CREATIVE  AMT,Tata,Mumbai,2022,"17,629",Petrol,Auto,6.80 lakh,MH-47
+Tata NEXON CREATIVE + SUNROOF 1.5 DIESEL,Tata,Mumbai,2024,"72,080",Diesel,Manual,8.92 lakh,MH-11
+Tata NEXON XZA PLUS (O) DIESEL,Tata,Mumbai,2022,"55,259",Diesel,Auto,8.28 lakh,MH-48
+Tata PUNCH ACCOMPLISHED AMT,Tata,Mumbai,2022,"52,137",Petrol,Auto,5.82 lakh,MH-48
+Tata Tiago XT PETROL,Tata,Mumbai,2022,"17,967",Petrol,Manual,4.52 lakh,MH-03
+Tata ALTROZ XZA + SUNROOF,Tata,Mumbai,2023,"23,589",Petrol,Auto,7.07 lakh,MH-48
+Tata PUNCH ACCOMPLISHED DAZZLE SUNROOF CNG MT,Tata,Mumbai,2024,"19,955",CNG,Manual,9.01 lakh,MH-05
+Tata Tiago XZA PETROL,Tata,Mumbai,2017,"42,826",Petrol,Auto,3.80 lakh,MH-15
+Tata PUNCH ADVENTURE RHYTHM PACK MT,Tata,Mumbai,2024,"7,770",Petrol,Manual,5.77 lakh,MH-05
+Tata PUNCH Adventure Plus iCNG,Tata,Mumbai,2025,"5,296",CNG,Manual,7.96 lakh,MH-46
+Tata PUNCH ACCOMPLISHED MT,Tata,Mumbai,2022,"73,632",Petrol,Manual,5.12 lakh,MH-04
+Tata Tiago XT PETROL,Tata,Mumbai,2018,"1,01,399",Petrol,Manual,2.97 lakh,MH-01
+KIA CARENS LUXURY PLUS 1.4 PETROL 6 STR,KIA,Mumbai,2022,"44,370",Petrol,Manual,11.95 lakh,MH-02
+KIA SELTOS Gravity 1.5 Petrol MT,KIA,Mumbai,2024,"41,476",Petrol,Manual,12.31 lakh,MH-49
+KIA SONET GTX PLUS 1.0 IMT,KIA,Mumbai,2020,"28,443",Petrol,Manual,7.09 lakh,MH-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Mumbai,2020,"74,463",Petrol,Manual,7.80 lakh,MH-15
+KIA SONET HTK 1.2,KIA,Mumbai,2022,"15,346",Petrol,Manual,5.80 lakh,MH-01
+KIA SONET HTK PLUS 1.0 DCT,KIA,Mumbai,2021,"41,778",Petrol,Auto,6.77 lakh,MH-02
+KIA SELTOS HTX PETROL 1.5,KIA,Mumbai,2022,"40,813",Petrol,Manual,9.64 lakh,MH-46
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2021,"1,18,267",Petrol,Auto,8.73 lakh,MH-01
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2021,"57,249",Petrol,Auto,10.12 lakh,MH-02
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2019,"75,627",Petrol,Auto,8.14 lakh,MH-03
+KIA SELTOS HTX PLUS 1.5 TURBO PETROL DCT,KIA,Mumbai,2023,"33,644",Petrol,Auto,15.06 lakh,MH-43
+KIA SONET HTX PLUS 1.5,KIA,Mumbai,2020,"1,39,171",Diesel,Manual,7.45 lakh,MH-15
+KIA SONET X LINE 1.5 AT,KIA,Mumbai,2022,"45,949",Diesel,Auto,10.26 lakh,MH-15
+KIA SONET GTX PLUS 1.5 IMT,KIA,Mumbai,2023,"15,100",Diesel,Manual,10.53 lakh,MH-15
+KIA SELTOS HTK PLUS 1.5,KIA,Mumbai,2019,"61,750",Petrol,Manual,7.28 lakh,MH-01
+KIA SONET GTX PLUS 1.0 DCT,KIA,Mumbai,2022,"79,924",Petrol,Auto,8.75 lakh,MH-47
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Mumbai,2023,"43,458",Petrol,Manual,9.10 lakh,DD-01
+KIA CARENS PRESTIGE 1.5 PETROL 7 STR,KIA,Mumbai,2022,"36,151",Petrol,Manual,9.38 lakh,MH-46
+KIA SONET GTX PLUS 1.0 DCT,KIA,Mumbai,2020,"39,107",Petrol,Auto,8.50 lakh,MH-02
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Mumbai,2021,"84,803",Petrol,Manual,7.41 lakh,MH-03
+Mahindra XUV700 MX P MT 5 STR,Mahindra,Mumbai,2022,"77,577",Petrol,Manual,9.20 lakh,MH-02
+Mahindra TUV300 T8,Mahindra,Mumbai,2017,"94,723",Diesel,Manual,4.87 lakh,MH-43
+Mahindra Kuv100 K4 6 STR,Mahindra,Mumbai,2016,"27,153",CNG,Manual,2.80 lakh,MH-02
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Mumbai,2019,"30,584",Petrol,Manual,5.63 lakh,MH-47
+Mahindra KUV 100 NXT K8 P 6 STR,Mahindra,Mumbai,2017,"23,865",Petrol,Manual,3.18 lakh,MH-05
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Mumbai,2021,"25,584",Petrol,Manual,7.46 lakh,MH-05
+Mahindra Kuv100 K8 6 STR,Mahindra,Mumbai,2016,"58,664",Petrol,Manual,2.69 lakh,MH-48
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Mumbai,2022,"19,603",Petrol,Manual,6.35 lakh,MH-01
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Mumbai,2017,"28,790",Petrol,Manual,2.47 lakh,MH-48
+Mahindra BOLERO NEO N 4,Mahindra,Mumbai,2022,"60,907",Diesel,Manual,6.53 lakh,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2017,"83,569",Diesel,Manual,7.84 lakh,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2017,"1,34,683",Diesel,Manual,7.42 lakh,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2015,"1,22,395",Diesel,Manual,6.12 lakh,MH-04
+Mahindra TUV300 T4 PLUS,Mahindra,Mumbai,2018,"33,643",Diesel,Manual,5.11 lakh,MH-04
+Mahindra XUV500 W6,Mahindra,Mumbai,2014,"70,467",Diesel,Manual,4.98 lakh,MH-03
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Mumbai,2022,"17,050",Petrol,Auto,6.75 lakh,
+Mahindra XUV500 W10 AT,Mahindra,Mumbai,2016,"1,30,558",Diesel,Auto,5.93 lakh,MH-04
+Mahindra XUV500 W4,Mahindra,Mumbai,2016,"78,494",Diesel,Manual,4.10 lakh,MH-43
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Mumbai,2022,"46,748",Diesel,Auto,6.92 lakh,
+Mahindra Kuv100 K8 6 STR DUAL TONE,Mahindra,Mumbai,2017,"29,008",Petrol,Manual,2.52 lakh,MH-03
+Honda City 1.5L I-VTE V CVT,Honda,Mumbai,2025,"14,049",Petrol,Auto,11.79 lakh,MH-05
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2016,"74,489",Petrol,Manual,4.23 lakh,MH-01
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2014,"1,10,457",Petrol,Manual,3.18 lakh,MH-01
+Honda Amaze 1.2L I-VTEC S,Honda,Mumbai,2018,"24,918",Petrol,Manual,4.48 lakh,MH-02
+Honda City 1.5L I-VTEC SV,Honda,Mumbai,2014,"56,130",Petrol,Manual,3.41 lakh,MH-03
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,"77,091",Petrol,Auto,5.88 lakh,MH-03
+Honda City 1.5L I-VTEC V MT 5TH GEN,Honda,Mumbai,2023,"41,111",Petrol,Manual,8.30 lakh,MH-05
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2022,"79,626",Petrol,Auto,7.89 lakh,MH-46
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,"48,524",Petrol,Auto,6.72 lakh,MH-01
+Honda Amaze 1.2L I-VTEC SX,Honda,Mumbai,2015,"1,24,229",Petrol,Manual,3.34 lakh,MH-02
+Honda City EHEV ZX,Honda,Mumbai,2023,"70,092",Hybrid,Auto,14.05 lakh,MH-46
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2021,"67,360",Petrol,Auto,8.44 lakh,MH-47
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,"65,438",Petrol,Auto,6.40 lakh,MH-02
+Honda Jazz 1.2L I-VTEC VX CVT,Honda,Mumbai,2022,"31,266",Petrol,Auto,5.92 lakh,MH-01
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2015,"64,363",Petrol,Auto,4.41 lakh,MH-02
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Mumbai,2023,"22,537",Petrol,Auto,6.97 lakh,MH-43
+Honda BR-V 1.5L I-VTEC V CVT,Honda,Mumbai,2017,"85,633",Petrol,Auto,4.83 lakh,BR-V
+Honda Amaze 1.2L I-VTEC S,Honda,Mumbai,2013,"89,350",Petrol,Manual,2.26 lakh,MH-02
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2020,"71,727",Petrol,Manual,6.71 lakh,MH-09
+Honda Amaze 1.2L I-VTEC E,Honda,Mumbai,2014,"1,33,964",CNG,Manual,2.11 lakh,MH-02
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2016,"74,539",Petrol,Manual,3.17 lakh,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2015,"66,346",Petrol,Manual,3.11 lakh,MH-01
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2014,"27,765",Petrol,Manual,3.15 lakh,MH-04
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Mumbai,2016,"1,00,924",Petrol,Manual,2.70 lakh,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2013,"86,607",Petrol,Manual,2.18 lakh,MH-02
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2016,"53,627",Petrol,Manual,3.86 lakh,MH-02
+Volkswagen Polo HIGHLINE PLUS 1.2(16 ALLOY,Volkswagen,Mumbai,2017,"81,739",Petrol,Manual,4.09 lakh,MH-03
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Mumbai,2017,"41,525",Petrol,Manual,3.72 lakh,MH-20
+Volkswagen Polo HIGHLINE PLUS 1.0L TSI,Volkswagen,Mumbai,2020,"36,247",Petrol,Manual,5.48 lakh,MH-02
+Volkswagen Polo HIGHLINE PLUS 1.0,Volkswagen,Mumbai,2021,"65,745",Petrol,Manual,5.17 lakh,MH-46
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Mumbai,2022,"30,241",Petrol,Auto,10.40 lakh,MH-01
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Mumbai,2015,"29,412",Petrol,Auto,3.94 lakh,MH-43
+Volkswagen TAIGUN TOPLINE 1.0 TSI MT,Volkswagen,Mumbai,2021,"1,05,739",Petrol,Manual,7.54 lakh,MH-03
+Volkswagen TIGUAN ELEGANCE 2.0 TSI DSG,Volkswagen,Mumbai,2022,"55,240",Petrol,Auto,16.38 lakh,MH-12
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Mumbai,2023,"47,683",Petrol,Auto,12.06 lakh,MH-17
+Volkswagen TAIGUN HIGHLINE 1.0 TSI AT,Volkswagen,Mumbai,2022,"74,753",Petrol,Auto,7.75 lakh,MH-04
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Mumbai,2013,"56,868",Petrol,Manual,2.84 lakh,MH-02
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Mumbai,2018,"60,576",Petrol,Manual,4.49 lakh,MH-02
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Mumbai,2025,565,Petrol,Manual,10.06 lakh,MH-02
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Mumbai,2021,"75,609",Petrol,Auto,8.07 lakh,MH-47
+Renault Kwid RXL 1.0 AMT,Renault,Mumbai,2017,"23,495",Petrol,Auto,2.53 lakh,MH-47
+Renault Kwid RXT 1.0 AMT,Renault,Mumbai,2017,"46,832",Petrol,Auto,2.25 lakh,MH-43
+Renault Kwid RXT 1.0 (O),Renault,Mumbai,2019,"41,281",Petrol,Manual,2.61 lakh,MH-47
+Renault Kwid CLIMBER 1.0 AMT,Renault,Mumbai,2018,"39,919",Petrol,Auto,2.49 lakh,MH-04
+Renault Kwid CLIMBER AMT 1.0,Renault,Mumbai,2022,"60,652",Petrol,Auto,4.32 lakh,MH-47
+Renault Kwid RXL 1.0 (O),Renault,Mumbai,2024,"37,854",Petrol,Manual,3.74 lakh,MH-15
+Renault Kwid RXL,Renault,Mumbai,2016,"40,356",Petrol,Manual,1.90 lakh,MH-49
+Renault Kwid RXT 1.0 (O),Renault,Mumbai,2020,"83,336",Petrol,Manual,2.77 lakh,MH-15
+Renault Kwid RXT 0.8,Renault,Mumbai,2017,"56,255",Petrol,Manual,2.27 lakh,MH-43
+Renault Duster RXL PETROL,Renault,Mumbai,2015,"29,681",Petrol,Manual,3.45 lakh,MH-04
+Renault TRIBER RXZ AMT,Renault,Mumbai,2022,"78,782",Petrol,Auto,5.15 lakh,MH-15
+Renault Kwid RXL 1.0 AMT,Renault,Mumbai,2022,"35,740",Petrol,Auto,3.44 lakh,MH-31
+Renault Kwid RXT 0.8,Renault,Mumbai,2017,"76,719",Petrol,Manual,2.01 lakh,MH-02
+Renault Kwid RXT 1.0,Renault,Mumbai,2018,"94,622",Petrol,Manual,2.38 lakh,MH-43
+Renault Kiger RXT (O) MT,Renault,Mumbai,2021,"1,31,567",Petrol,Manual,4.00 lakh,MH-09
+Renault Kwid RXT 0.8,Renault,Mumbai,2016,"30,293",Petrol,Manual,1.96 lakh,MH-46
+Renault Kwid CLIMBER 1.0 (O),Renault,Mumbai,2020,"16,371",Petrol,Manual,3.24 lakh,MH-02
+Renault Kwid RXT 1.0 AMT (O),Renault,Mumbai,2020,"29,230",Petrol,Auto,3.46 lakh,MH-47
+Renault Kiger RXZ MT,Renault,Mumbai,2022,"18,839",Petrol,Manual,4.86 lakh,MH-03
+Renault TRIBER RXZ AMT,Renault,Mumbai,2020,"62,054",Petrol,Auto,4.28 lakh,MH-02
+Maruti Swift VXI,Maruti,Hyderabad,2020,"1,37,687",Petrol,Manual,4.70 lakh,TS-10
+Maruti Wagon R 1.0 VXI,Maruti,Hyderabad,2014,"35,568",Petrol,Manual,2.81 lakh,AP-31
+Maruti Swift VXI,Maruti,Hyderabad,2024,"99,023",Petrol,Manual,5.62 lakh,TG-05
+Maruti Swift VXI 1.2L CNG,Maruti,Hyderabad,2024,"53,100",CNG,Manual,6.83 lakh,AP-40
+Maruti Baleno ZETA PETROL 1.2,Maruti,Hyderabad,2017,"74,305",Petrol,Manual,4.60 lakh,AP-31
+Maruti Baleno DELTA PETROL 1.2,Maruti,Hyderabad,2023,"1,14,603",Petrol,Manual,6.00 lakh,TS-35
+Maruti Swift Dzire VXI,Maruti,Hyderabad,2014,"47,437",Petrol,Manual,3.83 lakh,TS-11
+Maruti Ertiga ZXi (O),Maruti,Hyderabad,2023,"1,13,023",Petrol,Manual,8.83 lakh,TS-08
+Maruti Ciaz ALPHA 1.5 SHVS PETROL,Maruti,Hyderabad,2020,"91,820",Petrol,Manual,6.46 lakh,AP-39
+Maruti Swift LXI,Maruti,Hyderabad,2023,"69,521",Petrol,Manual,5.27 lakh,TS-08
+Maruti Swift Dzire VDI,Maruti,Hyderabad,2016,"1,11,313",Diesel,Manual,4.25 lakh,TS-08
+Maruti Baleno ALPHA DIESEL 1.3,Maruti,Hyderabad,2018,"1,02,793",Diesel,Manual,5.12 lakh,TS-07
+Maruti Alto VXI,Maruti,Hyderabad,2022,"9,132",Petrol,Manual,3.64 lakh,AP-39
+Maruti Ertiga VDI SHVS,Maruti,Hyderabad,2016,"99,489",Diesel,Manual,6.65 lakh,TS-08
+Maruti Swift ZXI,Maruti,Hyderabad,2024,"36,529",Petrol,Manual,6.98 lakh,TG-08
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Hyderabad,2017,"95,090",Petrol,Manual,5.04 lakh,TS-07
+Maruti Celerio ZXI AMT (O),Maruti,Hyderabad,2018,"68,533",Petrol,Auto,3.69 lakh,TS-09
+Maruti Grand Vitara ALPHA SMART HYBRID AT,Maruti,Hyderabad,2023,"63,831",Petrol,Auto,11.76 lakh,TS-09
+Maruti Swift VXi (O),Maruti,Hyderabad,2024,"95,664",Petrol,Manual,5.90 lakh,TG-27
+Maruti Swift VXI,Maruti,Hyderabad,2016,"99,110",Petrol,Manual,3.84 lakh,TS-01
+Hyundai Creta SX PLUS 1.6 DIESEL,Hyundai,Hyderabad,2017,"73,137",Diesel,Manual,7.87 lakh,TS-07
+Hyundai Elite i20 ASTA 1.2,Hyundai,Hyderabad,2016,"22,355",Petrol,Manual,5.52 lakh,TS-13
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Hyderabad,2019,"1,16,645",Petrol,Manual,5.94 lakh,TS-13
+Hyundai Creta SX (O) 1.5 DIESEL,Hyundai,Hyderabad,2021,"88,187",Diesel,Manual,12.49 lakh,TS-07
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Hyderabad,2015,"93,806",Petrol,Manual,3.23 lakh,TS-08
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Hyderabad,2019,"77,057",Petrol,Manual,4.07 lakh,AP-39
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Hyderabad,2017,"57,943",Petrol,Manual,6.68 lakh,TS-09
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2017,"1,21,966",Diesel,Auto,8.13 lakh,TS-09
+Hyundai Elite i20 ASTA 1.2 DUAL TONE,Hyundai,Hyderabad,2018,"64,905",Petrol,Manual,4.94 lakh,AP-16
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2019,"54,588",Petrol,Manual,4.14 lakh,TS-08
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2018,"55,214",Petrol,Manual,3.84 lakh,AP-30
+Hyundai Creta SX (O) AT 1.5 DIESEL,Hyundai,Hyderabad,2022,"66,695",Diesel,Auto,14.65 lakh,TS-10
+Hyundai Creta SX 1.4 TURBO DCT,Hyundai,Hyderabad,2021,"87,156",Petrol,Auto,10.07 lakh,TS-15
+Hyundai Elite i20 ASTA 1.2,Hyundai,Hyderabad,2017,"1,34,454",Petrol,Manual,4.76 lakh,TS-17
+Hyundai ALCAZAR PLATINUM(O) 7STR 1.5 AT,Hyundai,Hyderabad,2022,"86,798",Diesel,Auto,13.43 lakh,TS-08
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Hyderabad,2016,"37,992",Petrol,Manual,5.00 lakh,TS-11
+Hyundai Verna SX 1.5 VTVT IVT,Hyundai,Hyderabad,2022,"69,998",Petrol,Auto,9.77 lakh,TS-09
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2018,"78,421",Petrol,Manual,4.17 lakh,TS-10
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2017,"1,16,851",Diesel,Auto,7.73 lakh,TS-12
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2018,"98,817",Diesel,Auto,9.12 lakh,TS-09
+Tata NEXON XZ PLUS LUXURY SUNROOF PETROL,Tata,Hyderabad,2023,"33,671",Petrol,Manual,8.75 lakh,TS-10
+Tata NEXON XZ PLUS (O) PETROL,Tata,Hyderabad,2022,"43,429",Petrol,Manual,8.17 lakh,TS-07
+Tata Tiago XE PETROL,Tata,Hyderabad,2024,"43,728",Petrol,Manual,4.53 lakh,TG-30
+Tata NEXON XM PLUS SUNROOF PETROL,Tata,Hyderabad,2023,"83,444",Petrol,Manual,7.25 lakh,TS-07
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2022,"61,130",Petrol,Manual,4.53 lakh,AP-39
+Tata NEXON XZA PLUS (O) PETROL DUAL TONE,Tata,Hyderabad,2020,"53,092",Petrol,Auto,6.76 lakh,TS-10
+Tata NEXON XM DIESEL,Tata,Hyderabad,2018,"62,167",Diesel,Manual,5.79 lakh,TS-07
+Tata TIAGO NRG XZ MT,Tata,Hyderabad,2022,"49,889",Petrol,Manual,4.87 lakh,AP-39
+Tata Tiago XZA PLUS PETROL,Tata,Hyderabad,2021,"95,656",Petrol,Auto,4.79 lakh,TS-08
+Tata NEXON XZA PLUS PETROL DUAL TONE,Tata,Hyderabad,2018,"48,899",Petrol,Auto,6.16 lakh,TS-10
+Tata NEXON FEARLESS PLUS S 1.5 REVOTORQ 6 AMT DT,Tata,Hyderabad,2023,"95,237",Diesel,Auto,9.38 lakh,TS-10
+Tata NEXON XZA PLUS DIESEL,Tata,Hyderabad,2018,"93,390",Diesel,Auto,6.30 lakh,TS-11
+Tata Tiago XT PETROL,Tata,Hyderabad,2021,"57,322",Petrol,Manual,4.42 lakh,TS-07
+Tata NEXON XZA PLUS PETROL,Tata,Hyderabad,2019,"52,988",Petrol,Auto,6.40 lakh,TS-07
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2022,"57,614",Petrol,Manual,5.55 lakh,TS-04
+Tata NEXON XMA PETROL,Tata,Hyderabad,2019,"68,896",Petrol,Auto,5.10 lakh,TS-15
+Tata NEXON XM PETROL,Tata,Hyderabad,2017,"81,886",Petrol,Manual,4.66 lakh,TS-36
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2023,"27,283",Petrol,Manual,4.91 lakh,AP-40
+Tata Tiago XZA PLUS PETROL,Tata,Hyderabad,2021,"1,02,967",Petrol,Auto,4.21 lakh,TS-02
+Tata NEXON XZA PLUS LUXURY SUNROOF PETROL,Tata,Hyderabad,2023,"27,549",Petrol,Auto,9.68 lakh,TS-08
+KIA SELTOS HTK 1.5 DIESEL,KIA,Hyderabad,2021,"1,06,876",Diesel,Manual,7.77 lakh,TS-11
+KIA SELTOS HTX ANNIVERSARY EDITION 1.5 PETROL,KIA,Hyderabad,2021,"52,264",Petrol,Manual,9.77 lakh,TS-10
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2022,"53,366",Diesel,Auto,13.49 lakh,TS-08
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2023,"97,504",Diesel,Auto,13.01 lakh,TS-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Hyderabad,2022,"57,708",Petrol,Manual,10.97 lakh,TS-07
+KIA SELTOS GTX PLUS 1.4 PETROL DCT DUAL TONE,KIA,Hyderabad,2020,"95,121",Petrol,Auto,9.01 lakh,TS-13
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2020,"97,092",Petrol,Auto,9.96 lakh,TS-10
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2022,"51,680",Petrol,Auto,12.96 lakh,TS-07
+KIA SELTOS HTK 1.5 PETROL MT,KIA,Hyderabad,2023,"57,812",Petrol,Manual,9.92 lakh,TS-07
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2023,"48,218",Diesel,Auto,14.53 lakh,TS-08
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Hyderabad,2022,"71,154",Petrol,Auto,11.33 lakh,TS-09
+KIA SONET HTX 1.5,KIA,Hyderabad,2023,"1,44,210",Diesel,Manual,7.16 lakh,TS-05
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Hyderabad,2021,"1,07,665",Diesel,Auto,8.25 lakh,TS-13
+KIA SELTOS HTX ANNIVERSARY EDITION 1.5 PETROL IVT,KIA,Hyderabad,2021,"91,174",Petrol,Auto,9.53 lakh,TS-07
+KIA SELTOS HTX PLUS 1.5 DIESEL AT DUAL TONE,KIA,Hyderabad,2022,"73,038",Diesel,Auto,11.90 lakh,TS-10
+KIA SELTOS HTE 1.5 DIESEL,KIA,Hyderabad,2022,"1,42,977",Diesel,Manual,7.59 lakh,TS-09
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2020,"65,165",Petrol,Auto,9.43 lakh,AP-39
+KIA SONET HTX PLUS 1.0 TURBO PETROL IMT,KIA,Hyderabad,2024,"21,986",Petrol,Manual,9.25 lakh,TG-15
+KIA SONET HTK Plus (O)1.5 Diesel MT,KIA,Hyderabad,2025,"9,963",Diesel,Manual,10.62 lakh,TG-11
+KIA SONET HTX 1.5,KIA,Hyderabad,2022,"96,390",Diesel,Manual,8.22 lakh,TS-15
+Mahindra XUV700 AX 5 D AT 5 STR,Mahindra,Hyderabad,2023,"44,166",Diesel,Auto,13.74 lakh,TS-09
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2021,"26,294",Petrol,Auto,7.24 lakh,AP-39
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Hyderabad,2021,"53,864",Petrol,Auto,16.00 lakh,TS-07
+Mahindra XUV700 AX 3 P AT 5 STR,Mahindra,Hyderabad,2021,"65,918",Petrol,Auto,12.05 lakh,TS-08
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2021,"32,184",Diesel,Auto,12.25 lakh,TS-09
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2023,"84,159",Diesel,Auto,12.15 lakh,TS-15
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Hyderabad,2021,"63,652",Petrol,Auto,10.07 lakh,TS-09
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2022,"72,826",Petrol,Auto,7.67 lakh,TS-09
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2024,"41,512",Diesel,Auto,14.65 lakh,TG-15
+Mahindra Kuv100 K8 6 STR,Mahindra,Hyderabad,2018,"49,993",Petrol,Manual,4.28 lakh,TS-15
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Hyderabad,2021,"73,856",Diesel,Manual,11.19 lakh,TS-09
+Mahindra XUV500 W7,Mahindra,Hyderabad,2021,"65,612",Diesel,Manual,10.63 lakh,TS-16
+Mahindra XUV500 W4,Mahindra,Hyderabad,2014,"97,536",Diesel,Manual,4.41 lakh,TS-08
+Mahindra Scorpio S11 2WD,Mahindra,Hyderabad,2020,"91,255",Diesel,Manual,10.49 lakh,TS-08
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2022,"1,14,263",Petrol,Auto,6.34 lakh,TS-09
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Hyderabad,2023,"57,412",Diesel,Auto,9.59 lakh,TG-10
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Hyderabad,2022,"58,740",Petrol,Manual,6.70 lakh,TS-07
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Hyderabad,2021,"1,36,467",Diesel,Auto,7.15 lakh,TS-07
+Mahindra Kuv100 K8 D 6 STR,Mahindra,Hyderabad,2017,"55,529",Diesel,Manual,3.39 lakh,TS-09
+Mahindra KUV 100 NXT K6+ D 6 STR,Mahindra,Hyderabad,2017,"82,858",Diesel,Manual,3.31 lakh,AP-31
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2020,"1,39,682",Petrol,Auto,5.59 lakh,TS-08
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Hyderabad,2019,"89,031",Petrol,Auto,5.07 lakh,TS-07
+Honda ELEVATE V MT,Honda,Hyderabad,2023,"17,593",Petrol,Manual,9.02 lakh,AP-40
+Honda Amaze 1.5L I-DTEC S,Honda,Hyderabad,2016,"84,330",Diesel,Manual,3.47 lakh,TS-09
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2018,"97,150",Petrol,Auto,4.27 lakh,TS-07
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2022,"58,742",Petrol,Auto,6.39 lakh,TG-08
+Honda Amaze 1.2L I-VTEC S AT,Honda,Hyderabad,2014,"94,182",Petrol,Auto,3.14 lakh,TS-07
+Honda Amaze 1.2L I-VTEC VX,Honda,Hyderabad,2024,"65,431",Petrol,Manual,7.32 lakh,TG-06
+Honda Amaze 1.2L I-VTEC EX,Honda,Hyderabad,2015,"82,972",Petrol,Manual,3.08 lakh,TS-11
+Honda Amaze 1.2L I-VTEC S,Honda,Hyderabad,2014,"79,999",Petrol,Manual,3.02 lakh,TS-13
+Honda City 1.5L I-VTEC SV,Honda,Hyderabad,2015,"1,07,606",Petrol,Manual,4.22 lakh,TS-08
+Honda City 1.5L I-VTEC V CVT 5TH GEN,Honda,Hyderabad,2023,"71,775",Petrol,Auto,9.29 lakh,TS-09
+Honda City 1.5L I-VTEC ZX CVT,Honda,Hyderabad,2023,"38,509",Petrol,Auto,9.95 lakh,TS-07
+Honda City 1.5L I-VTEC VX,Honda,Hyderabad,2015,"63,585",Petrol,Manual,5.18 lakh,TS-10
+Honda City 1.5L I-VTEC ZX CVT,Honda,Hyderabad,2019,"98,716",Petrol,Auto,7.92 lakh,TS-09
+Honda City 1.5L I-DTEC V,Honda,Hyderabad,2017,"94,732",Diesel,Manual,5.40 lakh,TS-03
+Honda Jazz 1.5L I-DTEC VX,Honda,Hyderabad,2017,"1,16,032",Diesel,Manual,3.90 lakh,TS-11
+Honda WR-V 1.2L I-VTEC S MT,Honda,Hyderabad,2017,"1,07,063",Petrol,Manual,3.84 lakh,WR-V
+Honda WR-V 1.2L I-VTEC VX MT,Honda,Hyderabad,2019,"34,192",Petrol,Manual,6.06 lakh,WR-V
+Honda Jazz 1.2L I-VTEC VX,Honda,Hyderabad,2017,"93,085",Petrol,Manual,4.43 lakh,TS-07
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Hyderabad,2016,"1,37,071",Petrol,Manual,3.99 lakh,TS-07
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Hyderabad,2017,"1,12,815",Petrol,Manual,4.65 lakh,TS-07
+Volkswagen Polo COMFORTLINE PLUS 1.0L MPI,Volkswagen,Hyderabad,2020,"54,606",Petrol,Manual,5.40 lakh,TS-10
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Hyderabad,2018,"1,05,787",Diesel,Manual,5.18 lakh,TS-07
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Hyderabad,2016,"79,685",Petrol,Manual,3.82 lakh,TS-09
+Volkswagen Polo GT TSI AT,Volkswagen,Hyderabad,2018,"1,13,947",Petrol,Auto,4.74 lakh,TS-10
+Volkswagen Polo TRENDLINE 1.2L PETROL,Volkswagen,Hyderabad,2017,"65,483",Petrol,Manual,3.87 lakh,TS-09
+Volkswagen Polo ALLSTAR 1.2,Volkswagen,Hyderabad,2017,"96,975",Petrol,Manual,3.48 lakh,TS-08
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Hyderabad,2013,"28,633",Petrol,Manual,3.52 lakh,AP-09
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Hyderabad,2016,"1,22,068",Petrol,Auto,4.09 lakh,TS-07
+Volkswagen Vento HIGHLINE 1.0L TSI,Volkswagen,Hyderabad,2020,"77,924",Petrol,Manual,6.23 lakh,TS-11
+Volkswagen Vento HIGHLINE PLUS 1.0L TSI AT,Volkswagen,Hyderabad,2020,"70,823",Petrol,Auto,6.57 lakh,TS-09
+Volkswagen Vento HIGHLINE 1.0L TSI AT,Volkswagen,Hyderabad,2021,"1,13,511",Petrol,Auto,6.00 lakh,TS-08
+Volkswagen Vento HIGHLINE 1.5 AT,Volkswagen,Hyderabad,2015,"98,449",Diesel,Auto,4.84 lakh,TS-09
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Hyderabad,2014,"91,061",Diesel,Manual,4.26 lakh,TS-11
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Hyderabad,2024,"33,290",Petrol,Manual,9.52 lakh,TG-07
+Volkswagen TAIGUN COMFORTLINE 1.0 TSI MT,Volkswagen,Hyderabad,2024,"18,557",Petrol,Manual,9.27 lakh,TG-03
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Hyderabad,2022,"31,765",Petrol,Manual,10.20 lakh,TS-08
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Hyderabad,2022,"49,272",Petrol,Auto,10.48 lakh,TS-10
+Volkswagen Ameo HIGHLINE1.2L PLUS 16 ALLOY,Volkswagen,Hyderabad,2017,"1,10,992",Petrol,Manual,4.10 lakh,TS-08
+Renault Kwid CLIMBER 1.0 AMT,Renault,Hyderabad,2018,"90,054",Petrol,Auto,3.02 lakh,AP-37
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2017,"71,680",Petrol,Manual,2.47 lakh,TS-08
+Renault Kwid RXT 1.0 AMT (O),Renault,Hyderabad,2017,"99,493",Petrol,Auto,2.48 lakh,AP-31
+Renault Kwid RXT 1.0,Renault,Hyderabad,2017,"57,175",Petrol,Manual,2.67 lakh,TS-08
+Renault Kwid RXT 1.0,Renault,Hyderabad,2022,"56,791",Petrol,Manual,3.13 lakh,TS-03
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,"96,815",Petrol,Manual,1.93 lakh,TS-15
+Renault Kwid NEOTECH RXL 1.0 MT,Renault,Hyderabad,2020,"70,776",Petrol,Manual,3.19 lakh,TS-08
+Renault Kwid RXT 1.0,Renault,Hyderabad,2016,"37,704",Petrol,Manual,2.40 lakh,TS-12
+Renault Kwid RXL,Renault,Hyderabad,2019,"33,389",Petrol,Manual,3.02 lakh,TS-03
+Renault Kwid CLIMBER 1.0 AMT,Renault,Hyderabad,2017,"1,09,262",Petrol,Auto,2.63 lakh,TS-07
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2020,"62,082",Petrol,Manual,3.08 lakh,TS-07
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,"84,789",Petrol,Manual,2.18 lakh,TS-08
+Renault Kwid RXL,Renault,Hyderabad,2017,"55,007",Petrol,Manual,2.51 lakh,TS-03
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2017,"1,10,088",Petrol,Manual,2.49 lakh,TS-08
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,"65,235",Petrol,Manual,2.11 lakh,TS-10
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2020,"1,00,951",Petrol,Manual,2.88 lakh,TS-08
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,"53,200",Petrol,Manual,1.83 lakh,TS-04
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2019,"74,147",Petrol,Manual,2.98 lakh,TS-02
+Renault Kwid CLIMBER 1.0 (O),Renault,Hyderabad,2021,"56,204",Petrol,Manual,3.58 lakh,TS-07
+Renault TRIBER RXZ AMT,Renault,Hyderabad,2020,"57,130",Petrol,Auto,4.87 lakh,TS-07
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Ahmedabad,2023,"33,903",Petrol,Manual,6.91 lakh,GJ-39
+Maruti Baleno DELTA PETROL 1.2,Maruti,Ahmedabad,2017,"71,651",Petrol,Manual,4.11 lakh,GJ-01
+Maruti Baleno DELTA PETROL 1.2,Maruti,Ahmedabad,2019,"54,942",Petrol,Manual,4.16 lakh,GJ-12
+Maruti Swift Dzire VDI,Maruti,Ahmedabad,2014,"64,375",Diesel,Manual,3.68 lakh,GJ-18
+Maruti Grand Vitara DELTA SMART HYBRID,Maruti,Ahmedabad,2024,"40,268",Petrol,Manual,10.15 lakh,GJ-39
+Maruti Ertiga ZXI SHVS,Maruti,Ahmedabad,2020,"28,524",Petrol,Manual,8.18 lakh,GJ-01
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2018,"21,986",Petrol,Manual,3.60 lakh,GJ-27
+Maruti Alto 800 LXI,Maruti,Ahmedabad,2013,"88,082",Petrol,Manual,1.51 lakh,GJ-10
+Maruti Swift VXI,Maruti,Ahmedabad,2022,"47,650",Petrol,Manual,5.53 lakh,GJ-12
+Maruti Swift VXI,Maruti,Ahmedabad,2021,"1,14,057",Petrol,Manual,4.95 lakh,GJ-33
+Maruti Baleno DELTA CVT PETROL 1.2,Maruti,Ahmedabad,2016,"78,973",Petrol,Auto,3.34 lakh,GJ-01
+Maruti Grand Vitara DELTA CNG,Maruti,Ahmedabad,2024,"79,833",CNG,Manual,9.60 lakh,GJ-24
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2015,"92,001",Petrol,Manual,2.42 lakh,GJ-01
+Maruti Alto 800 LXI,Maruti,Ahmedabad,2015,"35,003",Petrol,Manual,1.84 lakh,GJ-01
+Maruti Ertiga VDI,Maruti,Ahmedabad,2014,"87,061",Diesel,Manual,4.56 lakh,GJ-01
+Maruti Ertiga VXI,Maruti,Ahmedabad,2014,"53,814",Petrol,Manual,4.63 lakh,GJ-01
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2017,"65,065",Petrol,Manual,3.04 lakh,GJ-11
+Maruti Grand Vitara DELTA SMART HYBRID,Maruti,Ahmedabad,2023,"81,837",Petrol,Manual,7.50 lakh,GJ-01
+Maruti Baleno ZETA 1.2 AGS,Maruti,Ahmedabad,2024,"69,377",Petrol,Auto,6.92 lakh,GJ-27
+Maruti Ertiga VXI (O) CNG,Maruti,Ahmedabad,2024,"54,545",CNG,Manual,9.96 lakh,GJ-21
+Hyundai NEW SANTRO SPORTZ AMT,Hyundai,Ahmedabad,2020,"51,455",Petrol,Auto,4.01 lakh,GJ-06
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2016,"60,254",CNG,Manual,3.69 lakh,GJ-01
+Hyundai Verna FLUIDIC 1.6 EX CRDI AT,Hyundai,Ahmedabad,2013,"75,645",Diesel,Auto,3.69 lakh,GJ-01
+Hyundai Elite i20 ASTA 1.2,Hyundai,Ahmedabad,2016,"63,743",Petrol,Manual,4.14 lakh,GJ-01
+Hyundai i10 MAGNA 1.1,Hyundai,Ahmedabad,2015,"1,00,933",Petrol,Manual,1.86 lakh,GJ-01
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2018,"83,173",CNG,Manual,3.63 lakh,GJ-38
+Hyundai Eon D-LITE+,Hyundai,Ahmedabad,2014,"76,916",CNG,Manual,1.68 lakh,GJ-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2020,"15,756",Petrol,Manual,4.86 lakh,GJ-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2017,"61,008",CNG,Manual,3.57 lakh,GJ-27
+Hyundai Verna SX (O) 1.5 TURBO PETROL DCT,Hyundai,Ahmedabad,2023,"50,775",Petrol,Auto,10.55 lakh,GJ-18
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Ahmedabad,2022,"46,045",Petrol,Manual,5.93 lakh,GJ-03
+Hyundai i10 MAGNA 1.1,Hyundai,Ahmedabad,2016,"63,323",Petrol,Manual,2.82 lakh,GJ-17
+Hyundai Eon ERA +,Hyundai,Ahmedabad,2014,"36,825",Petrol,Manual,1.68 lakh,GJ-02
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2018,"76,377",Petrol,Manual,3.77 lakh,GJ-27
+Hyundai Elite i20 MAGNA EXECUTIVE 1.2,Hyundai,Ahmedabad,2018,"96,883",CNG,Manual,4.34 lakh,GJ-02
+Hyundai NEW I20 SPORTZ 1.2 IVT,Hyundai,Ahmedabad,2024,"30,539",Petrol,Auto,6.72 lakh,GJ-18
+Hyundai Verna SX (O) 1.5 MPI MT,Hyundai,Ahmedabad,2025,"30,190",Petrol,Manual,10.74 lakh,GJ-01
+Hyundai Elite i20 SPORTZ PLUS 1.2,Hyundai,Ahmedabad,2020,"86,412",Petrol,Manual,5.11 lakh,GJ-03
+Hyundai Verna FLUIDIC 4S 1.6 VTVT S,Hyundai,Ahmedabad,2015,"1,10,924",CNG,Manual,4.41 lakh,GJ-27
+Hyundai NEW I20 ASTA (O) 1.0 TURBO GDI DCT,Hyundai,Ahmedabad,2021,"80,703",Petrol,Auto,5.29 lakh,GJ-03
+Tata ALTROZ XM PLUS SUNROOF CNG,Tata,Ahmedabad,2024,"64,115",CNG,Manual,6.17 lakh,GJ-38
+Tata Tiago XT CNG,Tata,Ahmedabad,2023,"77,839",CNG,Manual,4.53 lakh,GJ-03
+Tata Tiago XZ PETROL,Tata,Ahmedabad,2018,"89,706",Petrol,Manual,3.26 lakh,GJ-03
+Tata Safari XT PLUS DARK EDITION,Tata,Ahmedabad,2022,"47,611",Diesel,Manual,10.88 lakh,GJ-06
+Tata ALTROZ XT I-TURBO PETROL,Tata,Ahmedabad,2021,"42,460",Petrol,Manual,5.17 lakh,GJ-01
+Tata Tiago XT PETROL,Tata,Ahmedabad,2018,"61,875",CNG,Manual,3.51 lakh,GJ-02
+Tata ALTROZ XE PETROL,Tata,Ahmedabad,2023,"90,994",Petrol,Manual,4.15 lakh,GJ-01
+Tata NEXON XMA SUNROOF PETROL,Tata,Ahmedabad,2021,"95,021",CNG,Auto,6.18 lakh,GJ-01
+Tata ALTROZ XZA PLUS DARK EDTION,Tata,Ahmedabad,2022,"48,392",Petrol,Auto,5.50 lakh,GJ-01
+Tata ALTROZ XZ PETROL,Tata,Ahmedabad,2023,"66,831",Petrol,Manual,5.46 lakh,GJ-01
+Tata Tiago XZ PETROL,Tata,Ahmedabad,2017,"58,754",Petrol,Manual,3.17 lakh,GJ-16
+Tata ALTROZ XZ PETROL,Tata,Ahmedabad,2022,"32,552",Petrol,Manual,5.82 lakh,GJ-27
+Tata ALTROZ XE PLUS DIESEL,Tata,Ahmedabad,2022,"53,106",Diesel,Manual,5.09 lakh,GJ-07
+Tata TIGOR XZ CNG,Tata,Ahmedabad,2022,"79,666",CNG,Manual,5.09 lakh,GJ-01
+Tata ALTROZ XT PETROL,Tata,Ahmedabad,2022,"60,630",Petrol,Manual,5.22 lakh,GJ-01
+Tata NEXON XZA PLUS DIESEL,Tata,Ahmedabad,2023,"86,342",Diesel,Auto,7.70 lakh,GJ-01
+Tata ALTROZ XT PETROL,Tata,Ahmedabad,2021,"32,523",Petrol,Manual,5.05 lakh,GJ-01
+Tata TIGOR XZ PLUS CNG,Tata,Ahmedabad,2022,"1,21,671",CNG,Manual,4.37 lakh,GJ-38
+Tata Harrier XM 2.0L KRYOTEC,Tata,Ahmedabad,2022,"88,418",Diesel,Manual,8.15 lakh,GJ-38
+Tata NEXON XZA PLUS (O) DIESEL DARK EDITION,Tata,Ahmedabad,2022,"1,42,679",Diesel,Auto,6.99 lakh,GJ-03
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Ahmedabad,2022,"1,32,874",Diesel,Manual,8.78 lakh,GJ-05
+KIA SONET HTK 1.5 DIESEL IMT,KIA,Ahmedabad,2023,"59,334",Diesel,Manual,7.67 lakh,GJ-24
+KIA SELTOS HTK PLUS 1.5,KIA,Ahmedabad,2020,"51,413",Petrol,Manual,7.15 lakh,GJ-10
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2023,"25,495",Petrol,Auto,9.54 lakh,GJ-01
+KIA SONET HTX ANNIVERSARY EDITION 1.0 DCT,KIA,Ahmedabad,2022,"17,757",Petrol,Auto,9.18 lakh,GJ-01
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2020,"58,243",Petrol,Auto,8.44 lakh,GJ-05
+KIA SELTOS GTX PLUS AT 1.5 DIESEL,KIA,Ahmedabad,2021,"1,10,716",Diesel,Auto,11.34 lakh,GJ-07
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2020,"89,466",Petrol,Auto,8.89 lakh,GJ-18
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2020,"97,342",Petrol,Auto,8.09 lakh,GJ-01
+KIA SELTOS HTX 1.5 PETROL,KIA,Ahmedabad,2021,"53,303",Petrol,Manual,8.45 lakh,GJ-01
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2021,"71,023",Petrol,Auto,10.19 lakh,GJ-01
+KIA SYROS HTX Plus (O) 1.0 Turbo 7DCT,KIA,Ahmedabad,2025,"8,832",Petrol,Auto,10.78 lakh,GJ-07
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Ahmedabad,2020,"1,81,145",Diesel,Auto,7.50 lakh,GJ-01
+KIA SELTOS HTX 1.5 PETROL,KIA,Ahmedabad,2021,"58,793",CNG,Manual,10.50 lakh,GJ-27
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Ahmedabad,2024,"89,067",Petrol,Manual,7.80 lakh,GJ-01
+KIA Carens Clavis HTK Plus 1.5 Turbo Petrol MT,KIA,Ahmedabad,2025,"16,809",Petrol,Manual,15.00 lakh,GJ-27
+KIA SONET HTX 1.5 AT,KIA,Ahmedabad,2022,"85,043",Diesel,Auto,8.68 lakh,GJ-01
+KIA SONET GTX PLUS 1.0 IMT,KIA,Ahmedabad,2021,"1,10,835",Petrol,Manual,6.53 lakh,GJ-27
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Ahmedabad,2023,"1,55,191",Diesel,Manual,10.70 lakh,MP-04
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2021,"64,773",Petrol,Auto,7.90 lakh,GJ-01
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Ahmedabad,2021,"76,205",Petrol,Auto,9.04 lakh,GJ-03
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Ahmedabad,2022,"29,945",Petrol,Auto,7.30 lakh,GJ-27
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Ahmedabad,2021,"91,107",Diesel,Manual,7.12 lakh,GJ-14
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Ahmedabad,2023,"68,159",Petrol,Auto,7.11 lakh,GJ-01
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Ahmedabad,2021,"87,279",Petrol,Auto,6.27 lakh,GJ-27
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Ahmedabad,2021,"65,562",Diesel,Manual,7.39 lakh,GJ-23
+Mahindra SCORPIO-N Z8 L DIESEL AT 2WD 7 STR,Mahindra,Ahmedabad,2023,"1,03,415",Diesel,Auto,17.32 lakh,GJ-01
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Ahmedabad,2023,"49,576",Diesel,Manual,12.22 lakh,GJ-01
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Ahmedabad,2022,"69,288",Petrol,Manual,6.86 lakh,GJ-05
+Mahindra XUV700 AX 5 P AT 5 STR,Mahindra,Ahmedabad,2022,"39,419",Petrol,Auto,12.42 lakh,GJ-01
+Mahindra XUV500 W9,Mahindra,Ahmedabad,2019,"1,02,442",Diesel,Manual,7.51 lakh,GJ-27
+Mahindra MARAZZO M8 7 STR,Mahindra,Ahmedabad,2018,"1,31,906",Diesel,Manual,5.77 lakh,GJ-12
+Mahindra Kuv100 K2 6 STR,Mahindra,Ahmedabad,2017,"64,788",Petrol,Manual,2.36 lakh,GJ-18
+Mahindra MARAZZO M 6 + 8 STR,Mahindra,Ahmedabad,2020,"1,81,097",Diesel,Manual,6.25 lakh,GJ-06
+Mahindra XUV500 W10,Mahindra,Ahmedabad,2015,"98,967",Diesel,Manual,4.01 lakh,GJ-27
+Mahindra XUV500 W10 AWD,Mahindra,Ahmedabad,2015,"1,36,758",Diesel,Manual,4.65 lakh,GJ-01
+Mahindra TUV300 T8,Mahindra,Ahmedabad,2015,"87,153",Diesel,Manual,3.30 lakh,GJ-01
+Mahindra Kuv100 K4 D 6 STR,Mahindra,Ahmedabad,2017,"1,38,621",Diesel,Manual,1.70 lakh,GJ-01
+Mahindra XUV500 W8,Mahindra,Ahmedabad,2013,"1,65,890",Diesel,Manual,4.86 lakh,KA-03
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Ahmedabad,2020,"79,741",Petrol,Manual,3.20 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2020,"25,312",Petrol,Manual,5.08 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Ahmedabad,2021,"70,543",Petrol,Auto,5.50 lakh,GJ-18
+Honda Amaze 1.2L I-VTEC VX,Honda,Ahmedabad,2019,"89,699",Petrol,Manual,4.78 lakh,GJ-01
+Honda City 1.5L I-VTEC ZX CVT,Honda,Ahmedabad,2023,"68,720",Petrol,Auto,9.62 lakh,GJ-36
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2015,"85,815",Petrol,Manual,2.46 lakh,GJ-01
+Honda Brio S MT,Honda,Ahmedabad,2016,"37,242",Petrol,Manual,3.22 lakh,GJ-04
+Honda Amaze 1.2L I-VTEC SX,Honda,Ahmedabad,2014,"50,185",Petrol,Manual,2.53 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC VX,Honda,Ahmedabad,2022,"93,263",Petrol,Manual,5.33 lakh,GJ-01
+Honda Amaze 1.5L I-DTEC S,Honda,Ahmedabad,2015,"86,973",Diesel,Manual,3.12 lakh,GJ-01
+Honda ELEVATE ZX CVT,Honda,Ahmedabad,2023,"29,260",Petrol,Auto,11.13 lakh,GJ-38
+Honda Brio S MT,Honda,Ahmedabad,2013,"92,408",Petrol,Manual,2.07 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Ahmedabad,2024,"33,785",CNG,Auto,6.76 lakh,GJ-05
+Honda WR-V 1.2L I-VTEC S MT,Honda,Ahmedabad,2019,"87,884",Petrol,Manual,4.43 lakh,WR-V
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Ahmedabad,2017,"70,072",Petrol,Manual,3.89 lakh,GJ-27
+Honda City 1.5L I-VTEC ZX CVT,Honda,Ahmedabad,2024,"38,557",Petrol,Auto,10.78 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC V CVT,Honda,Ahmedabad,2019,"82,978",CNG,Auto,4.42 lakh,GJ-02
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2018,"66,860",Petrol,Manual,3.99 lakh,GJ-01
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2018,"54,663",Petrol,Manual,4.20 lakh,GJ-27
+Honda City 1.5L I-VTEC VX CVT,Honda,Ahmedabad,2019,"94,378",Petrol,Auto,6.20 lakh,GJ-38
+Honda City 1.5L I-VTEC ZX,Honda,Ahmedabad,2024,"41,746",Petrol,Manual,9.55 lakh,GJ-24
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2013,"46,213",Petrol,Manual,2.04 lakh,GJ-01
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Ahmedabad,2014,"97,429",CNG,Manual,2.70 lakh,GJ-01
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Ahmedabad,2014,"75,961",Petrol,Manual,3.07 lakh,GJ-27
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Ahmedabad,2016,"81,114",Petrol,Auto,3.44 lakh,GJ-01
+Volkswagen T-ROC 1.5 TSI AT,Volkswagen,Ahmedabad,2021,"95,934",Petrol,Auto,9.85 lakh,GJ-04
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Ahmedabad,2014,"1,25,692",Diesel,Manual,2.20 lakh,GJ-18
+Volkswagen Vento COMFORTLINE DIESEL 1.6,Volkswagen,Ahmedabad,2013,"1,05,367",Diesel,Manual,2.20 lakh,GJ-01
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Ahmedabad,2014,"1,77,741",Diesel,Manual,2.00 lakh,GJ-01
+Volkswagen Ameo TRENDLINE 1.0L,Volkswagen,Ahmedabad,2019,"1,04,239",Petrol,Manual,3.40 lakh,GJ-05
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Ahmedabad,2015,"1,05,556",Diesel,Manual,2.74 lakh,GJ-01
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Ahmedabad,2023,"54,815",Petrol,Auto,15.50 lakh,GJ-01
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Ahmedabad,2011,"1,15,417",Petrol,Manual,1.40 lakh,GJ-23
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Ahmedabad,2022,"15,557",Petrol,Auto,10.63 lakh,GJ-01
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Ahmedabad,2013,"2,81,861",Diesel,Manual,2.02 lakh,GJ-01
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2012,"1,07,873",Petrol,Manual,1.50 lakh,MH-04
+Volkswagen VIRTUS HIGHLINE TSI 1.0 MT,Volkswagen,Ahmedabad,2024,"38,600",Petrol,Manual,10.00 lakh,GJ-02
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Ahmedabad,2023,"43,342",Petrol,Auto,9.91 lakh,GJ-05
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2012,"65,811",Petrol,Manual,1.10 lakh,GJ-05
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Ahmedabad,2013,"76,984",Petrol,Auto,1.87 lakh,GJ-01
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Ahmedabad,2023,"46,233",Petrol,Auto,12.60 lakh,GJ-27
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2017,"1,05,100",Petrol,Manual,1.98 lakh,GJ-27
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2017,"79,820",Petrol,Manual,2.27 lakh,GJ-16
+Renault Kwid RXL,Renault,Ahmedabad,2017,"34,425",Petrol,Manual,1.88 lakh,GJ-01
+Renault Kwid RXT 1.0 (O),Renault,Ahmedabad,2018,"58,493",Petrol,Manual,2.57 lakh,GJ-01
+Renault Kiger RXZ TURBO MT,Renault,Ahmedabad,2021,"56,302",Petrol,Manual,4.60 lakh,GJ-05
+Renault Kwid 1.0 RXL 02 Anniversary Edition,Renault,Ahmedabad,2017,"99,514",Petrol,Manual,1.50 lakh,GJ-18
+Renault Kwid RXT 1.0,Renault,Ahmedabad,2016,"72,533",Petrol,Manual,1.63 lakh,GJ-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Ahmedabad,2017,"49,793",Petrol,Auto,2.18 lakh,GJ-01
+Renault Kwid RXT 1.0 AMT (O),Renault,Ahmedabad,2021,"27,947",Petrol,Auto,3.43 lakh,GJ-01
+Renault Duster RXE PETROL,Renault,Ahmedabad,2018,"77,784",Petrol,Manual,3.53 lakh,GJ-38
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2016,"63,398",Petrol,Manual,1.74 lakh,GJ-38
+Renault TRIBER RXE MT,Renault,Ahmedabad,2021,"37,103",Petrol,Manual,3.66 lakh,GJ-27
+Renault Kiger RXZ AMT,Renault,Ahmedabad,2022,"59,345",Petrol,Auto,5.07 lakh,GJ-27
+Renault Kiger RXT MT,Renault,Ahmedabad,2021,"12,045",Petrol,Manual,4.01 lakh,OD-14
+Renault Duster RXL PETROL,Renault,Ahmedabad,2016,"73,360",Petrol,Manual,3.61 lakh,GJ-18
+Renault TRIBER RXT AMT,Renault,Ahmedabad,2020,"73,734",Petrol,Auto,4.42 lakh,GJ-01
+Renault Kwid CLIMBER 1.0 (O),Renault,Ahmedabad,2020,"1,04,598",Petrol,Manual,2.56 lakh,GJ-02
+Renault Kwid RXL,Renault,Ahmedabad,2015,"77,997",Petrol,Manual,1.47 lakh,GJ-01
+Renault Kwid RXL,Renault,Ahmedabad,2019,"68,218",Petrol,Manual,2.20 lakh,RJ-27
+Renault Duster RXS 1.5 PETROL MT,Renault,Ahmedabad,2020,"40,689",Petrol,Manual,5.14 lakh,GJ-01
+Maruti Swift ZXI,Maruti,Chennai,2015,"90,074",Petrol,Manual,4.39 lakh,TN-06
+Maruti Alto K10 VXI AMT,Maruti,Chennai,2023,"40,794",Petrol,Auto,4.69 lakh,TN-05
+Maruti Alto 800 LXI,Maruti,Chennai,2018,"32,786",Petrol,Manual,2.82 lakh,TN-02
+Maruti Baleno ZETA CVT PETROL 1.2,Maruti,Chennai,2017,"55,572",Petrol,Auto,5.00 lakh,TN-07
+Maruti Alto 800 VXI,Maruti,Chennai,2016,"94,595",Petrol,Manual,2.44 lakh,TN-07
+Maruti Swift VXI,Maruti,Chennai,2015,"33,086",Petrol,Manual,4.34 lakh,TN-14
+Maruti Swift VXI O,Maruti,Chennai,2017,"1,48,173",Petrol,Manual,3.92 lakh,TN-05
+Maruti Alto 800 LXI,Maruti,Chennai,2016,"71,116",Petrol,Manual,2.56 lakh,TN-05
+Maruti Dzire VXi CNG,Maruti,Chennai,2025,"38,618",CNG,Manual,8.10 lakh,TN-25
+Maruti S Cross ZETA AT 1.5,Maruti,Chennai,2022,"49,685",Petrol,Auto,8.35 lakh,TN-11
+Maruti Swift VXI,Maruti,Chennai,2015,"68,021",Petrol,Manual,4.21 lakh,TN-05
+Maruti Baleno ZETA CNG 1.2L,Maruti,Chennai,2024,"68,962",CNG,Manual,7.33 lakh,TN-01
+Maruti Swift VDI,Maruti,Chennai,2014,"1,18,548",Diesel,Manual,4.39 lakh,TN-18
+Maruti Swift VXI,Maruti,Chennai,2015,"46,984",Petrol,Manual,4.15 lakh,TN-04
+Maruti Alto K10 VXI,Maruti,Chennai,2017,"39,674",Petrol,Manual,3.46 lakh,TN-09
+Maruti Swift Dzire VXI,Maruti,Chennai,2013,"1,04,913",Petrol,Manual,3.02 lakh,TN-07
+Maruti Swift VXI,Maruti,Chennai,2017,"1,02,739",Petrol,Manual,4.50 lakh,TN-02
+Maruti Alto K10 VXI AMT,Maruti,Chennai,2019,"65,141",Petrol,Auto,3.81 lakh,TN-11
+Maruti Swift ZXI PLUS,Maruti,Chennai,2024,"15,414",Petrol,Manual,7.87 lakh,TN-02
+Maruti Swift VXI,Maruti,Chennai,2023,"35,519",Petrol,Manual,6.42 lakh,TN-87
+Hyundai Creta SX PLUS AT 1.6 PETROL,Hyundai,Chennai,2017,"1,47,736",Petrol,Auto,5.57 lakh,TN-14
+Hyundai Grand i10 MAGNA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2016,"67,846",Petrol,Auto,3.49 lakh,TN-50
+Hyundai ALCAZAR 1.5 SIGNATURE (O) AT 7STR,Hyundai,Chennai,2023,"1,14,379",Diesel,Auto,14.99 lakh,TN-11
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Chennai,2015,"91,775",Petrol,Manual,3.36 lakh,TN-11
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Chennai,2019,"26,644",Petrol,Manual,4.34 lakh,TN-04
+Hyundai Creta 1.5 S (O) MPi iVT,Hyundai,Chennai,2026,"1,296",Petrol,Auto,17.49 lakh,TN-22
+Hyundai VENUE S(O) 1.2,Hyundai,Chennai,2023,"36,935",Petrol,Manual,7.85 lakh,TN-02
+Hyundai VENUE SX (O) 1.0 TURBO DCT,Hyundai,Chennai,2023,"34,517",Petrol,Auto,10.01 lakh,TN-14
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Chennai,2026,"6,414",Petrol,Manual,8.54 lakh,TN-21
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Chennai,2015,"1,12,766",Petrol,Manual,3.71 lakh,TN-85
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Chennai,2017,"42,254",Petrol,Manual,5.23 lakh,TN-75
+Hyundai Elite i20 ASTA 1.2,Hyundai,Chennai,2018,"48,797",Petrol,Manual,5.45 lakh,TN-07
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2015,"1,05,642",Petrol,Auto,3.39 lakh,TN-07
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2015,"78,949",Petrol,Auto,3.53 lakh,TN-12
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Chennai,2017,"26,057",Petrol,Manual,4.28 lakh,TN-12
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2016,"99,536",Petrol,Auto,3.78 lakh,TN-11
+Hyundai ALCAZAR PLATINUM 1.5 MT 7STR,Hyundai,Chennai,2021,"1,08,313",Diesel,Manual,12.26 lakh,TN-03
+Hyundai Grand i10 SPORTZ (O) 1.2 KAPPA VTVT,Hyundai,Chennai,2017,"79,663",Petrol,Manual,3.84 lakh,TN-23
+Hyundai Grand i10 ASTA (O) 1.2 KAPPA VTVT,Hyundai,Chennai,2016,"1,39,844",Petrol,Manual,3.42 lakh,TN-30
+Hyundai Elite i20 ASTA 1.2,Hyundai,Chennai,2014,"51,064",Petrol,Manual,4.53 lakh,TN-07
+Tata PUNCH ACCOMPLISHED SUNROOF MT,Tata,Chennai,2023,"78,662",Petrol,Manual,6.33 lakh,TN-21
+Tata Tiago XT PETROL,Tata,Chennai,2018,"71,162",Petrol,Manual,3.73 lakh,TN-19
+Tata Harrier XZA 2.0L,Tata,Chennai,2021,"84,672",Diesel,Auto,11.97 lakh,TN-19
+Tata Tiago XZ PLUS PETROL,Tata,Chennai,2022,"28,711",Petrol,Manual,5.62 lakh,TN-10
+Tata Tiago XZ PETROL,Tata,Chennai,2020,"65,040",Petrol,Manual,4.25 lakh,TN-12
+Tata ALTROZ XE PLUS PETROL,Tata,Chennai,2022,"40,932",Petrol,Manual,5.02 lakh,TN-05
+Tata ALTROZ XT PETROL,Tata,Chennai,2022,"53,544",Petrol,Manual,5.54 lakh,TN-23
+Tata ALTROZ XZ PLUS SUNROOF CNG,Tata,Chennai,2023,"53,345",CNG,Manual,7.19 lakh,TN-23
+Tata Tiago XTA PETROL,Tata,Chennai,2019,"63,103",Petrol,Auto,4.03 lakh,TN-05
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Chennai,2022,"46,529",Petrol,Auto,7.70 lakh,TN-84
+Tata Tiago XM CNG,Tata,Chennai,2022,"1,10,756",CNG,Manual,4.12 lakh,TN-85
+Tata NEXON XZ PLUS PETROL,Tata,Chennai,2022,"45,330",Petrol,Manual,6.76 lakh,TN-85
+Tata Indica EV2 LS,Tata,Chennai,2013,"97,054",Diesel,Manual,1.90 lakh,TN-37
+Tata Tiago XT PETROL,Tata,Chennai,2022,"54,274",Petrol,Manual,4.66 lakh,TN-13
+Tata NEXON XZA PLUS PETROL,Tata,Chennai,2023,"36,362",Petrol,Auto,7.43 lakh,TN-12
+Tata Tiago XT PETROL,Tata,Chennai,2023,"37,985",Petrol,Manual,5.18 lakh,TN-11
+Tata NEXON XMA SUNROOF PETROL,Tata,Chennai,2023,"96,222",Petrol,Auto,6.29 lakh,TN-11
+Tata Harrier XZA PLUS O DARK EDITION,Tata,Chennai,2023,"51,643",Diesel,Auto,14.75 lakh,TN-14
+Tata Tiago XZ PETROL,Tata,Chennai,2018,"57,140",Petrol,Manual,3.60 lakh,TN-13
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Chennai,2023,"67,057",Petrol,Auto,7.92 lakh,TN-05
+KIA SELTOS GTX AT 1.4 PETROL,KIA,Chennai,2019,"1,08,347",Petrol,Auto,8.48 lakh,TN-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Chennai,2021,"91,933",Petrol,Auto,10.20 lakh,TN-01
+KIA SELTOS HTK PLUS 1.5,KIA,Chennai,2022,"92,701",Petrol,Manual,9.30 lakh,TN-14
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Chennai,2022,"28,381",Petrol,Manual,8.90 lakh,TN-14
+KIA SELTOS HTX 1.5 PETROL,KIA,Chennai,2022,"44,481",Petrol,Manual,10.33 lakh,TN-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Chennai,2020,"90,440",Petrol,Auto,10.00 lakh,TN-10
+KIA SELTOS HTK 1.5 DIESEL,KIA,Chennai,2022,"1,24,632",Diesel,Manual,7.74 lakh,TN-05
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Chennai,2020,"1,35,138",Diesel,Manual,9.01 lakh,TN-13
+KIA SONET GTX PLUS 1.0 IMT,KIA,Chennai,2021,"76,451",Petrol,Manual,7.84 lakh,TN-14
+KIA SELTOS GTX Plus 1.5 Turbo Petrol DCT,KIA,Chennai,2023,"71,475",Petrol,Auto,13.31 lakh,TN-14
+KIA CARENS Luxury Plus 1.5 Diesel AT 7 STR,KIA,Chennai,2024,"38,210",Diesel,Auto,16.61 lakh,TN-12
+KIA CARENS LUXURY PLUS 1.4 PETROL DCT 6 STR,KIA,Chennai,2022,"70,533",Petrol,Auto,13.12 lakh,TN-10
+KIA CARENS LUXURY PLUS 1.4 PETROL 7 STR,KIA,Chennai,2023,"59,875",Petrol,Manual,13.38 lakh,TN-11
+KIA CARENS LUXURY PLUS 1.5 DIESEL AT 6 STR,KIA,Chennai,2022,"1,30,574",Diesel,Auto,12.87 lakh,TN-07
+KIA SONET HTX PLUS 1.5,KIA,Chennai,2023,"1,36,225",Diesel,Manual,8.39 lakh,TN-14
+KIA SONET GTX PLUS 1.5,KIA,Chennai,2022,"81,293",Diesel,Manual,9.90 lakh,TN-11
+KIA SONET GTX PLUS 1.0 DCT,KIA,Chennai,2020,"40,657",Petrol,Auto,7.98 lakh,TN-02
+KIA SONET HTX 1.5 DIESEL IMT,KIA,Chennai,2024,"40,241",Diesel,Manual,10.16 lakh,TN-12
+KIA SONET HTX PLUS 1.5 DIESEL IMT,KIA,Chennai,2024,"27,607",Diesel,Manual,12.08 lakh,TN-14
+KIA SONET HTX 1.5 AT,KIA,Chennai,2021,"1,00,062",Diesel,Auto,8.96 lakh,TN-12
+Mahindra XUV700 AX 7 LUXURY P AT 7 STR,Mahindra,Chennai,2023,"14,007",Petrol,Auto,18.79 lakh,TN-38
+Mahindra Bolero B4,Mahindra,Chennai,2022,"69,814",Diesel,Manual,7.41 lakh,TN-01
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,"44,271",Petrol,Auto,7.16 lakh,TN-10
+Mahindra XUV700 AX3 D MT 5 STR,Mahindra,Chennai,2023,"81,214",Diesel,Manual,13.36 lakh,TN-74
+Mahindra XUV700 AX 5 P MT 5 STR,Mahindra,Chennai,2024,"29,767",Petrol,Manual,15.23 lakh,TN-07
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2020,"48,101",Petrol,Manual,7.10 lakh,TN-22
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,"78,689",Petrol,Auto,6.74 lakh,TN-10
+Mahindra Bolero B4,Mahindra,Chennai,2022,"1,21,158",Diesel,Manual,6.85 lakh,TN-13
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2019,"43,814",Petrol,Manual,7.47 lakh,TN-07
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Chennai,2023,"52,480",Petrol,Auto,8.43 lakh,TN-02
+Mahindra KUV 100 NXT K8 D 6 STR,Mahindra,Chennai,2018,"71,465",Diesel,Manual,3.48 lakh,TN-12
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2021,"34,774",Petrol,Manual,7.78 lakh,TN-01
+Mahindra Bolero POWER PLUS ZLX,Mahindra,Chennai,2018,"66,600",Diesel,Manual,6.60 lakh,TN-07
+Mahindra MARAZZO M2 7STR,Mahindra,Chennai,2020,"44,313",Diesel,Manual,7.43 lakh,TN-07
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,"44,044",Petrol,Auto,7.29 lakh,TN-10
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Chennai,2021,"96,819",Petrol,Auto,11.03 lakh,TN-02
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Chennai,2024,"32,691",Diesel,Manual,9.78 lakh,TN-22
+Mahindra XUV500 W10 AT,Mahindra,Chennai,2018,"1,00,593",Diesel,Auto,8.93 lakh,TN-56
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Chennai,2018,"37,188",Petrol,Manual,3.68 lakh,TN-04
+Mahindra KUV 100 NXT K8 P 6 STR DUAL TONE,Mahindra,Chennai,2018,"64,228",Petrol,Manual,3.96 lakh,TN-72
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2018,"66,132",Petrol,Auto,5.35 lakh,TN-01
+Honda Amaze 1.5L I-DTEC VX CVT,Honda,Chennai,2020,"1,32,424",Diesel,Auto,6.23 lakh,TN-10
+Honda Amaze 1.2L I-VTEC SX,Honda,Chennai,2016,"59,978",Petrol,Manual,4.19 lakh,TN-07
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2018,"58,483",Petrol,Auto,4.95 lakh,TN-01
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,"1,03,383",Petrol,Auto,7.22 lakh,TN-23
+Honda Amaze 1.2L I-VTEC S,Honda,Chennai,2018,"1,16,177",Petrol,Manual,4.21 lakh,TN-14
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,"62,198",Petrol,Auto,7.21 lakh,TN-25
+Honda Amaze 1.2L I-VTEC VX,Honda,Chennai,2015,"77,055",Petrol,Manual,3.54 lakh,TN-10
+Honda Amaze 1.5L I-DTEC VX,Honda,Chennai,2013,"88,564",Diesel,Manual,3.41 lakh,TN-09
+Honda Amaze 1.5L I-DTEC V CVT,Honda,Chennai,2018,"98,473",Diesel,Auto,5.28 lakh,TN-14
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,"54,118",Petrol,Auto,7.10 lakh,TN-10
+Honda Amaze 1.2L I-VTEC S AT,Honda,Chennai,2014,"47,901",Petrol,Auto,3.90 lakh,TN-07
+Honda City 1.5L I-VTEC VX,Honda,Chennai,2021,"37,625",Petrol,Manual,8.68 lakh,TN-06
+Honda City 1.5L I-VTEC SV CVT,Honda,Chennai,2017,"51,266",Petrol,Auto,5.80 lakh,TN-05
+Honda City 1.5L I-VTEC VX,Honda,Chennai,2021,"93,949",Petrol,Manual,7.94 lakh,TN-11
+Honda City 1.5L I-VTEC SV CVT,Honda,Chennai,2016,"88,045",Petrol,Auto,5.09 lakh,TN-02
+Honda City 1.5L I-VTEC ZX,Honda,Chennai,2019,"1,13,426",Petrol,Manual,7.07 lakh,TN-68
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2018,"75,590",Petrol,Auto,4.67 lakh,TN-14
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2017,"86,028",Petrol,Auto,5.12 lakh,TN-06
+Honda Jazz 1.2L I-VTEC V,Honda,Chennai,2017,"73,087",Petrol,Manual,4.31 lakh,TN-07
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Chennai,2022,"33,385",Petrol,Auto,11.83 lakh,TN-73
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Chennai,2016,"1,09,026",Petrol,Manual,4.61 lakh,TN-18
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Chennai,2018,"1,25,917",Petrol,Manual,4.72 lakh,TN-22
+Volkswagen Polo 1.0 GT TSI AT,Volkswagen,Chennai,2020,"1,23,747",Petrol,Auto,6.36 lakh,TN-13
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Chennai,2019,"63,675",Petrol,Manual,5.13 lakh,TN-10
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Chennai,2015,"1,29,883",Diesel,Manual,4.03 lakh,TN-10
+Volkswagen Vento HIGHLINE 1.5 AT,Volkswagen,Chennai,2015,"1,00,309",Diesel,Auto,4.81 lakh,TN-02
+Volkswagen Vento HIGHLINE 1.0L TSI,Volkswagen,Chennai,2021,"49,343",Petrol,Manual,6.36 lakh,TN-04
+Volkswagen Vento 1.2 TSI HIGHLINE PLUS AT,Volkswagen,Chennai,2017,"1,38,455",Petrol,Auto,4.31 lakh,TN-12
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Chennai,2014,"69,559",Diesel,Manual,4.07 lakh,TN-11
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Chennai,2022,"28,727",Petrol,Auto,11.37 lakh,TN-06
+Volkswagen VIRTUS TOPLINE TSI 1.0 AT,Volkswagen,Chennai,2024,"25,536",Petrol,Auto,13.85 lakh,TN-13
+Volkswagen VIRTUS HIGHLINE TSI 1.0 MT,Volkswagen,Chennai,2022,"99,972",Petrol,Manual,9.09 lakh,TN-24
+Volkswagen TAIGUN GT Line 1.0L TSI MT,Volkswagen,Chennai,2024,"29,885",Petrol,Manual,11.16 lakh,TN-11
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Chennai,2022,"93,179",Petrol,Auto,10.15 lakh,TN-13
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Chennai,2023,"77,773",Petrol,Auto,11.66 lakh,TN-10
+Volkswagen Ameo HIGHLINE1.2L,Volkswagen,Chennai,2017,"65,267",Petrol,Manual,4.28 lakh,TN-14
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Chennai,2015,"70,038",Petrol,Auto,4.90 lakh,TN-22
+Volkswagen Ameo TRENDLINE 1.5L,Volkswagen,Chennai,2019,"98,018",Diesel,Manual,5.44 lakh,TN-11
+Volkswagen Polo GT TSI AT,Volkswagen,Chennai,2016,"59,673",Petrol,Auto,4.92 lakh,TN-06
+Renault Kwid RXL 1.0 (O),Renault,Chennai,2024,"39,451",Petrol,Manual,4.20 lakh,TN-09
+Renault TRIBER RXT,Renault,Chennai,2022,"61,972",Petrol,Manual,5.21 lakh,TN-83
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,"87,267",Petrol,Manual,3.43 lakh,TN-20
+Renault Kwid RXL,Renault,Chennai,2016,"86,187",Petrol,Manual,2.47 lakh,TN-23
+Renault Kwid CLIMBER 1.0 AMT,Renault,Chennai,2017,"28,929",Petrol,Auto,3.28 lakh,TN-10
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,"34,956",Petrol,Manual,3.62 lakh,TN-97
+Renault Kiger RXE MT,Renault,Chennai,2021,"1,08,181",Petrol,Manual,4.18 lakh,TN-25
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2024,"17,518",Petrol,Auto,5.03 lakh,TN-11
+Renault Kiger RXL AMT,Renault,Chennai,2025,"6,653",Petrol,Auto,6.52 lakh,TN-12
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2016,"57,034",Petrol,Auto,3.02 lakh,TN-07
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Chennai,2021,"59,174",Petrol,Auto,3.68 lakh,TN-13
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,"52,456",Petrol,Manual,3.53 lakh,TN-21
+Renault Kwid RXL 1.0,Renault,Chennai,2022,"86,986",Petrol,Manual,3.18 lakh,TN-18
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2017,"25,258",Petrol,Auto,2.66 lakh,TN-09
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2023,"32,132",Petrol,Auto,4.08 lakh,TN-49
+Renault Kwid RXT 1.0,Renault,Chennai,2016,"60,902",Petrol,Manual,2.50 lakh,TN-20
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2023,"28,113",Petrol,Auto,4.51 lakh,TN-18
+Renault Kwid RXT 1.0,Renault,Chennai,2017,"56,915",Petrol,Manual,3.13 lakh,TN-85
+Renault Kwid RXL,Renault,Chennai,2017,"77,764",Petrol,Manual,2.11 lakh,TN-05
+Renault Kwid RXT 0.8,Renault,Chennai,2017,"29,534",Petrol,Manual,2.78 lakh,TN-13
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2017,"36,304",Petrol,Manual,3.29 lakh,MH-12
+Maruti Baleno DELTA PETROL 1.2,Maruti,Pune,2021,"59,801",Petrol,Manual,5.57 lakh,MH-14
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2013,"37,928",Petrol,Manual,2.47 lakh,MH-12
+Maruti Swift VXI,Maruti,Pune,2021,"58,964",Petrol,Manual,5.41 lakh,MH-34
+Maruti Ertiga ZDI,Maruti,Pune,2014,"96,133",Diesel,Manual,5.22 lakh,MH-14
+Maruti Swift VXI O,Maruti,Pune,2017,"35,524",Petrol,Manual,4.54 lakh,MH-14
+Maruti Ertiga ZXI AT SHVS,Maruti,Pune,2021,"91,510",Petrol,Auto,7.70 lakh,MH-14
+Maruti Swift ZXI AMT,Maruti,Pune,2020,"70,311",Petrol,Auto,5.72 lakh,MH-14
+Maruti Wagon R 1.0 LXI CNG,Maruti,Pune,2018,"73,404",CNG,Manual,3.16 lakh,MH-14
+Maruti Swift Dzire VXI,Maruti,Pune,2015,"34,353",Petrol,Manual,3.70 lakh,MH-12
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Pune,2019,"1,33,043",Petrol,Auto,4.89 lakh,MH-12
+Maruti Ertiga ZXI,Maruti,Pune,2013,"72,229",Petrol,Manual,4.25 lakh,MH-49
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2015,"87,390",Petrol,Manual,2.55 lakh,MH-29
+Maruti Ertiga VXI,Maruti,Pune,2013,"49,604",Petrol,Manual,3.85 lakh,MH-12
+Maruti Ciaz SIGMA 1.5 SHVS MT  PETROL,Maruti,Pune,2020,"7,271",Petrol,Manual,6.34 lakh,MH-48
+Maruti Baleno ALPHA 1.2 AGS,Maruti,Pune,2022,"38,873",Petrol,Auto,6.98 lakh,MH-12
+Maruti Vitara Brezza VXI,Maruti,Pune,2022,"81,081",Petrol,Manual,6.65 lakh,MH-40
+Maruti Swift VXI,Maruti,Pune,2020,"1,18,599",Petrol,Manual,4.59 lakh,MH-04
+Maruti Swift VXI,Maruti,Pune,2016,"58,441",Petrol,Manual,3.70 lakh,MH-12
+Maruti Wagon R 1.0 LXI,Maruti,Pune,2016,"72,598",Petrol,Manual,2.42 lakh,MH-14
+Hyundai VENUE SX 1.0 (O) TURBO IMT,Hyundai,Pune,2021,"71,443",Petrol,Manual,6.44 lakh,MH-16
+Hyundai Creta SX TECH 1.5 PETROL,Hyundai,Pune,2024,"26,222",Petrol,Manual,12.31 lakh,MH-12
+Hyundai Elite i20 MAGNA 1.2,Hyundai,Pune,2016,"76,239",Petrol,Manual,3.16 lakh,MH-47
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Pune,2017,"67,917",Petrol,Manual,3.89 lakh,MH-33
+Hyundai Verna SX 1.5 VTVT,Hyundai,Pune,2022,"56,383",Petrol,Manual,8.36 lakh,MH-14
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Pune,2016,"96,851",Petrol,Manual,5.19 lakh,MH-12
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Pune,2017,"40,302",Petrol,Manual,3.90 lakh,MH-34
+Hyundai VENUE SX 1.0 TURBO,Hyundai,Pune,2021,"43,717",Petrol,Manual,6.40 lakh,MH-49
+Hyundai Creta SX PLUS AT 1.6 PETROL,Hyundai,Pune,2016,"73,138",Petrol,Auto,5.57 lakh,MH-46
+Hyundai Creta SX (O) 1.6 DIESEL,Hyundai,Pune,2016,"53,531",Diesel,Manual,7.49 lakh,MH-46
+Hyundai Verna 1.4 EX PETROL,Hyundai,Pune,2018,"68,621",Petrol,Manual,5.49 lakh,MH-12
+Hyundai Elite i20 MAGNA EXECUTIVE 1.2,Hyundai,Pune,2017,"85,515",Petrol,Manual,4.31 lakh,MH-31
+Hyundai VENUE SX 1.0 (O) TURBO IMT,Hyundai,Pune,2021,"67,414",CNG,Manual,7.34 lakh,MH-14
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Pune,2018,"74,759",Petrol,Manual,5.79 lakh,MH-02
+Hyundai Creta SX AT 1.6 PETROL,Hyundai,Pune,2018,"48,366",Petrol,Auto,7.86 lakh,MH-12
+Hyundai Creta EX 1.5 PETROL,Hyundai,Pune,2021,"41,115",Petrol,Manual,8.29 lakh,MH-14
+Hyundai Elite i20 MAGNA PLUS 1.2,Hyundai,Pune,2019,"22,810",Petrol,Manual,4.39 lakh,MH-01
+Hyundai Xcent S 1.2 SPECIAL EDITION,Hyundai,Pune,2016,"37,958",Petrol,Manual,3.33 lakh,MH-14
+Hyundai Creta SX (O) 1.6 PETROL,Hyundai,Pune,2018,"28,894",Petrol,Manual,7.25 lakh,MH-02
+Hyundai Creta SX 1.5 DIESEL,Hyundai,Pune,2021,"84,418",Diesel,Manual,10.82 lakh,MH-05
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2020,"59,767",Petrol,Manual,3.81 lakh,MH-20
+Tata NEXON XZA PLUS (O) PETROL,Tata,Pune,2022,"16,211",Petrol,Auto,8.54 lakh,MH-12
+Tata Nano TWIST XTA,Tata,Pune,2016,"28,626",Petrol,Auto,1.95 lakh,MH-12
+Tata Tiago XZ PLUS CNG,Tata,Pune,2022,"53,276",CNG,Manual,5.53 lakh,MH-14
+Tata PUNCH ADVENTURE MT,Tata,Pune,2023,"35,953",Petrol,Manual,5.40 lakh,MH-04
+Tata Tiago XE PETROL,Tata,Pune,2018,"32,303",Petrol,Manual,3.52 lakh,MH-12
+Tata NEXON XZ PLUS PETROL,Tata,Pune,2018,"60,474",Petrol,Manual,5.20 lakh,MH-12
+Tata Tiago XZ PETROL,Tata,Pune,2018,"77,165",Petrol,Manual,3.28 lakh,MH-27
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2021,"41,737",Petrol,Manual,5.34 lakh,MH-12
+Tata NEXON XM PLUS SUNROOF PETROL,Tata,Pune,2023,"33,426",Petrol,Manual,6.92 lakh,MH-12
+Tata PUNCH CREATIVE  AMT,Tata,Pune,2021,"33,022",Petrol,Auto,5.44 lakh,MH-01
+Tata NEXON XZ PLUS LUX SUNROOF RED DARK PETROL,Tata,Pune,2023,"1,01,260",Petrol,Manual,7.16 lakh,MH-32
+Tata NEXON Pure 1.5 Revotorq 6AMT,Tata,Pune,2024,"38,299",Diesel,Auto,8.88 lakh,MH-31
+Tata Tiago XZ PLUS CNG,Tata,Pune,2023,"1,24,392",CNG,Manual,5.12 lakh,MH-45
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2020,"96,876",Petrol,Manual,3.80 lakh,MH-10
+Tata TIGOR XZ PLUS CNG,Tata,Pune,2023,"54,114",CNG,Manual,6.02 lakh,MH-12
+Tata PUNCH CREATIVE  MT,Tata,Pune,2022,"44,930",Petrol,Manual,6.41 lakh,MH-12
+Tata NEXON SMART+ 1.2 PETROL,Tata,Pune,2024,"28,696",Petrol,Manual,7.49 lakh,MH-14
+Tata NEXON XM PETROL,Tata,Pune,2022,"6,305",Petrol,Manual,6.49 lakh,MH-14
+Tata Tiago XE PETROL,Tata,Pune,2016,"43,033",Petrol,Manual,3.22 lakh,MH-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Pune,2020,"52,616",Petrol,Manual,7.60 lakh,MH-03
+KIA SONET GTX PLUS 1.5 AT,KIA,Pune,2020,"80,455",Diesel,Auto,8.47 lakh,MH-12
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2022,"60,532",Petrol,Auto,9.35 lakh,MH-12
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2020,"54,251",Petrol,Auto,8.49 lakh,MH-12
+KIA SONET HTX 1.0 DCT,KIA,Pune,2022,"1,16,351",Petrol,Auto,7.98 lakh,MH-14
+KIA SONET HTX PLUS 1.5,KIA,Pune,2022,"49,016",Diesel,Manual,8.88 lakh,MH-50
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2019,"45,781",Petrol,Auto,9.96 lakh,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2020,"78,781",Petrol,Auto,10.41 lakh,MH-14
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Pune,2022,"61,347",Diesel,Manual,9.79 lakh,MH-34
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Pune,2021,"75,439",Diesel,Auto,10.85 lakh,MH-14
+KIA SELTOS GTK 1.4 PETROL,KIA,Pune,2019,"37,477",Petrol,Manual,7.75 lakh,MH-12
+KIA SELTOS HTK 1.5 PETROL,KIA,Pune,2020,"1,11,608",Petrol,Manual,7.03 lakh,MH-14
+KIA SELTOS GTX PLUS 1.4 PETROL,KIA,Pune,2019,"1,25,943",Petrol,Manual,9.03 lakh,MH-09
+KIA SELTOS HTK 1.5 DIESEL IMT,KIA,Pune,2023,"96,736",Diesel,Manual,9.27 lakh,MH-12
+KIA CARENS PRESTIGE 1.4 PETROL 7 STR,KIA,Pune,2023,"74,288",Petrol,Manual,9.05 lakh,MH-14
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2023,"39,361",Petrol,Auto,8.98 lakh,MH-09
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Pune,2025,"30,582",Petrol,Manual,8.03 lakh,MH-51
+KIA SONET HTK PLUS 1.0 IMT,KIA,Pune,2022,"57,824",Petrol,Manual,7.59 lakh,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2019,"42,031",Petrol,Auto,11.10 lakh,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2022,"51,027",Petrol,Auto,14.00 lakh,MH-12
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Pune,2022,"71,517",Petrol,Manual,12.50 lakh,MH-12
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Pune,2022,"28,344",Petrol,Manual,6.59 lakh,MH-16
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Pune,2022,"18,906",Petrol,Manual,14.38 lakh,MH-14
+Mahindra XUV500 W6,Mahindra,Pune,2014,"98,811",Diesel,Manual,5.07 lakh,MH-14
+Mahindra XUV700 AX 7 LUXURY D AWD AT 7 STR,Mahindra,Pune,2023,"35,083",Diesel,Auto,19.63 lakh,MH-13
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Pune,2022,"46,751",Petrol,Auto,6.94 lakh,MH-14
+Mahindra XUV700 AX 5 D AT 7 STR,Mahindra,Pune,2022,"78,157",Diesel,Auto,14.82 lakh,MH-14
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Pune,2022,"38,559",Petrol,Auto,7.14 lakh,MH-14
+Mahindra Thar CRDE 4X4 AC,Mahindra,Pune,2015,"74,229",Diesel,Manual,5.29 lakh,MH-49
+Mahindra Kuv100 K2 6 STR,Mahindra,Pune,2016,"57,888",Petrol,Manual,2.19 lakh,MH-12
+Mahindra Kuv100 K4 5 STR,Mahindra,Pune,2016,"70,617",CNG,Manual,2.21 lakh,MH-08
+Mahindra XUV500 W10,Mahindra,Pune,2017,"44,939",Diesel,Manual,9.17 lakh,MH-14
+Mahindra Kuv100 K8 6 STR DUAL TONE,Mahindra,Pune,2017,"1,00,511",Petrol,Manual,2.70 lakh,MH-14
+Mahindra XUV500 W9,Mahindra,Pune,2017,"1,41,094",Diesel,Manual,6.63 lakh,MH-40
+Mahindra Kuv100 K8 6 STR,Mahindra,Pune,2017,"50,821",Petrol,Manual,3.28 lakh,MH-12
+Mahindra MARAZZO M 6 + 7 STR,Mahindra,Pune,2021,"79,760",Diesel,Manual,6.59 lakh,MH-23
+Mahindra Kuv100 K6 5 STR,Mahindra,Pune,2016,"70,375",Petrol,Manual,2.80 lakh,MH-16
+Mahindra Kuv100 K6 PLUS 6 STR,Mahindra,Pune,2016,"78,211",Petrol,Manual,2.70 lakh,MH-12
+Mahindra XUV500 W6,Mahindra,Pune,2017,"40,182",Diesel,Manual,6.50 lakh,MH-43
+Mahindra XUV 3XO MX2 Pro 1.2 L TCMPFI AT,Mahindra,Pune,2024,"49,610",Petrol,Auto,7.91 lakh,MH-14
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2022,"72,207",Petrol,Manual,6.25 lakh,MH-03
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2015,"1,40,840",Petrol,Manual,2.94 lakh,MH-12
+Honda City 1.5L I-VTEC ZX CVT,Honda,Pune,2017,"69,107",Petrol,Auto,6.34 lakh,MH-01
+Honda Amaze 1.2L I-VTEC V CVT,Honda,Pune,2019,"1,04,187",Petrol,Auto,4.70 lakh,MH-12
+Honda Mobilio 1.5L I-VTEC V,Honda,Pune,2014,"87,475",Petrol,Manual,3.78 lakh,MH-12
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2022,"22,668",Petrol,Manual,6.25 lakh,MH-12
+Honda City 1.5L I-VTEC ZX CVT,Honda,Pune,2019,"45,928",Petrol,Auto,6.60 lakh,MH-03
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Pune,2022,"44,067",Petrol,Auto,6.54 lakh,MH-14
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2016,"71,961",Petrol,Auto,4.52 lakh,MH-12
+Honda Amaze 1.2L I-VTEC S,Honda,Pune,2014,"51,723",Petrol,Manual,3.25 lakh,MH-12
+Honda Amaze 1.2L I-VTEC S,Honda,Pune,2016,"50,911",Petrol,Manual,3.02 lakh,MH-14
+Honda BR-V 1.5L I-VTEC VX,Honda,Pune,2016,"97,814",Petrol,Manual,4.70 lakh,BR-V
+Honda Brio S MT,Honda,Pune,2016,"38,146",Petrol,Manual,2.61 lakh,MH-16
+Honda Brio S MT,Honda,Pune,2014,"61,179",Petrol,Manual,2.44 lakh,MH-14
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2019,"63,357",Petrol,Auto,6.40 lakh,MH-12
+Honda Jazz 1.2L I-VTEC V AT,Honda,Pune,2016,"87,790",Petrol,Auto,4.00 lakh,MH-12
+Honda ELEVATE VX MT,Honda,Pune,2023,"82,587",Petrol,Manual,9.51 lakh,MH-09
+Honda City 1.5L I-VTEC VX,Honda,Pune,2015,"32,625",Petrol,Manual,4.77 lakh,MH-01
+Honda Civic 1.8L I-VTEC VX CVT,Honda,Pune,2019,"37,402",Petrol,Auto,9.93 lakh,MH-47
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2014,"90,108",Petrol,Auto,3.85 lakh,MH-06
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Pune,2016,"76,827",Petrol,Auto,4.63 lakh,MH-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,"56,597",Petrol,Manual,3.73 lakh,MH-47
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2013,"70,482",Petrol,Manual,2.33 lakh,MH-01
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,"37,063",Petrol,Manual,3.80 lakh,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,"1,04,102",Petrol,Manual,3.59 lakh,MH-31
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Pune,2018,"1,47,473",Petrol,Auto,4.61 lakh,MH-12
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2018,"24,816",Petrol,Manual,5.10 lakh,MH-14
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Pune,2015,"1,04,545",Petrol,Manual,2.71 lakh,MH-27
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Pune,2015,"70,681",Petrol,Manual,3.03 lakh,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2015,"84,600",Petrol,Manual,3.30 lakh,MH-12
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,"61,738",Petrol,Manual,3.30 lakh,MH-04
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2019,"43,707",Petrol,Manual,5.46 lakh,MH-31
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2019,"1,27,330",Petrol,Manual,4.72 lakh,MH-12
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Pune,2019,"37,255",Petrol,Manual,5.42 lakh,MH-12
+Volkswagen Ameo HIGHLINE PLUS 1.5L AT 16 ALLOY,Volkswagen,Pune,2018,"56,129",Diesel,Auto,4.19 lakh,MH-49
+Volkswagen Ameo HIGHLINE1.2L,Volkswagen,Pune,2016,"93,648",Petrol,Manual,3.50 lakh,MH-12
+Volkswagen Vento COMFORTLINE 1.6,Volkswagen,Pune,2016,"1,18,186",Petrol,Manual,3.36 lakh,MH-43
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2018,"47,880",Petrol,Manual,5.09 lakh,MH-01
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Pune,2022,"46,609",Petrol,Auto,9.45 lakh,MH-15
+Volkswagen Polo TRENDLINE 1.2L PETROL,Volkswagen,Pune,2015,"36,628",Petrol,Manual,3.07 lakh,MH-31
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2017,"55,358",Petrol,Auto,2.52 lakh,MH-12
+Renault Kwid RXL 1.0,Renault,Pune,2021,"44,472",Petrol,Manual,2.52 lakh,MH-13
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2021,"65,447",Petrol,Auto,3.51 lakh,MH-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2017,"76,672",Petrol,Auto,2.53 lakh,MH-12
+Renault Kwid RXT 1.0 AMT,Renault,Pune,2024,"34,782",Petrol,Auto,4.24 lakh,MH-12
+Renault Kwid CLIMBER MT 1.0,Renault,Pune,2022,"39,140",Petrol,Manual,3.32 lakh,MH-16
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2019,"57,637",Petrol,Auto,2.50 lakh,MH-02
+Renault Kwid RXT 1.0 (O),Renault,Pune,2019,"5,676",Petrol,Manual,2.90 lakh,MH-02
+Renault Kwid CLIMBER 1.0 AMT,Renault,Pune,2017,"47,249",Petrol,Auto,2.30 lakh,MH-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2018,"52,873",Petrol,Auto,2.60 lakh,MH-14
+Renault Kwid RXT 1.0 (O),Renault,Pune,2019,"51,014",Petrol,Manual,2.70 lakh,MH-02
+Renault Kwid CLIMBER 1.0 AMT,Renault,Pune,2017,"26,425",Petrol,Auto,2.73 lakh,MH-31
+Renault Kwid RXT 0.8,Renault,Pune,2015,"29,139",Petrol,Manual,1.93 lakh,MH-20
+Renault Kwid RXL,Renault,Pune,2016,"26,397",Petrol,Manual,2.15 lakh,MH-02
+Renault Duster RXZ 1.5 PETROL MT,Renault,Pune,2021,"1,42,961",Petrol,Manual,5.43 lakh,MH-10
+Renault Kwid RXT 0.8,Renault,Pune,2016,"53,162",Petrol,Manual,1.91 lakh,MH-43
+Renault Kwid CLIMBER 1.0,Renault,Pune,2019,"59,544",Petrol,Manual,2.91 lakh,MH-14
+Renault Kwid CLIMBER AMT 1.0,Renault,Pune,2022,"23,231",Petrol,Auto,3.82 lakh,MH-12
+Renault Kwid RXL,Renault,Pune,2021,"39,854",Petrol,Manual,2.88 lakh,MH-24
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2020,"42,294",Petrol,Auto,3.39 lakh,MH-14

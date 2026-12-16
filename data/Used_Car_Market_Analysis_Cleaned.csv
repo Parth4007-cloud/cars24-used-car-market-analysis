@@ -1,0 +1,1231 @@
+Car_Name,Brand,City,Model_Year,Kilometers_Driven,Fuel_Type,Transmission,Price,Registration
+Maruti Swift LXI (O),Maruti,Delhi NCR,2017,6899,Petrol,Manual,3.64,DL-9C
+Maruti Wagon R 1.0 VXI,Maruti,Delhi NCR,2015,67539,Petrol,Manual,2.2,DL-2C
+Maruti Wagon R 1.0 VXI,Maruti,Delhi NCR,2018,84507,Petrol,Manual,2.67,UP-13
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2017,49977,Petrol,Manual,3.83,DL-14
+Maruti New Wagon-R VXI CNG 1.0,Maruti,Delhi NCR,2023,31337,CNG,Manual,5.33,HR-87
+Maruti Swift ZXi AMT,Maruti,Delhi NCR,2024,62904,Petrol,Auto,6.36,UP-13
+Maruti Vitara Brezza VDI (O),Maruti,Delhi NCR,2017,76228,Diesel,Manual,3.77,HR-52
+Maruti Alto STD (O),Maruti,Delhi NCR,2022,44413,Petrol,Manual,2.66,HR-24
+Maruti Baleno SIGMA PETROL 1.2,Maruti,Delhi NCR,2019,47930,Petrol,Manual,3.75,DL-3C
+Maruti Swift Dzire VXI,Maruti,Delhi NCR,2015,105981,CNG,Manual,2.85,UP-25
+Maruti New Wagon-R ZXI 1.2,Maruti,Delhi NCR,2025,21120,Petrol,Manual,5.35,UP-17
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2016,59563,Petrol,Manual,3.38,UP-16
+Maruti Swift VXI AMT,Maruti,Delhi NCR,2020,100188,Petrol,Auto,4.58,DL-9C
+Maruti Baleno ZETA PETROL 1.2,Maruti,Delhi NCR,2016,58564,Petrol,Manual,3.42,DL-5C
+Maruti Alto LXI,Maruti,Delhi NCR,2020,48543,Petrol,Manual,2.77,UP-85
+Maruti Baleno ALPHA 1.2 AGS,Maruti,Delhi NCR,2025,2327,Petrol,Auto,8.48,HR-26
+Maruti Eeco 7 STR STD 1.2,Maruti,Delhi NCR,2024,68727,Petrol,Manual,4.33,UP-38
+Maruti Alto VXI,Maruti,Delhi NCR,2020,48642,Petrol,Manual,2.79,HR-26
+Maruti Swift LXI,Maruti,Delhi NCR,2024,30258,Petrol,Manual,5.08,DL-4C
+Maruti Wagon R 1.0 LXI CNG,Maruti,Delhi NCR,2017,106827,CNG,Manual,2.42,HR-10
+Hyundai Creta S (O) 1.5 PETROL,Hyundai,Delhi NCR,2024,48934,Petrol,Manual,10.95,HR-26
+Hyundai Verna SX(O) 1.5 MPI IVT,Hyundai,Delhi NCR,2023,85455,Petrol,Auto,8.8,HR-12
+Hyundai AURA S 1.2 CNG,Hyundai,Delhi NCR,2021,116235,CNG,Manual,4.9,HR-12
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2017,49994,Petrol,Manual,4.89,UP-15
+Hyundai Creta EX 1.5 DIESEL,Hyundai,Delhi NCR,2023,35089,Diesel,Manual,9.63,DL-11
+Hyundai Creta SX (O) 1.6 PETROL,Hyundai,Delhi NCR,2018,21710,Petrol,Manual,6.71,UP-16
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2018,64662,Petrol,Manual,5.67,DL-8C
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Delhi NCR,2016,64988,Petrol,Manual,3.44,DL-2C
+Hyundai Creta SX PLUS 1.6 DIESEL DUAL TONE,Hyundai,Delhi NCR,2016,90922,Diesel,Manual,5.59,UP-16
+Hyundai Creta E PLUS 1.4 DIESEL,Hyundai,Delhi NCR,2019,68609,Diesel,Manual,6.42,UP-15
+Hyundai Elite i20 ASTA 1.2,Hyundai,Delhi NCR,2015,51732,Petrol,Manual,3.35,DL-8C
+Hyundai AURA S 1.2 CNG,Hyundai,Delhi NCR,2024,69437,CNG,Manual,5.88,HR-36
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Delhi NCR,2015,82479,Petrol,Manual,4.25,DL-11
+Hyundai Eon SPORTZ,Hyundai,Delhi NCR,2013,79912,CNG,Manual,1.51,HR-19
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Delhi NCR,2016,50201,Petrol,Manual,4.94,HR-12
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Delhi NCR,2019,66856,Petrol,Manual,3.6,DL-8C
+Hyundai Creta SX 1.6 PETROL,Hyundai,Delhi NCR,2019,31916,Petrol,Manual,6.09,DL-9C
+Hyundai Elite i20 ASTA (O) CVT,Hyundai,Delhi NCR,2019,30339,Petrol,Auto,5.7,DL-12
+Hyundai Verna 1.6 VTVT SX,Hyundai,Delhi NCR,2017,51245,Petrol,Manual,6.08,UP-16
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Delhi NCR,2016,89973,Petrol,Manual,2.98,UP-16
+Tata Tiago XZA PLUS PETROL,Tata,Delhi NCR,2022,45860,Petrol,Auto,5.01,UP-15
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,46796,Petrol,Manual,3.82,HR-10
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2019,73052,Petrol,Manual,3.03,UP-70
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,37458,Petrol,Manual,4.21,DL-9C
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,58843,Petrol,Manual,2.53,UP-85
+Tata NEXON XZ PLUS PETROL,Tata,Delhi NCR,2020,46138,Petrol,Manual,5.11,HR-06
+Tata TIGOR XZ PLUS PETROL,Tata,Delhi NCR,2022,19959,Petrol,Manual,5.1,UK-14
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Delhi NCR,2021,72043,CNG,Auto,6.58,DL-12
+Tata Tiago XZ PETROL,Tata,Delhi NCR,2020,116279,CNG,Manual,3.41,UP-14
+Tata Tiago XT (O) PETROL,Tata,Delhi NCR,2023,23630,CNG,Manual,4.99,HR-87
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,114467,Petrol,Manual,2.03,HR-26
+Tata NEXON XM PETROL,Tata,Delhi NCR,2022,68426,Petrol,Manual,4.7,HR-10
+Tata NEXON Fearless Plus PS 1.2 iCNG,Tata,Delhi NCR,2024,40745,CNG,Manual,10.07,DL-14
+Tata NEXON XZ PLUS PETROL DARK EDITION,Tata,Delhi NCR,2022,114589,Petrol,Manual,5.47,HR-60
+Tata Tiago XT CNG,Tata,Delhi NCR,2022,64693,CNG,Manual,4.43,UP-16
+Tata Tiago XZ PLUS PETROL,Tata,Delhi NCR,2020,21570,Petrol,Manual,4.54,DL-11
+Tata NEXON XE PETROL,Tata,Delhi NCR,2023,54888,Petrol,Manual,5.82,UP-15
+Tata NEXON XE PETROL,Tata,Delhi NCR,2023,41535,Petrol,Manual,5.43,HR-79
+Tata Tiago XT PETROL,Tata,Delhi NCR,2017,42228,Petrol,Manual,3.01,DL-2C
+Tata Tiago XT PETROL,Tata,Delhi NCR,2016,59194,Petrol,Manual,2.44,DL-10
+KIA SONET HTX 1.5,KIA,Delhi NCR,2022,46354,Diesel,Manual,7.81,DL-10
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Delhi NCR,2022,35299,Petrol,Manual,8.88,HR-26
+KIA SONET HTK (O) 1.5 Diesel MT,KIA,Delhi NCR,2025,30407,Diesel,Manual,8.67,HR-76
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Delhi NCR,2024,13435,Petrol,Manual,7.8,UP-16
+KIA SONET HTK 1.2,KIA,Delhi NCR,2022,35525,Petrol,Manual,6.41,HR-98
+KIA SONET HTK PLUS 1.2 PETROL MT,KIA,Delhi NCR,2024,44277,Petrol,Manual,7.04,UP-14
+KIA SONET HTK 1.2,KIA,Delhi NCR,2021,103100,Petrol,Manual,4.6,HR-10
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Delhi NCR,2022,72169,Diesel,Manual,10.01,DL-4C
+KIA CARENS LUXURY PLUS 1.5 DIESEL 6 STR,KIA,Delhi NCR,2022,88918,Diesel,Manual,8.98,HR-14
+KIA SONET HTK PLUS 1.2,KIA,Delhi NCR,2023,60266,Petrol,Manual,6.95,UP-14
+KIA CARENS LUXURY PLUS 1.5 TURBO PETROL DCT 6 STR,KIA,Delhi NCR,2023,43794,Petrol,Auto,12.81,UP-16
+KIA SONET HTK PLUS 1.0 IMT,KIA,Delhi NCR,2021,53704,Petrol,Manual,4.91,HR-16
+KIA Carens Clavis HTE (O) 1.5 Diesel MT,KIA,Delhi NCR,2025,38826,Diesel,Manual,12.55,UP-15
+KIA CARENS PRESTIGE 1.5 DIESEL IMT 7 STR,KIA,Delhi NCR,2023,105080,Diesel,Manual,8.0,HR-30
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Delhi NCR,2024,22271,Petrol,Manual,7.71,UP-16
+KIA CARENS Premium 1.5 Diesel MT 7 STR,KIA,Delhi NCR,2024,25413,Diesel,Manual,10.0,HR-10
+KIA SONET HTK PLUS 1.0 DCT,KIA,Delhi NCR,2020,90160,Petrol,Auto,4.82,DL-14
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Delhi NCR,2023,69015,Diesel,Manual,10.06,UP-16
+KIA SONET HTK PLUS 1.0 DCT,KIA,Delhi NCR,2020,56477,Petrol,Auto,5.45,DL-14
+KIA SONET HTK 1.2 PETROL MT,KIA,Delhi NCR,2023,67207,Petrol,Manual,6.41,DL-3C
+Mahindra Thar LX HT PETROL 4WD MT,Mahindra,Delhi NCR,2023,11129,Petrol,Manual,11.38,DL-7C
+Mahindra BOLERO NEO N 8,Mahindra,Delhi NCR,2022,61400,Diesel,Manual,6.67,DL-8C
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Delhi NCR,2022,56203,Diesel,Manual,10.92,UP-51
+Mahindra SCORPIO-N Z4 DIESEL MT 2WD 7 STR,Mahindra,Delhi NCR,2024,48025,Diesel,Manual,13.37,HR-87
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Delhi NCR,2022,60351,Petrol,Auto,5.71,HR-98
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Delhi NCR,2022,39571,Petrol,Manual,6.41,HR-50
+Mahindra Thar LX  P 4WD AT CONVERTIBLE,Mahindra,Delhi NCR,2023,64223,Petrol,Auto,9.72,DL-2C
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Delhi NCR,2019,89359,Petrol,Manual,4.93,HR-35
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Delhi NCR,2022,29494,Petrol,Auto,9.13,UP-14
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Delhi NCR,2019,47910,Petrol,Manual,2.72,UP-85
+Mahindra Thar LX P 2WD AT HT,Mahindra,Delhi NCR,2023,57747,Petrol,Auto,10.35,HR-26
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Delhi NCR,2024,32736,Petrol,Auto,14.01,DL-10
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Delhi NCR,2022,89398,Petrol,Manual,11.2,UP-14
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Delhi NCR,2023,65021,Diesel,Auto,16.55,DL-12
+Mahindra XUV700 AX 7 P MT 7 STR,Mahindra,Delhi NCR,2023,60805,Petrol,Manual,12.06,HR-98
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Delhi NCR,2025,28770,Petrol,Auto,18.55,HR-29
+Mahindra XUV700 AX 5 P AT 5 STR,Mahindra,Delhi NCR,2022,75708,Petrol,Auto,10.9,DL-12
+Mahindra XUV700 AX 7 P MT 7 STR,Mahindra,Delhi NCR,2021,96170,Petrol,Manual,11.95,DL-8C
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Delhi NCR,2023,77791,Petrol,Auto,14.49,HR-05
+Mahindra XUV700 AX 7 LUXURY D MT 7 STR,Mahindra,Delhi NCR,2023,64379,Diesel,Manual,14.6,UP-15
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Delhi NCR,2019,115897,Petrol,Auto,3.94,DL-3C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,49987,Petrol,Manual,3.68,DL-10
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2023,38474,Petrol,Manual,5.73,UP-20
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2024,21642,Petrol,Manual,6.67,HR-26
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2018,56773,Petrol,Manual,3.51,DL-8C
+Honda Amaze 1.5L I-DTEC V CVT,Honda,Delhi NCR,2019,97178,Diesel,Auto,4.56,HR-02
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,21101,Petrol,Manual,3.4,DL-2C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,28301,Petrol,Manual,3.37,DL-1C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2015,52179,Petrol,Manual,2.25,DL-3C
+Honda Jazz 1.2L I-VTEC ZX CVT,Honda,Delhi NCR,2021,93161,Petrol,Auto,5.55,DL-11
+Honda Amaze 1.2L I-VTEC SX,Honda,Delhi NCR,2017,64759,Petrol,Manual,3.19,UP-14
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2015,72255,Petrol,Manual,2.59,UP-45
+Honda Jazz 1.2L I-VTEC V AT,Honda,Delhi NCR,2015,112041,Petrol,Auto,2.63,DL-4C
+Honda Brio S MT,Honda,Delhi NCR,2014,47372,Petrol,Manual,2.0,HR-51
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2015,89285,Petrol,Manual,2.15,DL-4C
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2023,27533,Petrol,Manual,5.62,HR-26
+Honda Amaze 1.2L I-VTEC S,Honda,Delhi NCR,2017,85497,Petrol,Manual,2.68,DL-2C
+Honda City 1.5L I-VTEC ZX,Honda,Delhi NCR,2023,40622,Petrol,Manual,9.75,HR-26
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Delhi NCR,2017,72186,Petrol,Manual,3.03,HR-26
+Honda Amaze 1.2L I-VTEC VX,Honda,Delhi NCR,2019,63428,Petrol,Manual,4.25,HR-12
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Delhi NCR,2022,23818,Petrol,Auto,8.72,HR-70
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Delhi NCR,2019,88475,Petrol,Manual,3.59,DL-10
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Delhi NCR,2023,47301,Petrol,Auto,10.54,UP-16
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Delhi NCR,2018,74871,Petrol,Manual,4.26,DL-10
+Volkswagen TAIGUN GT Line 1.0L TSI MT,Volkswagen,Delhi NCR,2024,17475,Petrol,Manual,9.2,HR-06
+Volkswagen Ameo TRENDLINE 1.0L,Volkswagen,Delhi NCR,2018,77791,Petrol,Manual,3.53,HR-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2014,29643,Petrol,Manual,2.97,HR-26
+Volkswagen Polo HIGHLINE PLUS 1.0,Volkswagen,Delhi NCR,2020,115313,Petrol,Manual,3.51,UP-16
+Volkswagen Polo GT TSI AT,Volkswagen,Delhi NCR,2019,75578,Petrol,Auto,4.67,UP-16
+Volkswagen Polo COMFORTLINE 1.0L TSI,Volkswagen,Delhi NCR,2022,55460,Petrol,Manual,5.57,UP-16
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2015,58958,Petrol,Manual,2.68,DL-3C
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2017,57495,Petrol,Manual,2.99,DL-12
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2014,91146,Petrol,Manual,2.71,HR-26
+Volkswagen TIGUAN ELEGANCE 2.0 TSI DSG,Volkswagen,Delhi NCR,2022,83993,Petrol,Auto,15.68,UP-16
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2015,60629,Petrol,Manual,2.98,DL-3C
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Delhi NCR,2016,88007,Petrol,Manual,3.09,HR-29
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Delhi NCR,2015,62320,Petrol,Manual,2.92,DL-10
+Volkswagen VIRTUS TOPLINE TSI 1.0 MT,Volkswagen,Delhi NCR,2023,33790,Petrol,Manual,8.94,DL-14
+Volkswagen VIRTUS COMFORTLINE TSI 1.0 MT,Volkswagen,Delhi NCR,2022,48600,Petrol,Manual,7.2,DL-7C
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Delhi NCR,2023,82721,Petrol,Auto,10.64,DL-7C
+Renault Kwid RXT 1.0 AMT (O),Renault,Delhi NCR,2018,16694,Petrol,Auto,2.87,DL-8C
+Renault Kwid RXL 1.0,Renault,Delhi NCR,2023,16313,Petrol,Manual,3.06,UP-25
+Renault Kiger RXT MT,Renault,Delhi NCR,2021,69635,Petrol,Manual,3.36,HR-36
+Renault Kwid RXT 0.8,Renault,Delhi NCR,2017,115640,Petrol,Manual,1.87,UP-86
+Renault Kwid RXT 1.0 (O),Renault,Delhi NCR,2017,27537,Petrol,Manual,2.22,DL-8C
+Renault Kwid 1.0 MARVEL IRON MAN EDITION,Renault,Delhi NCR,2016,92517,Petrol,Manual,1.66,HR-29
+Renault Kiger RXT (O) MT,Renault,Delhi NCR,2022,51469,Petrol,Manual,4.03,HR-24
+Renault Kiger RXE MT,Renault,Delhi NCR,2022,61108,Petrol,Manual,3.78,HR-05
+Renault Kwid CLIMBER 1.0 AMT,Renault,Delhi NCR,2018,42104,Petrol,Auto,2.67,DL-3C
+Renault Kwid RXL,Renault,Delhi NCR,2018,62563,Petrol,Manual,2.11,HR-08
+Renault Kwid RXL,Renault,Delhi NCR,2017,65843,Petrol,Manual,2.03,HR-12
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Delhi NCR,2020,55545,Petrol,Auto,2.87,HR-10
+Renault Kwid CLIMBER MT 1.0,Renault,Delhi NCR,2024,10007,CNG,Manual,4.08,HR-12
+Renault Kwid RXL 1.0,Renault,Delhi NCR,2017,43517,Petrol,Manual,1.95,DL-8C
+Renault Kwid RXT 1.0 AMT,Renault,Delhi NCR,2022,48122,Petrol,Auto,3.11,DL-8C
+Renault Kiger RXL MT,Renault,Delhi NCR,2021,88684,Petrol,Manual,3.33,HR-32
+Renault Duster RXS CVT,Renault,Delhi NCR,2017,91558,Petrol,Auto,3.31,DL-3C
+Renault Kwid CLIMBER MT 1.0,Renault,Delhi NCR,2022,86066,Petrol,Manual,2.91,DL-7C
+Renault Kwid RXT 1.0,Renault,Delhi NCR,2016,74894,Petrol,Manual,1.79,UP-16
+Renault Kwid RXL,Renault,Delhi NCR,2020,65453,Petrol,Manual,2.41,UP-27
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2014,94000,CNG,Manual,1.96,UP-78
+Maruti Vitara Brezza ZDI,Maruti,Kanpur,2019,195906,Diesel,Manual,5.77,UP-32
+Maruti Vitara Brezza ZDI,Maruti,Kanpur,2016,131661,Diesel,Manual,4.65,UP-32
+Maruti Swift Dzire VXI,Maruti,Kanpur,2013,83267,Petrol,Manual,2.0,UP-78
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2011,84205,CNG,Manual,1.2,UP-78
+Maruti Wagon R 1.0 LXI,Maruti,Kanpur,2013,104739,CNG,Manual,1.75,UP-78
+Maruti Alto K10 VXI (O) AMT,Maruti,Kanpur,2017,54251,Petrol,Auto,2.25,UP-78
+Maruti Omni 5 STR,Maruti,Kanpur,2016,103300,Petrol,Manual,0.8,UP-78
+Maruti Baleno DELTA PETROL 1.2,Maruti,Kanpur,2017,49590,Petrol,Manual,3.75,UP-78
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2013,34374,Petrol,Manual,2.03,UP-78
+Maruti Ciaz VXI+,Maruti,Kanpur,2016,43571,Petrol,Manual,4.28,UP-78
+Maruti Wagon R 1.0 LXI ABS,Maruti,Kanpur,2018,48673,Petrol,Manual,2.61,UP-78
+Maruti Wagon R 1.0 LXI CNG,Maruti,Kanpur,2013,20397,CNG,Manual,1.85,HR-26
+Maruti Wagon R 1.0 LXI,Maruti,Kanpur,2014,13097,Petrol,Manual,2.0,UP-78
+Maruti Eeco 7 STR,Maruti,Kanpur,2020,72055,CNG,Manual,2.7,UP-84
+Maruti New Wagon-R LXI CNG 1.0,Maruti,Kanpur,2019,118067,CNG,Manual,3.55,UP-78
+Maruti Swift VXI,Maruti,Kanpur,2019,16263,Petrol,Manual,4.0,UP-32
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2018,102668,CNG,Manual,2.68,UP-78
+Maruti Swift VDI,Maruti,Kanpur,2015,219685,Diesel,Manual,2.65,UP-78
+Maruti Wagon R 1.0 VXI,Maruti,Kanpur,2013,103503,Petrol,Manual,1.74,UP-78
+Hyundai Elite i20 ASTA 1.2,Hyundai,Kanpur,2016,21651,Petrol,Manual,4.2,UP-78
+Hyundai Verna SX 1.5 VTVT,Hyundai,Kanpur,2022,41814,Petrol,Manual,8.94,UP-78
+Hyundai VENUE SX 1.0 TURBO,Hyundai,Kanpur,2019,65094,Petrol,Manual,5.3,UP-78
+Hyundai Creta SX (O) AT 1.5 DIESEL,Hyundai,Kanpur,2022,95000,Diesel,Auto,11.15,UP-78
+Hyundai Verna SX 1.5 l MPI,Hyundai,Kanpur,2023,51096,Petrol,Manual,9.69,UP-78
+Hyundai AURA SX 1.2 CNG,Hyundai,Kanpur,2023,89170,CNG,Manual,6.75,
+Hyundai i20 SPORTZ 1.2,Hyundai,Kanpur,2011,112873,Petrol,Manual,1.75,KA-51
+Hyundai Elite i20 MAGNA PLUS 1.2,Hyundai,Kanpur,2019,53000,Petrol,Manual,4.4,UP-78
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Kanpur,2023,6436,Petrol,Manual,7.2,UP-78
+Hyundai i20 SPORTZ 1.2,Hyundai,Kanpur,2011,135675,Petrol,Manual,1.05,UP-42
+Hyundai Verna 1.6 CRDI SX (O),Hyundai,Kanpur,2015,91365,Diesel,Manual,3.45,UP-78
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Kanpur,2015,57803,Petrol,Manual,2.57,UP-78
+Hyundai i10 SPORTZ 1.2,Hyundai,Kanpur,2013,85302,Petrol,Manual,1.38,UP-78
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Kanpur,2013,70282,CNG,Manual,1.97,UP-78
+Hyundai AURA SX PLUS 1.2 AMT CRDI,Hyundai,Kanpur,2020,80172,Diesel,Auto,6.2,UP-77
+Hyundai Grand i10 ASTA 1.1 CRDI,Hyundai,Kanpur,2015,86024,Diesel,Manual,1.98,UP-32
+Hyundai Creta E 1.5 DIESEL,Hyundai,Kanpur,2022,81564,Diesel,Manual,8.5,UP-78
+Hyundai Creta SX 1.6 PETROL,Hyundai,Kanpur,2019,78775,Petrol,Manual,7.5,MH-12
+Hyundai New Elantra 1.8 SX MT VTVT,Hyundai,Kanpur,2012,138332,Petrol,Manual,2.9,UP-78
+Hyundai Verna FLUIDIC 4S 1.6 VTVT S,Hyundai,Kanpur,2015,48831,Petrol,Manual,3.54,UP-78
+Tata NEXON EV XZ PLUS LUX,Tata,Kanpur,2021,51716,Electric,Auto,10.57,UP-78
+Tata NEXON XZ PLUS DIESEL SUNROOF,Tata,Kanpur,2023,54424,Diesel,Manual,9.3,UP-78
+Tata TIGOR XZ PLUS CNG,Tata,Kanpur,2022,79275,CNG,Manual,4.7,UP-78
+Tata Safari Storme 2.2 EX 4X2,Tata,Kanpur,2017,184358,Diesel,Manual,4.54,UP-90
+Tata ALTROZ XE PETROL,Tata,Kanpur,2023,45818,Petrol,Manual,4.2,UP-35
+Tata PUNCH ACCOMPLISHED MT,Tata,Kanpur,2023,58321,Petrol,Manual,5.22,UP-14
+Tata Tiago XZ PLUS CNG,Tata,Kanpur,2022,72784,CNG,Manual,4.2,UP-78
+Tata NEXON XZ PLUS DIESEL,Tata,Kanpur,2022,118009,Diesel,Manual,6.75,UP-78
+Tata Tiago XT PETROL,Tata,Kanpur,2018,57921,Petrol,Manual,2.63,UP-78
+Tata ALTROZ XT DIESEL,Tata,Kanpur,2021,42603,Diesel,Manual,5.67,UP-78
+Tata Tiago XM DIESEL,Tata,Kanpur,2017,200311,Diesel,Manual,1.83,UP-35
+Tata Curvv Pure Plus S 1.5 Diesel 6MT,Tata,Kanpur,2025,29020,Diesel,Manual,10.7,UP-78
+Tata NEXON XE PETROL,Tata,Kanpur,2021,91813,Petrol,Manual,4.72,UP-32
+Tata Harrier XZA PLUS 2.0L DARK EDITION,Tata,Kanpur,2021,146049,Diesel,Auto,13.9,UP-78
+Tata Safari Storme 2.2 VX 4X2,Tata,Kanpur,2014,166839,Diesel,Manual,3.0,UP-14
+Tata Zest XM 90PS DIESEL,Tata,Kanpur,2015,93040,Diesel,Manual,1.83,UP-78
+Tata NEXON XMA PLUS SUNROOF DIESEL,Tata,Kanpur,2022,126913,Diesel,Auto,8.25,UP-77
+Tata TIGOR XE PETROL,Tata,Kanpur,2022,15957,Petrol,Manual,4.15,UP-78
+Tata ALTROZ XZ DIESEL,Tata,Kanpur,2020,51405,Diesel,Manual,5.0,WB-08
+Tata PUNCH Adventure 5 Speed MT,Tata,Kanpur,2026,13008,Petrol,Manual,7.2,UP-78
+KIA SONET HTK PLUS 1.0 IMT,KIA,Kanpur,2020,56736,Petrol,Manual,6.15,UP-78
+KIA SELTOS X LINE 1.5 TURBO PETROL DCT,KIA,Kanpur,2023,43636,Petrol,Auto,19.0,JH-01
+KIA SELTOS HTX 1.5 DIESEL,KIA,Kanpur,2021,63486,Diesel,Manual,9.5,UP-78
+KIA SELTOS HTX PLUS 1.5 IMT DIESEL,KIA,Kanpur,2023,39418,Diesel,Manual,12.45,UP-78
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Kanpur,2022,49504,Diesel,Manual,11.85,UP-78
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Kanpur,2023,44842,Diesel,Auto,17.4,UP-78
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Kanpur,2020,104131,Diesel,Manual,8.47,UP-78
+Mahindra SCORPIO-N Z8 S Diesel MT 2WD 7 STR,Mahindra,Kanpur,2025,51195,Diesel,Manual,17.83,UP-78
+Mahindra KUV 100 NXT K2 P 6 STR,Mahindra,Kanpur,2018,66680,Petrol,Manual,2.14,UP-78
+Mahindra XUV500 W10,Mahindra,Kanpur,2015,202998,Diesel,Manual,3.7,UP-78
+Mahindra Quanto C2,Mahindra,Kanpur,2013,100122,Diesel,Manual,1.21,UP-91
+Mahindra Thar LX P 2WD AT HT,Mahindra,Kanpur,2023,11979,Petrol,Auto,8.73,UP-78
+Mahindra BOLERO NEO N10 R,Mahindra,Kanpur,2023,122344,Diesel,Manual,9.0,UP-78
+Mahindra XUV500 W6,Mahindra,Kanpur,2013,109990,Diesel,Manual,2.02,UP-78
+Mahindra XUV500 W11,Mahindra,Kanpur,2020,112859,Diesel,Manual,8.86,UP-32
+Mahindra XUV300 W4 1.5 DIESEL,Mahindra,Kanpur,2021,104597,Diesel,Manual,6.06,UP-32
+Mahindra XUV300 W6 1.5 Sunroof Diesel,Mahindra,Kanpur,2023,104745,Diesel,Manual,8.0,UP-78
+Mahindra BOLERO NEO N 8,Mahindra,Kanpur,2023,108988,Diesel,Manual,7.5,UP-78
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Kanpur,2021,81291,Diesel,Manual,8.0,UP-78
+Mahindra XUV700 AX 5 D MT 7 STR,Mahindra,Kanpur,2023,110281,Diesel,Manual,13.0,UP-78
+Mahindra XUV500 W6,Mahindra,Kanpur,2017,125448,Diesel,Manual,4.8,UP-71
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Kanpur,2023,84993,Diesel,Auto,18.57,UP-78
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Kanpur,2023,91758,Diesel,Manual,9.5,UP-78
+Mahindra MARAZZO M 6 + 8 STR,Mahindra,Kanpur,2020,97345,Diesel,Manual,8.0,UP-78
+Mahindra MARAZZO M8 7 STR,Mahindra,Kanpur,2018,90249,Diesel,Manual,5.1,UP-78
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Kanpur,2022,76288,Petrol,Manual,12.5,UP-78
+Mahindra Scorpio SLE,Mahindra,Kanpur,2013,232586,Diesel,Manual,2.24,UP-32
+Honda Amaze 1.5L I-DTEC E OPT,Honda,Kanpur,2017,201896,Diesel,Manual,2.0,UP-78
+Honda Amaze 1.5L I-DTEC S,Honda,Kanpur,2016,146016,Diesel,Manual,2.61,UP-78
+Honda Amaze 1.2L I-VTEC S,Honda,Kanpur,2015,48330,Petrol,Manual,2.04,UP-78
+Honda Amaze 1.5L I-DTEC SX,Honda,Kanpur,2016,89234,Diesel,Manual,2.55,UP-78
+Honda City 1.5L I-VTEC VX CVT,Honda,Kanpur,2016,84343,Petrol,Auto,4.41,UP-78
+Honda Brio E MT,Honda,Kanpur,2012,104892,Petrol,Manual,1.28,UP-78
+Honda Jazz 1.2L I-VTEC SV,Honda,Kanpur,2017,33336,Petrol,Manual,2.25,UP-78
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Kanpur,2018,111287,CNG,Manual,3.0,UP-78
+Honda City 1.5L I-VTEC V MT,Honda,Kanpur,2012,70565,CNG,Manual,1.9,DL-13
+Honda City 1.5L I-DTEC VX,Honda,Kanpur,2014,140607,Diesel,Manual,2.54,UP-78
+Honda Amaze 1.5L I-DTEC S,Honda,Kanpur,2014,125619,Diesel,Manual,1.66,UP-78
+Honda Amaze 1.2L I-VTEC S,Honda,Kanpur,2014,93521,Petrol,Manual,1.3,DL-4C
+Honda Brio S MT,Honda,Kanpur,2012,134497,CNG,Manual,1.2,UP-78
+Honda City 1.5L I-VTEC V MT,Honda,Kanpur,2017,64012,Petrol,Manual,5.12,UP-78
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Kanpur,2014,158273,Diesel,Manual,1.18,UP-84
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Kanpur,2018,137410,Diesel,Manual,4.2,UP-78
+Renault Kwid RXT 0.8,Renault,Kanpur,2016,79899,Petrol,Manual,1.56,UP-78
+Renault Kwid RXT 0.8,Renault,Kanpur,2016,69011,Petrol,Manual,1.73,UP-78
+Renault Kwid RXL,Renault,Kanpur,2018,95912,Petrol,Manual,1.6,UP-78
+Renault TRIBER RXT,Renault,Kanpur,2020,86988,Petrol,Manual,3.9,UP-78
+Renault TRIBER RXT,Renault,Kanpur,2020,66294,Petrol,Manual,2.6,HR-29
+Renault TRIBER RXL MT,Renault,Kanpur,2021,75000,CNG,Manual,4.7,UP-79
+Renault Scala RXZ DIESEL,Renault,Kanpur,2012,79162,Diesel,Manual,1.28,UP-78
+Maruti Swift ZXI,Maruti,Bangalore,2021,27016,Petrol,Manual,6.34,KA-05
+Maruti Ertiga VXI AT,Maruti,Bangalore,2017,111084,Petrol,Auto,6.12,KA-05
+Maruti Swift VXI,Maruti,Bangalore,2021,89783,Petrol,Manual,5.58,KA-22
+Maruti Swift VXI DECA LIMITED EDITION,Maruti,Bangalore,2016,52902,Petrol,Manual,4.71,KA-03
+Maruti Alto 800 VXI,Maruti,Bangalore,2018,75748,Petrol,Manual,2.69,KA-04
+Maruti Alto K10 VXI AMT,Maruti,Bangalore,2018,25841,Petrol,Auto,3.8,KA-04
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Bangalore,2021,70618,Petrol,Auto,6.6,KA-19
+Maruti Swift VXI,Maruti,Bangalore,2014,122403,Petrol,Manual,3.73,KA-14
+Maruti Celerio VXI AMT,Maruti,Bangalore,2014,51925,Petrol,Auto,3.49,KA-55
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Bangalore,2020,52514,Petrol,Manual,6.62,KA-04
+Maruti Vitara Brezza ZXI,Maruti,Bangalore,2021,40839,Petrol,Manual,7.82,KA-05
+Maruti IGNIS ALPHA 1.2,Maruti,Bangalore,2020,58657,Petrol,Manual,5.03,KA-17
+Maruti Swift LXI,Maruti,Bangalore,2021,57043,Petrol,Manual,5.18,KA-20
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Bangalore,2019,136231,Petrol,Auto,5.53,KA-05
+Maruti Baleno ZETA 1.2 AGS,Maruti,Bangalore,2025,25669,Petrol,Auto,8.25,KA-12
+Maruti Ertiga ZXI,Maruti,Bangalore,2017,72026,Petrol,Manual,6.9,KA-41
+Maruti Swift LXI,Maruti,Bangalore,2021,97374,Petrol,Manual,5.0,KA-09
+Maruti Swift ZXI PLUS AMT,Maruti,Bangalore,2020,59525,Petrol,Auto,6.72,KA-03
+Maruti Alto 800 LXI,Maruti,Bangalore,2016,64368,Petrol,Manual,2.52,KA-41
+Maruti Vitara Brezza VDI (O),Maruti,Bangalore,2017,98598,Diesel,Manual,5.52,KA-51
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Bangalore,2017,50311,Petrol,Manual,4.75,KA-20
+Hyundai Creta SX 1.6 PETROL,Hyundai,Bangalore,2018,58109,Petrol,Manual,7.28,OD-02
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Bangalore,2016,50170,Petrol,Manual,5.06,KA-20
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Bangalore,2018,52740,Petrol,Manual,4.76,KA-20
+Hyundai Verna 1.6 VTVT SX (O) AT,Hyundai,Bangalore,2018,35689,Petrol,Auto,7.48,KA-53
+Hyundai Creta SX 1.5 PETROL,Hyundai,Bangalore,2023,63911,Petrol,Manual,10.71,KA-22
+Hyundai Elite i20 SPORTZ PLUS 1.2,Hyundai,Bangalore,2020,37652,Petrol,Manual,6.8,KA-51
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Bangalore,2016,59381,Petrol,Auto,4.3,KA-02
+Hyundai Grand i10 ASTA (O) 1.2 KAPPA VTVT,Hyundai,Bangalore,2013,74374,Petrol,Manual,3.32,KA-53
+Hyundai GRAND I10 NIOS SPORTZ AMT 1.2 KAPPA VTVT,Hyundai,Bangalore,2021,61487,Petrol,Auto,5.89,KA-19
+Hyundai Grand i10 MAGNA U2 1.2 CRDI,Hyundai,Bangalore,2018,127597,Diesel,Manual,4.26,KA-19
+Hyundai Verna 1.6 VTVT SX (O) AT,Hyundai,Bangalore,2018,75578,Petrol,Auto,6.78,KA-53
+Hyundai Elite i20 ASTA 1.2,Hyundai,Bangalore,2017,104872,Petrol,Manual,5.28,KA-02
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Bangalore,2016,58255,Petrol,Manual,3.09,KA-11
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Bangalore,2017,89093,Petrol,Manual,5.63,KA-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Bangalore,2019,34986,Petrol,Manual,4.76,KA-19
+Hyundai Elite i20 MAGNA EXECUTIVE CVT,Hyundai,Bangalore,2018,67430,Petrol,Auto,5.33,KA-53
+Hyundai Elite i20 ASTA 1.2,Hyundai,Bangalore,2015,56658,Petrol,Manual,5.12,KA-19
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Bangalore,2014,49520,Petrol,Manual,4.38,KA-01
+Hyundai Verna 1.6 VTVT SX O,Hyundai,Bangalore,2018,100722,Petrol,Manual,7.1,KA-05
+Tata NEXON XZ PLUS LUX SUNROOF RED DARK PETROL,Tata,Bangalore,2023,39360,Petrol,Manual,9.69,KA-05
+Tata NEXON XZA PLUS (O) PETROL DARK EDITION,Tata,Bangalore,2021,42036,Petrol,Auto,7.91,KA-05
+Tata NEXON CREATIVE + 1.5 DIESEL,Tata,Bangalore,2024,59083,Diesel,Manual,10.74,KA-32
+Tata NEXON XZA PLUS PETROL,Tata,Bangalore,2020,47747,Petrol,Auto,7.16,KA-05
+Tata NEXON CREATIVE + 1.2 PETROL,Tata,Bangalore,2024,107276,Petrol,Manual,7.97,KA-16
+Tata NEXON XZA PLUS PETROL DUAL TONE,Tata,Bangalore,2019,88676,Petrol,Auto,6.35,KA-53
+Tata Harrier XZ PLUS 2.0L DUAL TONE,Tata,Bangalore,2021,100283,Diesel,Manual,11.9,KA-21
+Tata NEXON XMA PETROL,Tata,Bangalore,2019,54604,Petrol,Auto,5.67,KA-31
+Tata NEXON XMA SUNROOF PETROL,Tata,Bangalore,2023,16686,Petrol,Auto,7.77,KA-03
+Tata NEXON XZ PLUS PETROL,Tata,Bangalore,2021,80261,Petrol,Manual,6.72,KA-03
+Tata NEXON CREATIVE 1.5 DIESEL,Tata,Bangalore,2026,3578,Diesel,Manual,11.9,KA-37
+Tata NEXON XZA PLUS (PREMIUM) PETROL,Tata,Bangalore,2022,31147,Petrol,Auto,8.53,KA-04
+Tata NEXON XMA SUNROOF PETROL,Tata,Bangalore,2023,41146,Petrol,Auto,8.05,KA-02
+Tata NEXON XZ PLUS LUX SUNROOF DUAL TONE PETROL,Tata,Bangalore,2023,43727,Petrol,Manual,8.39,KA-09
+Tata PUNCH ADVENTURE MT,Tata,Bangalore,2023,40032,Petrol,Manual,6.42,KA-03
+Tata NEXON XZA PLUS PETROL,Tata,Bangalore,2021,78350,Petrol,Auto,7.62,KA-22
+Tata NEXON XZA PLUS (O) PETROL,Tata,Bangalore,2020,44410,Petrol,Auto,7.66,KA-05
+Tata NEXON FEARLESS + SUNROOF DUAL TONE 1.2 PETROL,Tata,Bangalore,2024,36733,Petrol,Manual,9.83,KA-09
+Tata Safari XT PLUS,Tata,Bangalore,2021,89286,Diesel,Manual,12.47,KA-17
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Bangalore,2023,33437,Petrol,Auto,9.11,KA-03
+KIA SONET GTX PLUS 1.5 AT,KIA,Bangalore,2022,37532,Diesel,Auto,10.99,KA-63
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Bangalore,2022,23176,Petrol,Manual,9.96,KA-03
+KIA SONET GTX PLUS 1.0 DCT,KIA,Bangalore,2022,102253,Petrol,Auto,7.31,KA-03
+KIA SELTOS HTX 1.5 PETROL,KIA,Bangalore,2020,38092,Petrol,Manual,9.87,KA-05
+KIA SELTOS GTK 1.4 PETROL,KIA,Bangalore,2020,29090,Petrol,Manual,8.97,KA-05
+KIA SYROS HTK (O) 1.5 Diesel 6MT,KIA,Bangalore,2025,6573,Diesel,Manual,10.06,KA-11
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2022,28220,Petrol,Auto,13.78,KA-03
+KIA SYROS HTX 1.0 Turbo 6MT,KIA,Bangalore,2025,11954,Petrol,Manual,10.06,KA-09
+KIA SELTOS HTX PLUS AT1.5 DIESEL,KIA,Bangalore,2020,95005,Diesel,Auto,10.12,KA-05
+KIA Carens Clavis HTE(O) 1.5 Petrol MT,KIA,Bangalore,2025,49676,Petrol,Manual,11.18,KA-15
+KIA SELTOS HTX PETROL 1.5,KIA,Bangalore,2022,15590,Petrol,Manual,11.07,KA-04
+KIA SELTOS GTX PLUS 1.4,KIA,Bangalore,2022,18989,Petrol,Manual,13.38,KA-05
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2021,71644,Petrol,Auto,10.62,KA-01
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2019,65608,Petrol,Auto,10.69,KA-19
+KIA SELTOS HTX PETROL 1.5,KIA,Bangalore,2023,30740,Petrol,Manual,11.86,KA-51
+KIA SELTOS HTK Plus 1.5 Diesel MT,KIA,Bangalore,2024,47373,Diesel,Manual,12.7,KA-04
+KIA SELTOS GTX PLUS AT 1.5 DIESEL,KIA,Bangalore,2019,78934,Diesel,Auto,10.88,KA-41
+KIA CARENS PRESTIGE 1.5 PETROL 7 STR,KIA,Bangalore,2023,59741,CNG,Manual,9.64,KA-33
+KIA SONET GTX PLUS 1.0 DCT,KIA,Bangalore,2023,27498,Petrol,Auto,11.02,KA-03
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Bangalore,2020,57763,Petrol,Auto,10.33,KA-42
+Mahindra Bolero B6,Mahindra,Bangalore,2023,59490,Diesel,Manual,8.63,KA-32
+Mahindra TUV300 T8,Mahindra,Bangalore,2016,67452,Diesel,Manual,5.26,KA-03
+Mahindra XUV700 AX 5 P MT 5 STR,Mahindra,Bangalore,2023,17072,Petrol,Manual,17.06,KA-09
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,100919,Diesel,Manual,7.62,KA-01
+Mahindra XUV500 W10,Mahindra,Bangalore,2017,79497,Diesel,Manual,8.51,KA-04
+Mahindra XUV500 W8,Mahindra,Bangalore,2016,83836,Diesel,Manual,6.94,KA-51
+Mahindra XUV500 W7 AT,Mahindra,Bangalore,2018,89647,Diesel,Auto,8.49,KA-01
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Bangalore,2020,92952,Diesel,Manual,10.94,KA-02
+Mahindra XUV700 AX 7 LUXURY D MT 7 STR,Mahindra,Bangalore,2023,77025,Diesel,Manual,16.47,KA-34
+Mahindra XUV300 W6 1.5 DIESEL AMT,Mahindra,Bangalore,2021,102318,Diesel,Auto,6.39,KA-68
+Mahindra XUV500 W7,Mahindra,Bangalore,2021,68093,Diesel,Manual,11.08,KA-53
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,98864,Diesel,Manual,7.55,KA-03
+Mahindra XUV700 AX 7 LUXURY D AT 7 STR,Mahindra,Bangalore,2024,78906,Diesel,Auto,19.05,KA-17
+Mahindra XUV500 W6,Mahindra,Bangalore,2016,41536,Diesel,Manual,8.07,KA-51
+Mahindra XUV500 W8 AWD,Mahindra,Bangalore,2015,78888,Diesel,Manual,7.38,KA-51
+Mahindra XUV500 W6,Mahindra,Bangalore,2017,94720,Diesel,Manual,8.41,KA-50
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Bangalore,2022,36368,Petrol,Manual,7.71,KA-14
+Mahindra XUV500 W7 AT,Mahindra,Bangalore,2018,67470,Diesel,Auto,9.01,KA-19
+Mahindra XUV500 W6,Mahindra,Bangalore,2014,117371,Diesel,Manual,6.32,KA-22
+Mahindra XUV500 W7,Mahindra,Bangalore,2019,84532,Diesel,Manual,9.63,KA-05
+Honda Brio VX AT,Honda,Bangalore,2018,111399,Petrol,Auto,4.33,KA-19
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2015,55921,Petrol,Auto,4.94,KA-01
+Honda Brio S MT,Honda,Bangalore,2013,78549,Petrol,Manual,2.28,KA-55
+Honda City 1.5L I-VTEC VX,Honda,Bangalore,2014,85367,Petrol,Manual,4.56,KA-03
+Honda City 1.5L I-VTEC V MT,Honda,Bangalore,2018,95331,Petrol,Manual,5.61,KA-01
+Honda City 1.5L I-VTEC ZX,Honda,Bangalore,2022,81543,Petrol,Manual,9.73,KA-09
+Honda City 1.5L I-VTE V CVT,Honda,Bangalore,2023,72028,Petrol,Auto,9.47,KA-01
+Honda City 1.5L I-VTEC VX,Honda,Bangalore,2021,67172,Petrol,Manual,8.38,KA-09
+Honda Amaze 1.2L I-VTEC VX,Honda,Bangalore,2022,25741,Petrol,Manual,6.91,KA-22
+Honda City EHEV ZX,Honda,Bangalore,2023,78299,Hybrid,Auto,13.8,KA-19
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2017,104435,Petrol,Auto,6.29,KA-03
+Honda Jazz 1.2L I-VTEC SV,Honda,Bangalore,2017,93222,Petrol,Manual,4.01,KA-20
+Honda City 1.5L I-VTEC VX CVT,Honda,Bangalore,2015,75828,Petrol,Auto,5.47,KA-03
+Honda City 1.5L I-VTEC ZX CVT,Honda,Bangalore,2018,84832,Petrol,Auto,7.35,KA-01
+Honda City 1.5L I-DTEC SV,Honda,Bangalore,2014,92563,Diesel,Manual,4.55,KA-03
+Honda City 1.5L I-VTEC ZX,Honda,Bangalore,2022,38844,Petrol,Manual,11.09,KA-05
+Honda City 1.5L I-VTEC V MT 5TH GEN,Honda,Bangalore,2022,99860,Petrol,Manual,7.56,KA-14
+Honda City 1.5L I-VTEC ZX CVT,Honda,Bangalore,2021,37025,Petrol,Auto,9.69,KA-53
+Honda City 1.5L I-DTEC V,Honda,Bangalore,2019,116177,Diesel,Manual,6.89,KA-53
+Honda City 1.5L I-VTE V CVT,Honda,Bangalore,2021,39390,Petrol,Auto,9.41,KA-01
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Bangalore,2018,56903,Petrol,Manual,5.43,KA-32
+Volkswagen Polo TRENDLINE 1.0L,Volkswagen,Bangalore,2019,101069,Petrol,Manual,3.69,KA-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2014,93066,Petrol,Manual,4.05,KA-05
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2017,43832,Petrol,Manual,4.96,KA-04
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Bangalore,2016,5134,Diesel,Manual,4.28,KA-05
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Bangalore,2015,68601,Diesel,Manual,4.58,KA-04
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Bangalore,2015,49543,Petrol,Manual,4.42,KA-03
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Bangalore,2014,114701,Petrol,Manual,3.65,KA-53
+Volkswagen Polo HIGHLINE DIESEL,Volkswagen,Bangalore,2013,129799,Diesel,Manual,3.52,KA-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2014,78540,Petrol,Manual,4.32,KA-04
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Bangalore,2017,112349,Petrol,Auto,5.73,KA-19
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Bangalore,2023,101891,Petrol,Auto,10.79,KA-17
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Bangalore,2016,107461,Petrol,Manual,5.24,KA-03
+Volkswagen Polo COMFORTLINE 1.5L,Volkswagen,Bangalore,2014,113933,Diesel,Manual,3.38,KA-09
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Bangalore,2019,131150,Diesel,Manual,5.33,KA-13
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Bangalore,2022,119350,Petrol,Auto,11.69,KA-26
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Bangalore,2022,77330,Petrol,Auto,12.29,KA-09
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Bangalore,2021,46675,Petrol,Auto,10.33,KA-20
+Volkswagen TAIGUN COMFORTLINE 1.0 TSI MT,Volkswagen,Bangalore,2024,33603,Petrol,Manual,9.07,KA-19
+Volkswagen TIGUAN HIGHLINE TDI AT,Volkswagen,Bangalore,2018,127129,Diesel,Auto,12.16,KA-02
+Renault Kwid RXT 1.0,Renault,Bangalore,2023,17149,Petrol,Manual,4.48,KA-22
+Renault Kwid RXT 0.8,Renault,Bangalore,2022,74458,Petrol,Manual,3.15,KA-06
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,30092,Petrol,Manual,2.78,KA-53
+Renault Kwid CLIMBER 1.0 AMT,Renault,Bangalore,2019,40098,Petrol,Auto,3.2,KA-03
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,102564,Petrol,Manual,2.19,KA-20
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2022,22550,Petrol,Auto,4.02,KA-05
+Renault Kwid RXT 0.8 (O),Renault,Bangalore,2019,65629,Petrol,Manual,2.79,KA-49
+Renault Kwid RXT 0.8,Renault,Bangalore,2017,60933,Petrol,Manual,2.33,KA-03
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2018,42066,Petrol,Auto,3.05,KA-51
+Renault Kwid RXT 0.8 (O),Renault,Bangalore,2015,55173,Petrol,Manual,2.63,KA-36
+Renault Kwid RXT 1.0 AMT,Renault,Bangalore,2022,79296,Petrol,Auto,3.7,KA-04
+Renault Kwid CLIMBER 1.0,Renault,Bangalore,2018,39820,Petrol,Manual,2.89,KA-50
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Bangalore,2020,32798,Petrol,Auto,4.19,KA-17
+Renault Kwid CLIMBER 1.0 (O),Renault,Bangalore,2019,37091,Petrol,Manual,3.54,KA-03
+Renault Kwid CLIMBER 1.0,Renault,Bangalore,2018,69962,Petrol,Manual,3.05,KA-05
+Renault Kwid RXT 1.0 AMT (O),Renault,Bangalore,2021,38198,Petrol,Auto,3.86,KA-20
+Renault Kwid CLIMBER 1.0 AMT,Renault,Bangalore,2019,44046,Petrol,Auto,3.17,KA-01
+Renault Kwid RXT 1.0 (O),Renault,Bangalore,2022,86517,Petrol,Manual,3.57,KA-19
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Bangalore,2020,45929,Petrol,Auto,3.71,KA-03
+Renault Kwid RXT 0.8,Renault,Bangalore,2016,42421,Petrol,Manual,2.78,KA-19
+Maruti Ertiga VXI CNG,Maruti,Mumbai,2022,45591,CNG,Manual,9.4,MH-01
+Maruti Swift VDI,Maruti,Mumbai,2014,85921,Diesel,Manual,3.59,MH-49
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2017,77386,CNG,Manual,3.07,MH-05
+Maruti S Cross ALPHA 1.3,Maruti,Mumbai,2016,80774,Diesel,Manual,4.59,MH-03
+Maruti Swift VXI,Maruti,Mumbai,2016,86992,Petrol,Manual,3.1,MH-43
+Maruti Baleno DELTA PETROL 1.2,Maruti,Mumbai,2019,56484,Petrol,Manual,4.78,MH-04
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Mumbai,2018,84729,Petrol,Auto,4.44,MH-43
+Maruti Swift ZXI AMT,Maruti,Mumbai,2020,70332,Petrol,Auto,4.39,MH-06
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2017,70196,CNG,Manual,3.14,MH-04
+Maruti Ertiga VXI CNG,Maruti,Mumbai,2018,63061,CNG,Manual,5.49,MH-02
+Maruti Ertiga VXi (O),Maruti,Mumbai,2024,17786,Petrol,Manual,9.26,MH-04
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2018,41741,CNG,Manual,3.52,MH-47
+Maruti Ertiga VDI,Maruti,Mumbai,2014,77245,Diesel,Manual,5.68,MH-46
+Maruti Wagon R 1.0 VXI,Maruti,Mumbai,2018,42526,Petrol,Manual,3.38,MH-04
+Maruti Swift VDI,Maruti,Mumbai,2015,124350,Diesel,Manual,3.16,MH-43
+Maruti Swift LXI,Maruti,Mumbai,2016,70374,Petrol,Manual,3.32,MH-47
+Maruti Swift ZXI,Maruti,Mumbai,2015,51137,Petrol,Manual,3.52,MH-04
+Maruti Ertiga ZXI,Maruti,Mumbai,2014,74575,Petrol,Manual,4.4,MH-48
+Maruti Wagon R 1.0 LXI CNG,Maruti,Mumbai,2014,67833,CNG,Manual,2.19,MH-04
+Maruti Wagon R 1.0 VXI,Maruti,Mumbai,2015,18660,Petrol,Manual,2.35,MH-04
+Hyundai Creta SX AT 1.6 PETROL,Hyundai,Mumbai,2020,31625,Petrol,Auto,9.49,MH-03
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2015,54198,Petrol,Manual,3.56,MH-02
+Hyundai Creta SX (O) IVT 1.5 PETROL,Hyundai,Mumbai,2021,48346,Petrol,Auto,10.49,MH-04
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Mumbai,2017,56343,Petrol,Manual,4.34,MH-02
+Hyundai VENUE S 1.0 TURBO DCT,Hyundai,Mumbai,2021,93182,Petrol,Auto,5.71,MH-48
+Hyundai VENUE S 1.2,Hyundai,Mumbai,2021,8357,Petrol,Manual,6.38,MH-04
+Hyundai New Elantra 1.6 SX MT DIESEL,Hyundai,Mumbai,2013,122572,Diesel,Manual,3.78,MH-01
+Hyundai Elite i20 MAGNA EXECUTIVE CVT,Hyundai,Mumbai,2018,41986,Petrol,Auto,4.91,MH-47
+Hyundai AURA SX 1.2,Hyundai,Mumbai,2020,26815,Petrol,Manual,5.02,MH-47
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Mumbai,2016,37112,Petrol,Manual,5.01,MH-01
+Hyundai Elite i20 ASTA 1.2  CVT,Hyundai,Mumbai,2018,28587,Petrol,Auto,4.27,MH-04
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2014,70440,Petrol,Manual,3.49,MH-02
+Hyundai VENUE S 1.2,Hyundai,Mumbai,2022,47419,Petrol,Manual,6.55,MH-43
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Mumbai,2016,61943,Petrol,Manual,5.35,MH-03
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2016,73859,Petrol,Manual,3.66,MH-43
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Mumbai,2014,129974,CNG,Manual,3.62,MH-46
+Hyundai Verna FLUIDIC 1.6 VTVT SX,Hyundai,Mumbai,2013,67475,Petrol,Manual,2.52,MH-01
+Hyundai Creta S 1.6 PETROL,Hyundai,Mumbai,2016,87625,Petrol,Manual,4.64,MH-01
+Hyundai Elite i20 ASTA 1.2,Hyundai,Mumbai,2016,38015,Petrol,Manual,4.29,MH-47
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Mumbai,2016,110798,Petrol,Manual,3.27,MH-43
+Tata PUNCH ADVENTURE RHYTHM CNG,Tata,Mumbai,2024,15278,CNG,Manual,7.24,MH-05
+Tata NEXON XZ PLUS (L),Tata,Mumbai,2023,34366,Petrol,Manual,7.13,MH-12
+Tata PUNCH CREATIVE AMT 1.2 RTN DUAL TONE,Tata,Mumbai,2024,15601,Petrol,Auto,7.86,MH-43
+Tata NEXON XZ PLUS (O) PETROL DUAL TONE,Tata,Mumbai,2020,62430,Petrol,Manual,5.84,MH-15
+Tata PUNCH CREATIVE  AMT,Tata,Mumbai,2021,85641,Petrol,Auto,5.29,MH-01
+Tata TIGOR XZ PLUS CNG,Tata,Mumbai,2022,39715,CNG,Manual,5.43,MH-05
+Tata PUNCH ADVENTURE MT,Tata,Mumbai,2023,12773,Petrol,Manual,6.3,MH-03
+Tata PUNCH ACCOMPLISHED DAZZLE SUNROOF CNG MT,Tata,Mumbai,2024,11664,CNG,Manual,8.25,MH-04
+Tata PUNCH CREATIVE  AMT,Tata,Mumbai,2022,17629,Petrol,Auto,6.8,MH-47
+Tata NEXON CREATIVE + SUNROOF 1.5 DIESEL,Tata,Mumbai,2024,72080,Diesel,Manual,8.92,MH-11
+Tata NEXON XZA PLUS (O) DIESEL,Tata,Mumbai,2022,55259,Diesel,Auto,8.28,MH-48
+Tata PUNCH ACCOMPLISHED AMT,Tata,Mumbai,2022,52137,Petrol,Auto,5.82,MH-48
+Tata Tiago XT PETROL,Tata,Mumbai,2022,17967,Petrol,Manual,4.52,MH-03
+Tata ALTROZ XZA + SUNROOF,Tata,Mumbai,2023,23589,Petrol,Auto,7.07,MH-48
+Tata PUNCH ACCOMPLISHED DAZZLE SUNROOF CNG MT,Tata,Mumbai,2024,19955,CNG,Manual,9.01,MH-05
+Tata Tiago XZA PETROL,Tata,Mumbai,2017,42826,Petrol,Auto,3.8,MH-15
+Tata PUNCH ADVENTURE RHYTHM PACK MT,Tata,Mumbai,2024,7770,Petrol,Manual,5.77,MH-05
+Tata PUNCH Adventure Plus iCNG,Tata,Mumbai,2025,5296,CNG,Manual,7.96,MH-46
+Tata PUNCH ACCOMPLISHED MT,Tata,Mumbai,2022,73632,Petrol,Manual,5.12,MH-04
+Tata Tiago XT PETROL,Tata,Mumbai,2018,101399,Petrol,Manual,2.97,MH-01
+KIA CARENS LUXURY PLUS 1.4 PETROL 6 STR,KIA,Mumbai,2022,44370,Petrol,Manual,11.95,MH-02
+KIA SELTOS Gravity 1.5 Petrol MT,KIA,Mumbai,2024,41476,Petrol,Manual,12.31,MH-49
+KIA SONET GTX PLUS 1.0 IMT,KIA,Mumbai,2020,28443,Petrol,Manual,7.09,MH-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Mumbai,2020,74463,Petrol,Manual,7.8,MH-15
+KIA SONET HTK 1.2,KIA,Mumbai,2022,15346,Petrol,Manual,5.8,MH-01
+KIA SONET HTK PLUS 1.0 DCT,KIA,Mumbai,2021,41778,Petrol,Auto,6.77,MH-02
+KIA SELTOS HTX PETROL 1.5,KIA,Mumbai,2022,40813,Petrol,Manual,9.64,MH-46
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2021,118267,Petrol,Auto,8.73,MH-01
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2021,57249,Petrol,Auto,10.12,MH-02
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Mumbai,2019,75627,Petrol,Auto,8.14,MH-03
+KIA SELTOS HTX PLUS 1.5 TURBO PETROL DCT,KIA,Mumbai,2023,33644,Petrol,Auto,15.06,MH-43
+KIA SONET HTX PLUS 1.5,KIA,Mumbai,2020,139171,Diesel,Manual,7.45,MH-15
+KIA SONET X LINE 1.5 AT,KIA,Mumbai,2022,45949,Diesel,Auto,10.26,MH-15
+KIA SONET GTX PLUS 1.5 IMT,KIA,Mumbai,2023,15100,Diesel,Manual,10.53,MH-15
+KIA SELTOS HTK PLUS 1.5,KIA,Mumbai,2019,61750,Petrol,Manual,7.28,MH-01
+KIA SONET GTX PLUS 1.0 DCT,KIA,Mumbai,2022,79924,Petrol,Auto,8.75,MH-47
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Mumbai,2023,43458,Petrol,Manual,9.1,DD-01
+KIA CARENS PRESTIGE 1.5 PETROL 7 STR,KIA,Mumbai,2022,36151,Petrol,Manual,9.38,MH-46
+KIA SONET GTX PLUS 1.0 DCT,KIA,Mumbai,2020,39107,Petrol,Auto,8.5,MH-02
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Mumbai,2021,84803,Petrol,Manual,7.41,MH-03
+Mahindra XUV700 MX P MT 5 STR,Mahindra,Mumbai,2022,77577,Petrol,Manual,9.2,MH-02
+Mahindra TUV300 T8,Mahindra,Mumbai,2017,94723,Diesel,Manual,4.87,MH-43
+Mahindra Kuv100 K4 6 STR,Mahindra,Mumbai,2016,27153,CNG,Manual,2.8,MH-02
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Mumbai,2019,30584,Petrol,Manual,5.63,MH-47
+Mahindra KUV 100 NXT K8 P 6 STR,Mahindra,Mumbai,2017,23865,Petrol,Manual,3.18,MH-05
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Mumbai,2021,25584,Petrol,Manual,7.46,MH-05
+Mahindra Kuv100 K8 6 STR,Mahindra,Mumbai,2016,58664,Petrol,Manual,2.69,MH-48
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Mumbai,2022,19603,Petrol,Manual,6.35,MH-01
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Mumbai,2017,28790,Petrol,Manual,2.47,MH-48
+Mahindra BOLERO NEO N 4,Mahindra,Mumbai,2022,60907,Diesel,Manual,6.53,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2017,83569,Diesel,Manual,7.84,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2017,134683,Diesel,Manual,7.42,MH-04
+Mahindra XUV500 W10,Mahindra,Mumbai,2015,122395,Diesel,Manual,6.12,MH-04
+Mahindra TUV300 T4 PLUS,Mahindra,Mumbai,2018,33643,Diesel,Manual,5.11,MH-04
+Mahindra XUV500 W6,Mahindra,Mumbai,2014,70467,Diesel,Manual,4.98,MH-03
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Mumbai,2022,17050,Petrol,Auto,6.75,
+Mahindra XUV500 W10 AT,Mahindra,Mumbai,2016,130558,Diesel,Auto,5.93,MH-04
+Mahindra XUV500 W4,Mahindra,Mumbai,2016,78494,Diesel,Manual,4.1,MH-43
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Mumbai,2022,46748,Diesel,Auto,6.92,
+Mahindra Kuv100 K8 6 STR DUAL TONE,Mahindra,Mumbai,2017,29008,Petrol,Manual,2.52,MH-03
+Honda City 1.5L I-VTE V CVT,Honda,Mumbai,2025,14049,Petrol,Auto,11.79,MH-05
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2016,74489,Petrol,Manual,4.23,MH-01
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2014,110457,Petrol,Manual,3.18,MH-01
+Honda Amaze 1.2L I-VTEC S,Honda,Mumbai,2018,24918,Petrol,Manual,4.48,MH-02
+Honda City 1.5L I-VTEC SV,Honda,Mumbai,2014,56130,Petrol,Manual,3.41,MH-03
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,77091,Petrol,Auto,5.88,MH-03
+Honda City 1.5L I-VTEC V MT 5TH GEN,Honda,Mumbai,2023,41111,Petrol,Manual,8.3,MH-05
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2022,79626,Petrol,Auto,7.89,MH-46
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,48524,Petrol,Auto,6.72,MH-01
+Honda Amaze 1.2L I-VTEC SX,Honda,Mumbai,2015,124229,Petrol,Manual,3.34,MH-02
+Honda City EHEV ZX,Honda,Mumbai,2023,70092,Hybrid,Auto,14.05,MH-46
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2021,67360,Petrol,Auto,8.44,MH-47
+Honda City 1.5L I-VTEC ZX CVT,Honda,Mumbai,2018,65438,Petrol,Auto,6.4,MH-02
+Honda Jazz 1.2L I-VTEC VX CVT,Honda,Mumbai,2022,31266,Petrol,Auto,5.92,MH-01
+Honda City 1.5L I-VTEC VX CVT,Honda,Mumbai,2015,64363,Petrol,Auto,4.41,MH-02
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Mumbai,2023,22537,Petrol,Auto,6.97,MH-43
+Honda BR-V 1.5L I-VTEC V CVT,Honda,Mumbai,2017,85633,Petrol,Auto,4.83,BR-V
+Honda Amaze 1.2L I-VTEC S,Honda,Mumbai,2013,89350,Petrol,Manual,2.26,MH-02
+Honda City 1.5L I-VTEC VX,Honda,Mumbai,2020,71727,Petrol,Manual,6.71,MH-09
+Honda Amaze 1.2L I-VTEC E,Honda,Mumbai,2014,133964,CNG,Manual,2.11,MH-02
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2016,74539,Petrol,Manual,3.17,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2015,66346,Petrol,Manual,3.11,MH-01
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2014,27765,Petrol,Manual,3.15,MH-04
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Mumbai,2016,100924,Petrol,Manual,2.7,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2013,86607,Petrol,Manual,2.18,MH-02
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Mumbai,2016,53627,Petrol,Manual,3.86,MH-02
+Volkswagen Polo HIGHLINE PLUS 1.2(16 ALLOY,Volkswagen,Mumbai,2017,81739,Petrol,Manual,4.09,MH-03
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Mumbai,2017,41525,Petrol,Manual,3.72,MH-20
+Volkswagen Polo HIGHLINE PLUS 1.0L TSI,Volkswagen,Mumbai,2020,36247,Petrol,Manual,5.48,MH-02
+Volkswagen Polo HIGHLINE PLUS 1.0,Volkswagen,Mumbai,2021,65745,Petrol,Manual,5.17,MH-46
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Mumbai,2022,30241,Petrol,Auto,10.4,MH-01
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Mumbai,2015,29412,Petrol,Auto,3.94,MH-43
+Volkswagen TAIGUN TOPLINE 1.0 TSI MT,Volkswagen,Mumbai,2021,105739,Petrol,Manual,7.54,MH-03
+Volkswagen TIGUAN ELEGANCE 2.0 TSI DSG,Volkswagen,Mumbai,2022,55240,Petrol,Auto,16.38,MH-12
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Mumbai,2023,47683,Petrol,Auto,12.06,MH-17
+Volkswagen TAIGUN HIGHLINE 1.0 TSI AT,Volkswagen,Mumbai,2022,74753,Petrol,Auto,7.75,MH-04
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Mumbai,2013,56868,Petrol,Manual,2.84,MH-02
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Mumbai,2018,60576,Petrol,Manual,4.49,MH-02
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Mumbai,2025,565,Petrol,Manual,10.06,MH-02
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Mumbai,2021,75609,Petrol,Auto,8.07,MH-47
+Renault Kwid RXL 1.0 AMT,Renault,Mumbai,2017,23495,Petrol,Auto,2.53,MH-47
+Renault Kwid RXT 1.0 AMT,Renault,Mumbai,2017,46832,Petrol,Auto,2.25,MH-43
+Renault Kwid RXT 1.0 (O),Renault,Mumbai,2019,41281,Petrol,Manual,2.61,MH-47
+Renault Kwid CLIMBER 1.0 AMT,Renault,Mumbai,2018,39919,Petrol,Auto,2.49,MH-04
+Renault Kwid CLIMBER AMT 1.0,Renault,Mumbai,2022,60652,Petrol,Auto,4.32,MH-47
+Renault Kwid RXL 1.0 (O),Renault,Mumbai,2024,37854,Petrol,Manual,3.74,MH-15
+Renault Kwid RXL,Renault,Mumbai,2016,40356,Petrol,Manual,1.9,MH-49
+Renault Kwid RXT 1.0 (O),Renault,Mumbai,2020,83336,Petrol,Manual,2.77,MH-15
+Renault Kwid RXT 0.8,Renault,Mumbai,2017,56255,Petrol,Manual,2.27,MH-43
+Renault Duster RXL PETROL,Renault,Mumbai,2015,29681,Petrol,Manual,3.45,MH-04
+Renault TRIBER RXZ AMT,Renault,Mumbai,2022,78782,Petrol,Auto,5.15,MH-15
+Renault Kwid RXL 1.0 AMT,Renault,Mumbai,2022,35740,Petrol,Auto,3.44,MH-31
+Renault Kwid RXT 0.8,Renault,Mumbai,2017,76719,Petrol,Manual,2.01,MH-02
+Renault Kwid RXT 1.0,Renault,Mumbai,2018,94622,Petrol,Manual,2.38,MH-43
+Renault Kiger RXT (O) MT,Renault,Mumbai,2021,131567,Petrol,Manual,4.0,MH-09
+Renault Kwid RXT 0.8,Renault,Mumbai,2016,30293,Petrol,Manual,1.96,MH-46
+Renault Kwid CLIMBER 1.0 (O),Renault,Mumbai,2020,16371,Petrol,Manual,3.24,MH-02
+Renault Kwid RXT 1.0 AMT (O),Renault,Mumbai,2020,29230,Petrol,Auto,3.46,MH-47
+Renault Kiger RXZ MT,Renault,Mumbai,2022,18839,Petrol,Manual,4.86,MH-03
+Renault TRIBER RXZ AMT,Renault,Mumbai,2020,62054,Petrol,Auto,4.28,MH-02
+Maruti Swift VXI,Maruti,Hyderabad,2020,137687,Petrol,Manual,4.7,TS-10
+Maruti Wagon R 1.0 VXI,Maruti,Hyderabad,2014,35568,Petrol,Manual,2.81,AP-31
+Maruti Swift VXI,Maruti,Hyderabad,2024,99023,Petrol,Manual,5.62,TG-05
+Maruti Swift VXI 1.2L CNG,Maruti,Hyderabad,2024,53100,CNG,Manual,6.83,AP-40
+Maruti Baleno ZETA PETROL 1.2,Maruti,Hyderabad,2017,74305,Petrol,Manual,4.6,AP-31
+Maruti Baleno DELTA PETROL 1.2,Maruti,Hyderabad,2023,114603,Petrol,Manual,6.0,TS-35
+Maruti Swift Dzire VXI,Maruti,Hyderabad,2014,47437,Petrol,Manual,3.83,TS-11
+Maruti Ertiga ZXi (O),Maruti,Hyderabad,2023,113023,Petrol,Manual,8.83,TS-08
+Maruti Ciaz ALPHA 1.5 SHVS PETROL,Maruti,Hyderabad,2020,91820,Petrol,Manual,6.46,AP-39
+Maruti Swift LXI,Maruti,Hyderabad,2023,69521,Petrol,Manual,5.27,TS-08
+Maruti Swift Dzire VDI,Maruti,Hyderabad,2016,111313,Diesel,Manual,4.25,TS-08
+Maruti Baleno ALPHA DIESEL 1.3,Maruti,Hyderabad,2018,102793,Diesel,Manual,5.12,TS-07
+Maruti Alto VXI,Maruti,Hyderabad,2022,9132,Petrol,Manual,3.64,AP-39
+Maruti Ertiga VDI SHVS,Maruti,Hyderabad,2016,99489,Diesel,Manual,6.65,TS-08
+Maruti Swift ZXI,Maruti,Hyderabad,2024,36529,Petrol,Manual,6.98,TG-08
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Hyderabad,2017,95090,Petrol,Manual,5.04,TS-07
+Maruti Celerio ZXI AMT (O),Maruti,Hyderabad,2018,68533,Petrol,Auto,3.69,TS-09
+Maruti Grand Vitara ALPHA SMART HYBRID AT,Maruti,Hyderabad,2023,63831,Petrol,Auto,11.76,TS-09
+Maruti Swift VXi (O),Maruti,Hyderabad,2024,95664,Petrol,Manual,5.9,TG-27
+Maruti Swift VXI,Maruti,Hyderabad,2016,99110,Petrol,Manual,3.84,TS-01
+Hyundai Creta SX PLUS 1.6 DIESEL,Hyundai,Hyderabad,2017,73137,Diesel,Manual,7.87,TS-07
+Hyundai Elite i20 ASTA 1.2,Hyundai,Hyderabad,2016,22355,Petrol,Manual,5.52,TS-13
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Hyderabad,2019,116645,Petrol,Manual,5.94,TS-13
+Hyundai Creta SX (O) 1.5 DIESEL,Hyundai,Hyderabad,2021,88187,Diesel,Manual,12.49,TS-07
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Hyderabad,2015,93806,Petrol,Manual,3.23,TS-08
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Hyderabad,2019,77057,Petrol,Manual,4.07,AP-39
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Hyderabad,2017,57943,Petrol,Manual,6.68,TS-09
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2017,121966,Diesel,Auto,8.13,TS-09
+Hyundai Elite i20 ASTA 1.2 DUAL TONE,Hyundai,Hyderabad,2018,64905,Petrol,Manual,4.94,AP-16
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2019,54588,Petrol,Manual,4.14,TS-08
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2018,55214,Petrol,Manual,3.84,AP-30
+Hyundai Creta SX (O) AT 1.5 DIESEL,Hyundai,Hyderabad,2022,66695,Diesel,Auto,14.65,TS-10
+Hyundai Creta SX 1.4 TURBO DCT,Hyundai,Hyderabad,2021,87156,Petrol,Auto,10.07,TS-15
+Hyundai Elite i20 ASTA 1.2,Hyundai,Hyderabad,2017,134454,Petrol,Manual,4.76,TS-17
+Hyundai ALCAZAR PLATINUM(O) 7STR 1.5 AT,Hyundai,Hyderabad,2022,86798,Diesel,Auto,13.43,TS-08
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Hyderabad,2016,37992,Petrol,Manual,5.0,TS-11
+Hyundai Verna SX 1.5 VTVT IVT,Hyundai,Hyderabad,2022,69998,Petrol,Auto,9.77,TS-09
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Hyderabad,2018,78421,Petrol,Manual,4.17,TS-10
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2017,116851,Diesel,Auto,7.73,TS-12
+Hyundai Creta SX PLUS AT 1.6 DIESEL,Hyundai,Hyderabad,2018,98817,Diesel,Auto,9.12,TS-09
+Tata NEXON XZ PLUS LUXURY SUNROOF PETROL,Tata,Hyderabad,2023,33671,Petrol,Manual,8.75,TS-10
+Tata NEXON XZ PLUS (O) PETROL,Tata,Hyderabad,2022,43429,Petrol,Manual,8.17,TS-07
+Tata Tiago XE PETROL,Tata,Hyderabad,2024,43728,Petrol,Manual,4.53,TG-30
+Tata NEXON XM PLUS SUNROOF PETROL,Tata,Hyderabad,2023,83444,Petrol,Manual,7.25,TS-07
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2022,61130,Petrol,Manual,4.53,AP-39
+Tata NEXON XZA PLUS (O) PETROL DUAL TONE,Tata,Hyderabad,2020,53092,Petrol,Auto,6.76,TS-10
+Tata NEXON XM DIESEL,Tata,Hyderabad,2018,62167,Diesel,Manual,5.79,TS-07
+Tata TIAGO NRG XZ MT,Tata,Hyderabad,2022,49889,Petrol,Manual,4.87,AP-39
+Tata Tiago XZA PLUS PETROL,Tata,Hyderabad,2021,95656,Petrol,Auto,4.79,TS-08
+Tata NEXON XZA PLUS PETROL DUAL TONE,Tata,Hyderabad,2018,48899,Petrol,Auto,6.16,TS-10
+Tata NEXON FEARLESS PLUS S 1.5 REVOTORQ 6 AMT DT,Tata,Hyderabad,2023,95237,Diesel,Auto,9.38,TS-10
+Tata NEXON XZA PLUS DIESEL,Tata,Hyderabad,2018,93390,Diesel,Auto,6.3,TS-11
+Tata Tiago XT PETROL,Tata,Hyderabad,2021,57322,Petrol,Manual,4.42,TS-07
+Tata NEXON XZA PLUS PETROL,Tata,Hyderabad,2019,52988,Petrol,Auto,6.4,TS-07
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2022,57614,Petrol,Manual,5.55,TS-04
+Tata NEXON XMA PETROL,Tata,Hyderabad,2019,68896,Petrol,Auto,5.1,TS-15
+Tata NEXON XM PETROL,Tata,Hyderabad,2017,81886,Petrol,Manual,4.66,TS-36
+Tata Tiago XZ PLUS PETROL,Tata,Hyderabad,2023,27283,Petrol,Manual,4.91,AP-40
+Tata Tiago XZA PLUS PETROL,Tata,Hyderabad,2021,102967,Petrol,Auto,4.21,TS-02
+Tata NEXON XZA PLUS LUXURY SUNROOF PETROL,Tata,Hyderabad,2023,27549,Petrol,Auto,9.68,TS-08
+KIA SELTOS HTK 1.5 DIESEL,KIA,Hyderabad,2021,106876,Diesel,Manual,7.77,TS-11
+KIA SELTOS HTX ANNIVERSARY EDITION 1.5 PETROL,KIA,Hyderabad,2021,52264,Petrol,Manual,9.77,TS-10
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2022,53366,Diesel,Auto,13.49,TS-08
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2023,97504,Diesel,Auto,13.01,TS-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Hyderabad,2022,57708,Petrol,Manual,10.97,TS-07
+KIA SELTOS GTX PLUS 1.4 PETROL DCT DUAL TONE,KIA,Hyderabad,2020,95121,Petrol,Auto,9.01,TS-13
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2020,97092,Petrol,Auto,9.96,TS-10
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2022,51680,Petrol,Auto,12.96,TS-07
+KIA SELTOS HTK 1.5 PETROL MT,KIA,Hyderabad,2023,57812,Petrol,Manual,9.92,TS-07
+KIA SELTOS GTX PLUS 1.5 DIESEL AT,KIA,Hyderabad,2023,48218,Diesel,Auto,14.53,TS-08
+KIA SELTOS HTX IVT 1.5 PETROL,KIA,Hyderabad,2022,71154,Petrol,Auto,11.33,TS-09
+KIA SONET HTX 1.5,KIA,Hyderabad,2023,144210,Diesel,Manual,7.16,TS-05
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Hyderabad,2021,107665,Diesel,Auto,8.25,TS-13
+KIA SELTOS HTX ANNIVERSARY EDITION 1.5 PETROL IVT,KIA,Hyderabad,2021,91174,Petrol,Auto,9.53,TS-07
+KIA SELTOS HTX PLUS 1.5 DIESEL AT DUAL TONE,KIA,Hyderabad,2022,73038,Diesel,Auto,11.9,TS-10
+KIA SELTOS HTE 1.5 DIESEL,KIA,Hyderabad,2022,142977,Diesel,Manual,7.59,TS-09
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Hyderabad,2020,65165,Petrol,Auto,9.43,AP-39
+KIA SONET HTX PLUS 1.0 TURBO PETROL IMT,KIA,Hyderabad,2024,21986,Petrol,Manual,9.25,TG-15
+KIA SONET HTK Plus (O)1.5 Diesel MT,KIA,Hyderabad,2025,9963,Diesel,Manual,10.62,TG-11
+KIA SONET HTX 1.5,KIA,Hyderabad,2022,96390,Diesel,Manual,8.22,TS-15
+Mahindra XUV700 AX 5 D AT 5 STR,Mahindra,Hyderabad,2023,44166,Diesel,Auto,13.74,TS-09
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2021,26294,Petrol,Auto,7.24,AP-39
+Mahindra XUV700 AX 7 P AT 7 STR,Mahindra,Hyderabad,2021,53864,Petrol,Auto,16.0,TS-07
+Mahindra XUV700 AX 3 P AT 5 STR,Mahindra,Hyderabad,2021,65918,Petrol,Auto,12.05,TS-08
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2021,32184,Diesel,Auto,12.25,TS-09
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2023,84159,Diesel,Auto,12.15,TS-15
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Hyderabad,2021,63652,Petrol,Auto,10.07,TS-09
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2022,72826,Petrol,Auto,7.67,TS-09
+Mahindra Thar LX D AT 4WD HT,Mahindra,Hyderabad,2024,41512,Diesel,Auto,14.65,TG-15
+Mahindra Kuv100 K8 6 STR,Mahindra,Hyderabad,2018,49993,Petrol,Manual,4.28,TS-15
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Hyderabad,2021,73856,Diesel,Manual,11.19,TS-09
+Mahindra XUV500 W7,Mahindra,Hyderabad,2021,65612,Diesel,Manual,10.63,TS-16
+Mahindra XUV500 W4,Mahindra,Hyderabad,2014,97536,Diesel,Manual,4.41,TS-08
+Mahindra Scorpio S11 2WD,Mahindra,Hyderabad,2020,91255,Diesel,Manual,10.49,TS-08
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Hyderabad,2022,114263,Petrol,Auto,6.34,TS-09
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Hyderabad,2023,57412,Diesel,Auto,9.59,TG-10
+Mahindra XUV300 W6 1.2 PETROL,Mahindra,Hyderabad,2022,58740,Petrol,Manual,6.7,TS-07
+Mahindra XUV300 W8 (O) 1.5 DIESEL AMT,Mahindra,Hyderabad,2021,136467,Diesel,Auto,7.15,TS-07
+Mahindra Kuv100 K8 D 6 STR,Mahindra,Hyderabad,2017,55529,Diesel,Manual,3.39,TS-09
+Mahindra KUV 100 NXT K6+ D 6 STR,Mahindra,Hyderabad,2017,82858,Diesel,Manual,3.31,AP-31
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2020,139682,Petrol,Auto,5.59,TS-08
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Hyderabad,2019,89031,Petrol,Auto,5.07,TS-07
+Honda ELEVATE V MT,Honda,Hyderabad,2023,17593,Petrol,Manual,9.02,AP-40
+Honda Amaze 1.5L I-DTEC S,Honda,Hyderabad,2016,84330,Diesel,Manual,3.47,TS-09
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2018,97150,Petrol,Auto,4.27,TS-07
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Hyderabad,2022,58742,Petrol,Auto,6.39,TG-08
+Honda Amaze 1.2L I-VTEC S AT,Honda,Hyderabad,2014,94182,Petrol,Auto,3.14,TS-07
+Honda Amaze 1.2L I-VTEC VX,Honda,Hyderabad,2024,65431,Petrol,Manual,7.32,TG-06
+Honda Amaze 1.2L I-VTEC EX,Honda,Hyderabad,2015,82972,Petrol,Manual,3.08,TS-11
+Honda Amaze 1.2L I-VTEC S,Honda,Hyderabad,2014,79999,Petrol,Manual,3.02,TS-13
+Honda City 1.5L I-VTEC SV,Honda,Hyderabad,2015,107606,Petrol,Manual,4.22,TS-08
+Honda City 1.5L I-VTEC V CVT 5TH GEN,Honda,Hyderabad,2023,71775,Petrol,Auto,9.29,TS-09
+Honda City 1.5L I-VTEC ZX CVT,Honda,Hyderabad,2023,38509,Petrol,Auto,9.95,TS-07
+Honda City 1.5L I-VTEC VX,Honda,Hyderabad,2015,63585,Petrol,Manual,5.18,TS-10
+Honda City 1.5L I-VTEC ZX CVT,Honda,Hyderabad,2019,98716,Petrol,Auto,7.92,TS-09
+Honda City 1.5L I-DTEC V,Honda,Hyderabad,2017,94732,Diesel,Manual,5.4,TS-03
+Honda Jazz 1.5L I-DTEC VX,Honda,Hyderabad,2017,116032,Diesel,Manual,3.9,TS-11
+Honda WR-V 1.2L I-VTEC S MT,Honda,Hyderabad,2017,107063,Petrol,Manual,3.84,WR-V
+Honda WR-V 1.2L I-VTEC VX MT,Honda,Hyderabad,2019,34192,Petrol,Manual,6.06,WR-V
+Honda Jazz 1.2L I-VTEC VX,Honda,Hyderabad,2017,93085,Petrol,Manual,4.43,TS-07
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Hyderabad,2016,137071,Petrol,Manual,3.99,TS-07
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Hyderabad,2017,112815,Petrol,Manual,4.65,TS-07
+Volkswagen Polo COMFORTLINE PLUS 1.0L MPI,Volkswagen,Hyderabad,2020,54606,Petrol,Manual,5.4,TS-10
+Volkswagen Polo HIGHLINE PLUS 1.5 16 ALLOY,Volkswagen,Hyderabad,2018,105787,Diesel,Manual,5.18,TS-07
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Hyderabad,2016,79685,Petrol,Manual,3.82,TS-09
+Volkswagen Polo GT TSI AT,Volkswagen,Hyderabad,2018,113947,Petrol,Auto,4.74,TS-10
+Volkswagen Polo TRENDLINE 1.2L PETROL,Volkswagen,Hyderabad,2017,65483,Petrol,Manual,3.87,TS-09
+Volkswagen Polo ALLSTAR 1.2,Volkswagen,Hyderabad,2017,96975,Petrol,Manual,3.48,TS-08
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Hyderabad,2013,28633,Petrol,Manual,3.52,AP-09
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Hyderabad,2016,122068,Petrol,Auto,4.09,TS-07
+Volkswagen Vento HIGHLINE 1.0L TSI,Volkswagen,Hyderabad,2020,77924,Petrol,Manual,6.23,TS-11
+Volkswagen Vento HIGHLINE PLUS 1.0L TSI AT,Volkswagen,Hyderabad,2020,70823,Petrol,Auto,6.57,TS-09
+Volkswagen Vento HIGHLINE 1.0L TSI AT,Volkswagen,Hyderabad,2021,113511,Petrol,Auto,6.0,TS-08
+Volkswagen Vento HIGHLINE 1.5 AT,Volkswagen,Hyderabad,2015,98449,Diesel,Auto,4.84,TS-09
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Hyderabad,2014,91061,Diesel,Manual,4.26,TS-11
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Hyderabad,2024,33290,Petrol,Manual,9.52,TG-07
+Volkswagen TAIGUN COMFORTLINE 1.0 TSI MT,Volkswagen,Hyderabad,2024,18557,Petrol,Manual,9.27,TG-03
+Volkswagen TAIGUN HIGHLINE 1.0 TSI MT,Volkswagen,Hyderabad,2022,31765,Petrol,Manual,10.2,TS-08
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Hyderabad,2022,49272,Petrol,Auto,10.48,TS-10
+Volkswagen Ameo HIGHLINE1.2L PLUS 16 ALLOY,Volkswagen,Hyderabad,2017,110992,Petrol,Manual,4.1,TS-08
+Renault Kwid CLIMBER 1.0 AMT,Renault,Hyderabad,2018,90054,Petrol,Auto,3.02,AP-37
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2017,71680,Petrol,Manual,2.47,TS-08
+Renault Kwid RXT 1.0 AMT (O),Renault,Hyderabad,2017,99493,Petrol,Auto,2.48,AP-31
+Renault Kwid RXT 1.0,Renault,Hyderabad,2017,57175,Petrol,Manual,2.67,TS-08
+Renault Kwid RXT 1.0,Renault,Hyderabad,2022,56791,Petrol,Manual,3.13,TS-03
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,96815,Petrol,Manual,1.93,TS-15
+Renault Kwid NEOTECH RXL 1.0 MT,Renault,Hyderabad,2020,70776,Petrol,Manual,3.19,TS-08
+Renault Kwid RXT 1.0,Renault,Hyderabad,2016,37704,Petrol,Manual,2.4,TS-12
+Renault Kwid RXL,Renault,Hyderabad,2019,33389,Petrol,Manual,3.02,TS-03
+Renault Kwid CLIMBER 1.0 AMT,Renault,Hyderabad,2017,109262,Petrol,Auto,2.63,TS-07
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2020,62082,Petrol,Manual,3.08,TS-07
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,84789,Petrol,Manual,2.18,TS-08
+Renault Kwid RXL,Renault,Hyderabad,2017,55007,Petrol,Manual,2.51,TS-03
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2017,110088,Petrol,Manual,2.49,TS-08
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,65235,Petrol,Manual,2.11,TS-10
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2020,100951,Petrol,Manual,2.88,TS-08
+Renault Kwid RXT 0.8,Renault,Hyderabad,2016,53200,Petrol,Manual,1.83,TS-04
+Renault Kwid RXT 1.0 (O),Renault,Hyderabad,2019,74147,Petrol,Manual,2.98,TS-02
+Renault Kwid CLIMBER 1.0 (O),Renault,Hyderabad,2021,56204,Petrol,Manual,3.58,TS-07
+Renault TRIBER RXZ AMT,Renault,Hyderabad,2020,57130,Petrol,Auto,4.87,TS-07
+Maruti Baleno ALPHA PETROL 1.2,Maruti,Ahmedabad,2023,33903,Petrol,Manual,6.91,GJ-39
+Maruti Baleno DELTA PETROL 1.2,Maruti,Ahmedabad,2017,71651,Petrol,Manual,4.11,GJ-01
+Maruti Baleno DELTA PETROL 1.2,Maruti,Ahmedabad,2019,54942,Petrol,Manual,4.16,GJ-12
+Maruti Swift Dzire VDI,Maruti,Ahmedabad,2014,64375,Diesel,Manual,3.68,GJ-18
+Maruti Grand Vitara DELTA SMART HYBRID,Maruti,Ahmedabad,2024,40268,Petrol,Manual,10.15,GJ-39
+Maruti Ertiga ZXI SHVS,Maruti,Ahmedabad,2020,28524,Petrol,Manual,8.18,GJ-01
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2018,21986,Petrol,Manual,3.6,GJ-27
+Maruti Alto 800 LXI,Maruti,Ahmedabad,2013,88082,Petrol,Manual,1.51,GJ-10
+Maruti Swift VXI,Maruti,Ahmedabad,2022,47650,Petrol,Manual,5.53,GJ-12
+Maruti Swift VXI,Maruti,Ahmedabad,2021,114057,Petrol,Manual,4.95,GJ-33
+Maruti Baleno DELTA CVT PETROL 1.2,Maruti,Ahmedabad,2016,78973,Petrol,Auto,3.34,GJ-01
+Maruti Grand Vitara DELTA CNG,Maruti,Ahmedabad,2024,79833,CNG,Manual,9.6,GJ-24
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2015,92001,Petrol,Manual,2.42,GJ-01
+Maruti Alto 800 LXI,Maruti,Ahmedabad,2015,35003,Petrol,Manual,1.84,GJ-01
+Maruti Ertiga VDI,Maruti,Ahmedabad,2014,87061,Diesel,Manual,4.56,GJ-01
+Maruti Ertiga VXI,Maruti,Ahmedabad,2014,53814,Petrol,Manual,4.63,GJ-01
+Maruti Wagon R 1.0 VXI,Maruti,Ahmedabad,2017,65065,Petrol,Manual,3.04,GJ-11
+Maruti Grand Vitara DELTA SMART HYBRID,Maruti,Ahmedabad,2023,81837,Petrol,Manual,7.5,GJ-01
+Maruti Baleno ZETA 1.2 AGS,Maruti,Ahmedabad,2024,69377,Petrol,Auto,6.92,GJ-27
+Maruti Ertiga VXI (O) CNG,Maruti,Ahmedabad,2024,54545,CNG,Manual,9.96,GJ-21
+Hyundai NEW SANTRO SPORTZ AMT,Hyundai,Ahmedabad,2020,51455,Petrol,Auto,4.01,GJ-06
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2016,60254,CNG,Manual,3.69,GJ-01
+Hyundai Verna FLUIDIC 1.6 EX CRDI AT,Hyundai,Ahmedabad,2013,75645,Diesel,Auto,3.69,GJ-01
+Hyundai Elite i20 ASTA 1.2,Hyundai,Ahmedabad,2016,63743,Petrol,Manual,4.14,GJ-01
+Hyundai i10 MAGNA 1.1,Hyundai,Ahmedabad,2015,100933,Petrol,Manual,1.86,GJ-01
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2018,83173,CNG,Manual,3.63,GJ-38
+Hyundai Eon D-LITE+,Hyundai,Ahmedabad,2014,76916,CNG,Manual,1.68,GJ-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2020,15756,Petrol,Manual,4.86,GJ-01
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2017,61008,CNG,Manual,3.57,GJ-27
+Hyundai Verna SX (O) 1.5 TURBO PETROL DCT,Hyundai,Ahmedabad,2023,50775,Petrol,Auto,10.55,GJ-18
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Ahmedabad,2022,46045,Petrol,Manual,5.93,GJ-03
+Hyundai i10 MAGNA 1.1,Hyundai,Ahmedabad,2016,63323,Petrol,Manual,2.82,GJ-17
+Hyundai Eon ERA +,Hyundai,Ahmedabad,2014,36825,Petrol,Manual,1.68,GJ-02
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Ahmedabad,2018,76377,Petrol,Manual,3.77,GJ-27
+Hyundai Elite i20 MAGNA EXECUTIVE 1.2,Hyundai,Ahmedabad,2018,96883,CNG,Manual,4.34,GJ-02
+Hyundai NEW I20 SPORTZ 1.2 IVT,Hyundai,Ahmedabad,2024,30539,Petrol,Auto,6.72,GJ-18
+Hyundai Verna SX (O) 1.5 MPI MT,Hyundai,Ahmedabad,2025,30190,Petrol,Manual,10.74,GJ-01
+Hyundai Elite i20 SPORTZ PLUS 1.2,Hyundai,Ahmedabad,2020,86412,Petrol,Manual,5.11,GJ-03
+Hyundai Verna FLUIDIC 4S 1.6 VTVT S,Hyundai,Ahmedabad,2015,110924,CNG,Manual,4.41,GJ-27
+Hyundai NEW I20 ASTA (O) 1.0 TURBO GDI DCT,Hyundai,Ahmedabad,2021,80703,Petrol,Auto,5.29,GJ-03
+Tata ALTROZ XM PLUS SUNROOF CNG,Tata,Ahmedabad,2024,64115,CNG,Manual,6.17,GJ-38
+Tata Tiago XT CNG,Tata,Ahmedabad,2023,77839,CNG,Manual,4.53,GJ-03
+Tata Tiago XZ PETROL,Tata,Ahmedabad,2018,89706,Petrol,Manual,3.26,GJ-03
+Tata Safari XT PLUS DARK EDITION,Tata,Ahmedabad,2022,47611,Diesel,Manual,10.88,GJ-06
+Tata ALTROZ XT I-TURBO PETROL,Tata,Ahmedabad,2021,42460,Petrol,Manual,5.17,GJ-01
+Tata Tiago XT PETROL,Tata,Ahmedabad,2018,61875,CNG,Manual,3.51,GJ-02
+Tata ALTROZ XE PETROL,Tata,Ahmedabad,2023,90994,Petrol,Manual,4.15,GJ-01
+Tata NEXON XMA SUNROOF PETROL,Tata,Ahmedabad,2021,95021,CNG,Auto,6.18,GJ-01
+Tata ALTROZ XZA PLUS DARK EDTION,Tata,Ahmedabad,2022,48392,Petrol,Auto,5.5,GJ-01
+Tata ALTROZ XZ PETROL,Tata,Ahmedabad,2023,66831,Petrol,Manual,5.46,GJ-01
+Tata Tiago XZ PETROL,Tata,Ahmedabad,2017,58754,Petrol,Manual,3.17,GJ-16
+Tata ALTROZ XZ PETROL,Tata,Ahmedabad,2022,32552,Petrol,Manual,5.82,GJ-27
+Tata ALTROZ XE PLUS DIESEL,Tata,Ahmedabad,2022,53106,Diesel,Manual,5.09,GJ-07
+Tata TIGOR XZ CNG,Tata,Ahmedabad,2022,79666,CNG,Manual,5.09,GJ-01
+Tata ALTROZ XT PETROL,Tata,Ahmedabad,2022,60630,Petrol,Manual,5.22,GJ-01
+Tata NEXON XZA PLUS DIESEL,Tata,Ahmedabad,2023,86342,Diesel,Auto,7.7,GJ-01
+Tata ALTROZ XT PETROL,Tata,Ahmedabad,2021,32523,Petrol,Manual,5.05,GJ-01
+Tata TIGOR XZ PLUS CNG,Tata,Ahmedabad,2022,121671,CNG,Manual,4.37,GJ-38
+Tata Harrier XM 2.0L KRYOTEC,Tata,Ahmedabad,2022,88418,Diesel,Manual,8.15,GJ-38
+Tata NEXON XZA PLUS (O) DIESEL DARK EDITION,Tata,Ahmedabad,2022,142679,Diesel,Auto,6.99,GJ-03
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Ahmedabad,2022,132874,Diesel,Manual,8.78,GJ-05
+KIA SONET HTK 1.5 DIESEL IMT,KIA,Ahmedabad,2023,59334,Diesel,Manual,7.67,GJ-24
+KIA SELTOS HTK PLUS 1.5,KIA,Ahmedabad,2020,51413,Petrol,Manual,7.15,GJ-10
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2023,25495,Petrol,Auto,9.54,GJ-01
+KIA SONET HTX ANNIVERSARY EDITION 1.0 DCT,KIA,Ahmedabad,2022,17757,Petrol,Auto,9.18,GJ-01
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2020,58243,Petrol,Auto,8.44,GJ-05
+KIA SELTOS GTX PLUS AT 1.5 DIESEL,KIA,Ahmedabad,2021,110716,Diesel,Auto,11.34,GJ-07
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2020,89466,Petrol,Auto,8.89,GJ-18
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2020,97342,Petrol,Auto,8.09,GJ-01
+KIA SELTOS HTX 1.5 PETROL,KIA,Ahmedabad,2021,53303,Petrol,Manual,8.45,GJ-01
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Ahmedabad,2021,71023,Petrol,Auto,10.19,GJ-01
+KIA SYROS HTX Plus (O) 1.0 Turbo 7DCT,KIA,Ahmedabad,2025,8832,Petrol,Auto,10.78,GJ-07
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Ahmedabad,2020,181145,Diesel,Auto,7.5,GJ-01
+KIA SELTOS HTX 1.5 PETROL,KIA,Ahmedabad,2021,58793,CNG,Manual,10.5,GJ-27
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Ahmedabad,2024,89067,Petrol,Manual,7.8,GJ-01
+KIA Carens Clavis HTK Plus 1.5 Turbo Petrol MT,KIA,Ahmedabad,2025,16809,Petrol,Manual,15.0,GJ-27
+KIA SONET HTX 1.5 AT,KIA,Ahmedabad,2022,85043,Diesel,Auto,8.68,GJ-01
+KIA SONET GTX PLUS 1.0 IMT,KIA,Ahmedabad,2021,110835,Petrol,Manual,6.53,GJ-27
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Ahmedabad,2023,155191,Diesel,Manual,10.7,MP-04
+KIA SONET GTX PLUS 1.0 DCT,KIA,Ahmedabad,2021,64773,Petrol,Auto,7.9,GJ-01
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Ahmedabad,2021,76205,Petrol,Auto,9.04,GJ-03
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Ahmedabad,2022,29945,Petrol,Auto,7.3,GJ-27
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Ahmedabad,2021,91107,Diesel,Manual,7.12,GJ-14
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Ahmedabad,2023,68159,Petrol,Auto,7.11,GJ-01
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Ahmedabad,2021,87279,Petrol,Auto,6.27,GJ-27
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Ahmedabad,2021,65562,Diesel,Manual,7.39,GJ-23
+Mahindra SCORPIO-N Z8 L DIESEL AT 2WD 7 STR,Mahindra,Ahmedabad,2023,103415,Diesel,Auto,17.32,GJ-01
+Mahindra Thar LX HARD TOP 4WD MT,Mahindra,Ahmedabad,2023,49576,Diesel,Manual,12.22,GJ-01
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Ahmedabad,2022,69288,Petrol,Manual,6.86,GJ-05
+Mahindra XUV700 AX 5 P AT 5 STR,Mahindra,Ahmedabad,2022,39419,Petrol,Auto,12.42,GJ-01
+Mahindra XUV500 W9,Mahindra,Ahmedabad,2019,102442,Diesel,Manual,7.51,GJ-27
+Mahindra MARAZZO M8 7 STR,Mahindra,Ahmedabad,2018,131906,Diesel,Manual,5.77,GJ-12
+Mahindra Kuv100 K2 6 STR,Mahindra,Ahmedabad,2017,64788,Petrol,Manual,2.36,GJ-18
+Mahindra MARAZZO M 6 + 8 STR,Mahindra,Ahmedabad,2020,181097,Diesel,Manual,6.25,GJ-06
+Mahindra XUV500 W10,Mahindra,Ahmedabad,2015,98967,Diesel,Manual,4.01,GJ-27
+Mahindra XUV500 W10 AWD,Mahindra,Ahmedabad,2015,136758,Diesel,Manual,4.65,GJ-01
+Mahindra TUV300 T8,Mahindra,Ahmedabad,2015,87153,Diesel,Manual,3.3,GJ-01
+Mahindra Kuv100 K4 D 6 STR,Mahindra,Ahmedabad,2017,138621,Diesel,Manual,1.7,GJ-01
+Mahindra XUV500 W8,Mahindra,Ahmedabad,2013,165890,Diesel,Manual,4.86,KA-03
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Ahmedabad,2020,79741,Petrol,Manual,3.2,GJ-01
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2020,25312,Petrol,Manual,5.08,GJ-01
+Honda Amaze 1.2L I-VTEC S CVT,Honda,Ahmedabad,2021,70543,Petrol,Auto,5.5,GJ-18
+Honda Amaze 1.2L I-VTEC VX,Honda,Ahmedabad,2019,89699,Petrol,Manual,4.78,GJ-01
+Honda City 1.5L I-VTEC ZX CVT,Honda,Ahmedabad,2023,68720,Petrol,Auto,9.62,GJ-36
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2015,85815,Petrol,Manual,2.46,GJ-01
+Honda Brio S MT,Honda,Ahmedabad,2016,37242,Petrol,Manual,3.22,GJ-04
+Honda Amaze 1.2L I-VTEC SX,Honda,Ahmedabad,2014,50185,Petrol,Manual,2.53,GJ-01
+Honda Amaze 1.2L I-VTEC VX,Honda,Ahmedabad,2022,93263,Petrol,Manual,5.33,GJ-01
+Honda Amaze 1.5L I-DTEC S,Honda,Ahmedabad,2015,86973,Diesel,Manual,3.12,GJ-01
+Honda ELEVATE ZX CVT,Honda,Ahmedabad,2023,29260,Petrol,Auto,11.13,GJ-38
+Honda Brio S MT,Honda,Ahmedabad,2013,92408,Petrol,Manual,2.07,GJ-01
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Ahmedabad,2024,33785,CNG,Auto,6.76,GJ-05
+Honda WR-V 1.2L I-VTEC S MT,Honda,Ahmedabad,2019,87884,Petrol,Manual,4.43,WR-V
+Honda Amaze 1.2L I-VTEC S OPT,Honda,Ahmedabad,2017,70072,Petrol,Manual,3.89,GJ-27
+Honda City 1.5L I-VTEC ZX CVT,Honda,Ahmedabad,2024,38557,Petrol,Auto,10.78,GJ-01
+Honda Amaze 1.2L I-VTEC V CVT,Honda,Ahmedabad,2019,82978,CNG,Auto,4.42,GJ-02
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2018,66860,Petrol,Manual,3.99,GJ-01
+Honda Amaze 1.2L I-VTEC S,Honda,Ahmedabad,2018,54663,Petrol,Manual,4.2,GJ-27
+Honda City 1.5L I-VTEC VX CVT,Honda,Ahmedabad,2019,94378,Petrol,Auto,6.2,GJ-38
+Honda City 1.5L I-VTEC ZX,Honda,Ahmedabad,2024,41746,Petrol,Manual,9.55,GJ-24
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2013,46213,Petrol,Manual,2.04,GJ-01
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Ahmedabad,2014,97429,CNG,Manual,2.7,GJ-01
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Ahmedabad,2014,75961,Petrol,Manual,3.07,GJ-27
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Ahmedabad,2016,81114,Petrol,Auto,3.44,GJ-01
+Volkswagen T-ROC 1.5 TSI AT,Volkswagen,Ahmedabad,2021,95934,Petrol,Auto,9.85,GJ-04
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Ahmedabad,2014,125692,Diesel,Manual,2.2,GJ-18
+Volkswagen Vento COMFORTLINE DIESEL 1.6,Volkswagen,Ahmedabad,2013,105367,Diesel,Manual,2.2,GJ-01
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Ahmedabad,2014,177741,Diesel,Manual,2.0,GJ-01
+Volkswagen Ameo TRENDLINE 1.0L,Volkswagen,Ahmedabad,2019,104239,Petrol,Manual,3.4,GJ-05
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Ahmedabad,2015,105556,Diesel,Manual,2.74,GJ-01
+Volkswagen VIRTUS GT PLUS TSI 1.5 EVO DSG,Volkswagen,Ahmedabad,2023,54815,Petrol,Auto,15.5,GJ-01
+Volkswagen Vento HIGHLINE 1.6 MPI,Volkswagen,Ahmedabad,2011,115417,Petrol,Manual,1.4,GJ-23
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Ahmedabad,2022,15557,Petrol,Auto,10.63,GJ-01
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Ahmedabad,2013,281861,Diesel,Manual,2.02,GJ-01
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2012,107873,Petrol,Manual,1.5,MH-04
+Volkswagen VIRTUS HIGHLINE TSI 1.0 MT,Volkswagen,Ahmedabad,2024,38600,Petrol,Manual,10.0,GJ-02
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Ahmedabad,2023,43342,Petrol,Auto,9.91,GJ-05
+Volkswagen Polo COMFORTLINE 1.2L PETROL,Volkswagen,Ahmedabad,2012,65811,Petrol,Manual,1.1,GJ-05
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Ahmedabad,2013,76984,Petrol,Auto,1.87,GJ-01
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Ahmedabad,2023,46233,Petrol,Auto,12.6,GJ-27
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2017,105100,Petrol,Manual,1.98,GJ-27
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2017,79820,Petrol,Manual,2.27,GJ-16
+Renault Kwid RXL,Renault,Ahmedabad,2017,34425,Petrol,Manual,1.88,GJ-01
+Renault Kwid RXT 1.0 (O),Renault,Ahmedabad,2018,58493,Petrol,Manual,2.57,GJ-01
+Renault Kiger RXZ TURBO MT,Renault,Ahmedabad,2021,56302,Petrol,Manual,4.6,GJ-05
+Renault Kwid 1.0 RXL 02 Anniversary Edition,Renault,Ahmedabad,2017,99514,Petrol,Manual,1.5,GJ-18
+Renault Kwid RXT 1.0,Renault,Ahmedabad,2016,72533,Petrol,Manual,1.63,GJ-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Ahmedabad,2017,49793,Petrol,Auto,2.18,GJ-01
+Renault Kwid RXT 1.0 AMT (O),Renault,Ahmedabad,2021,27947,Petrol,Auto,3.43,GJ-01
+Renault Duster RXE PETROL,Renault,Ahmedabad,2018,77784,Petrol,Manual,3.53,GJ-38
+Renault Kwid RXT 0.8,Renault,Ahmedabad,2016,63398,Petrol,Manual,1.74,GJ-38
+Renault TRIBER RXE MT,Renault,Ahmedabad,2021,37103,Petrol,Manual,3.66,GJ-27
+Renault Kiger RXZ AMT,Renault,Ahmedabad,2022,59345,Petrol,Auto,5.07,GJ-27
+Renault Kiger RXT MT,Renault,Ahmedabad,2021,12045,Petrol,Manual,4.01,OD-14
+Renault Duster RXL PETROL,Renault,Ahmedabad,2016,73360,Petrol,Manual,3.61,GJ-18
+Renault TRIBER RXT AMT,Renault,Ahmedabad,2020,73734,Petrol,Auto,4.42,GJ-01
+Renault Kwid CLIMBER 1.0 (O),Renault,Ahmedabad,2020,104598,Petrol,Manual,2.56,GJ-02
+Renault Kwid RXL,Renault,Ahmedabad,2015,77997,Petrol,Manual,1.47,GJ-01
+Renault Kwid RXL,Renault,Ahmedabad,2019,68218,Petrol,Manual,2.2,RJ-27
+Renault Duster RXS 1.5 PETROL MT,Renault,Ahmedabad,2020,40689,Petrol,Manual,5.14,GJ-01
+Maruti Swift ZXI,Maruti,Chennai,2015,90074,Petrol,Manual,4.39,TN-06
+Maruti Alto K10 VXI AMT,Maruti,Chennai,2023,40794,Petrol,Auto,4.69,TN-05
+Maruti Alto 800 LXI,Maruti,Chennai,2018,32786,Petrol,Manual,2.82,TN-02
+Maruti Baleno ZETA CVT PETROL 1.2,Maruti,Chennai,2017,55572,Petrol,Auto,5.0,TN-07
+Maruti Alto 800 VXI,Maruti,Chennai,2016,94595,Petrol,Manual,2.44,TN-07
+Maruti Swift VXI,Maruti,Chennai,2015,33086,Petrol,Manual,4.34,TN-14
+Maruti Swift VXI O,Maruti,Chennai,2017,148173,Petrol,Manual,3.92,TN-05
+Maruti Alto 800 LXI,Maruti,Chennai,2016,71116,Petrol,Manual,2.56,TN-05
+Maruti Dzire VXi CNG,Maruti,Chennai,2025,38618,CNG,Manual,8.1,TN-25
+Maruti S Cross ZETA AT 1.5,Maruti,Chennai,2022,49685,Petrol,Auto,8.35,TN-11
+Maruti Swift VXI,Maruti,Chennai,2015,68021,Petrol,Manual,4.21,TN-05
+Maruti Baleno ZETA CNG 1.2L,Maruti,Chennai,2024,68962,CNG,Manual,7.33,TN-01
+Maruti Swift VDI,Maruti,Chennai,2014,118548,Diesel,Manual,4.39,TN-18
+Maruti Swift VXI,Maruti,Chennai,2015,46984,Petrol,Manual,4.15,TN-04
+Maruti Alto K10 VXI,Maruti,Chennai,2017,39674,Petrol,Manual,3.46,TN-09
+Maruti Swift Dzire VXI,Maruti,Chennai,2013,104913,Petrol,Manual,3.02,TN-07
+Maruti Swift VXI,Maruti,Chennai,2017,102739,Petrol,Manual,4.5,TN-02
+Maruti Alto K10 VXI AMT,Maruti,Chennai,2019,65141,Petrol,Auto,3.81,TN-11
+Maruti Swift ZXI PLUS,Maruti,Chennai,2024,15414,Petrol,Manual,7.87,TN-02
+Maruti Swift VXI,Maruti,Chennai,2023,35519,Petrol,Manual,6.42,TN-87
+Hyundai Creta SX PLUS AT 1.6 PETROL,Hyundai,Chennai,2017,147736,Petrol,Auto,5.57,TN-14
+Hyundai Grand i10 MAGNA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2016,67846,Petrol,Auto,3.49,TN-50
+Hyundai ALCAZAR 1.5 SIGNATURE (O) AT 7STR,Hyundai,Chennai,2023,114379,Diesel,Auto,14.99,TN-11
+Hyundai Grand i10 ASTA 1.2 KAPPA VTVT,Hyundai,Chennai,2015,91775,Petrol,Manual,3.36,TN-11
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Chennai,2019,26644,Petrol,Manual,4.34,TN-04
+Hyundai Creta 1.5 S (O) MPi iVT,Hyundai,Chennai,2026,1296,Petrol,Auto,17.49,TN-22
+Hyundai VENUE S(O) 1.2,Hyundai,Chennai,2023,36935,Petrol,Manual,7.85,TN-02
+Hyundai VENUE SX (O) 1.0 TURBO DCT,Hyundai,Chennai,2023,34517,Petrol,Auto,10.01,TN-14
+Hyundai NEW I20 SPORTZ 1.2 MT,Hyundai,Chennai,2026,6414,Petrol,Manual,8.54,TN-21
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Chennai,2015,112766,Petrol,Manual,3.71,TN-85
+Hyundai Elite i20 ASTA 1.2 (O),Hyundai,Chennai,2017,42254,Petrol,Manual,5.23,TN-75
+Hyundai Elite i20 ASTA 1.2,Hyundai,Chennai,2018,48797,Petrol,Manual,5.45,TN-07
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2015,105642,Petrol,Auto,3.39,TN-07
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2015,78949,Petrol,Auto,3.53,TN-12
+Hyundai Grand i10 MAGNA 1.2 KAPPA VTVT,Hyundai,Chennai,2017,26057,Petrol,Manual,4.28,TN-12
+Hyundai Grand i10 ASTA AT 1.2 KAPPA VTVT,Hyundai,Chennai,2016,99536,Petrol,Auto,3.78,TN-11
+Hyundai ALCAZAR PLATINUM 1.5 MT 7STR,Hyundai,Chennai,2021,108313,Diesel,Manual,12.26,TN-03
+Hyundai Grand i10 SPORTZ (O) 1.2 KAPPA VTVT,Hyundai,Chennai,2017,79663,Petrol,Manual,3.84,TN-23
+Hyundai Grand i10 ASTA (O) 1.2 KAPPA VTVT,Hyundai,Chennai,2016,139844,Petrol,Manual,3.42,TN-30
+Hyundai Elite i20 ASTA 1.2,Hyundai,Chennai,2014,51064,Petrol,Manual,4.53,TN-07
+Tata PUNCH ACCOMPLISHED SUNROOF MT,Tata,Chennai,2023,78662,Petrol,Manual,6.33,TN-21
+Tata Tiago XT PETROL,Tata,Chennai,2018,71162,Petrol,Manual,3.73,TN-19
+Tata Harrier XZA 2.0L,Tata,Chennai,2021,84672,Diesel,Auto,11.97,TN-19
+Tata Tiago XZ PLUS PETROL,Tata,Chennai,2022,28711,Petrol,Manual,5.62,TN-10
+Tata Tiago XZ PETROL,Tata,Chennai,2020,65040,Petrol,Manual,4.25,TN-12
+Tata ALTROZ XE PLUS PETROL,Tata,Chennai,2022,40932,Petrol,Manual,5.02,TN-05
+Tata ALTROZ XT PETROL,Tata,Chennai,2022,53544,Petrol,Manual,5.54,TN-23
+Tata ALTROZ XZ PLUS SUNROOF CNG,Tata,Chennai,2023,53345,CNG,Manual,7.19,TN-23
+Tata Tiago XTA PETROL,Tata,Chennai,2019,63103,Petrol,Auto,4.03,TN-05
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Chennai,2022,46529,Petrol,Auto,7.7,TN-84
+Tata Tiago XM CNG,Tata,Chennai,2022,110756,CNG,Manual,4.12,TN-85
+Tata NEXON XZ PLUS PETROL,Tata,Chennai,2022,45330,Petrol,Manual,6.76,TN-85
+Tata Indica EV2 LS,Tata,Chennai,2013,97054,Diesel,Manual,1.9,TN-37
+Tata Tiago XT PETROL,Tata,Chennai,2022,54274,Petrol,Manual,4.66,TN-13
+Tata NEXON XZA PLUS PETROL,Tata,Chennai,2023,36362,Petrol,Auto,7.43,TN-12
+Tata Tiago XT PETROL,Tata,Chennai,2023,37985,Petrol,Manual,5.18,TN-11
+Tata NEXON XMA SUNROOF PETROL,Tata,Chennai,2023,96222,Petrol,Auto,6.29,TN-11
+Tata Harrier XZA PLUS O DARK EDITION,Tata,Chennai,2023,51643,Diesel,Auto,14.75,TN-14
+Tata Tiago XZ PETROL,Tata,Chennai,2018,57140,Petrol,Manual,3.6,TN-13
+Tata NEXON XZA PLUS SUNROOF PETROL,Tata,Chennai,2023,67057,Petrol,Auto,7.92,TN-05
+KIA SELTOS GTX AT 1.4 PETROL,KIA,Chennai,2019,108347,Petrol,Auto,8.48,TN-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Chennai,2021,91933,Petrol,Auto,10.2,TN-01
+KIA SELTOS HTK PLUS 1.5,KIA,Chennai,2022,92701,Petrol,Manual,9.3,TN-14
+KIA SELTOS HTK PLUS 1.5 IMT,KIA,Chennai,2022,28381,Petrol,Manual,8.9,TN-14
+KIA SELTOS HTX 1.5 PETROL,KIA,Chennai,2022,44481,Petrol,Manual,10.33,TN-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Chennai,2020,90440,Petrol,Auto,10.0,TN-10
+KIA SELTOS HTK 1.5 DIESEL,KIA,Chennai,2022,124632,Diesel,Manual,7.74,TN-05
+KIA SELTOS HTX PLUS 1.5 DIESEL,KIA,Chennai,2020,135138,Diesel,Manual,9.01,TN-13
+KIA SONET GTX PLUS 1.0 IMT,KIA,Chennai,2021,76451,Petrol,Manual,7.84,TN-14
+KIA SELTOS GTX Plus 1.5 Turbo Petrol DCT,KIA,Chennai,2023,71475,Petrol,Auto,13.31,TN-14
+KIA CARENS Luxury Plus 1.5 Diesel AT 7 STR,KIA,Chennai,2024,38210,Diesel,Auto,16.61,TN-12
+KIA CARENS LUXURY PLUS 1.4 PETROL DCT 6 STR,KIA,Chennai,2022,70533,Petrol,Auto,13.12,TN-10
+KIA CARENS LUXURY PLUS 1.4 PETROL 7 STR,KIA,Chennai,2023,59875,Petrol,Manual,13.38,TN-11
+KIA CARENS LUXURY PLUS 1.5 DIESEL AT 6 STR,KIA,Chennai,2022,130574,Diesel,Auto,12.87,TN-07
+KIA SONET HTX PLUS 1.5,KIA,Chennai,2023,136225,Diesel,Manual,8.39,TN-14
+KIA SONET GTX PLUS 1.5,KIA,Chennai,2022,81293,Diesel,Manual,9.9,TN-11
+KIA SONET GTX PLUS 1.0 DCT,KIA,Chennai,2020,40657,Petrol,Auto,7.98,TN-02
+KIA SONET HTX 1.5 DIESEL IMT,KIA,Chennai,2024,40241,Diesel,Manual,10.16,TN-12
+KIA SONET HTX PLUS 1.5 DIESEL IMT,KIA,Chennai,2024,27607,Diesel,Manual,12.08,TN-14
+KIA SONET HTX 1.5 AT,KIA,Chennai,2021,100062,Diesel,Auto,8.96,TN-12
+Mahindra XUV700 AX 7 LUXURY P AT 7 STR,Mahindra,Chennai,2023,14007,Petrol,Auto,18.79,TN-38
+Mahindra Bolero B4,Mahindra,Chennai,2022,69814,Diesel,Manual,7.41,TN-01
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,44271,Petrol,Auto,7.16,TN-10
+Mahindra XUV700 AX3 D MT 5 STR,Mahindra,Chennai,2023,81214,Diesel,Manual,13.36,TN-74
+Mahindra XUV700 AX 5 P MT 5 STR,Mahindra,Chennai,2024,29767,Petrol,Manual,15.23,TN-07
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2020,48101,Petrol,Manual,7.1,TN-22
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,78689,Petrol,Auto,6.74,TN-10
+Mahindra Bolero B4,Mahindra,Chennai,2022,121158,Diesel,Manual,6.85,TN-13
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2019,43814,Petrol,Manual,7.47,TN-07
+Mahindra XUV300 W8 (O) 1.2 PETROL AMT,Mahindra,Chennai,2023,52480,Petrol,Auto,8.43,TN-02
+Mahindra KUV 100 NXT K8 D 6 STR,Mahindra,Chennai,2018,71465,Diesel,Manual,3.48,TN-12
+Mahindra XUV300 W8 (O) 1.2 PETROL,Mahindra,Chennai,2021,34774,Petrol,Manual,7.78,TN-01
+Mahindra Bolero POWER PLUS ZLX,Mahindra,Chennai,2018,66600,Diesel,Manual,6.6,TN-07
+Mahindra MARAZZO M2 7STR,Mahindra,Chennai,2020,44313,Diesel,Manual,7.43,TN-07
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Chennai,2022,44044,Petrol,Auto,7.29,TN-10
+Mahindra Thar LX PETROL HT 4WD AT,Mahindra,Chennai,2021,96819,Petrol,Auto,11.03,TN-02
+Mahindra XUV300 W8 1.5 DIESEL,Mahindra,Chennai,2024,32691,Diesel,Manual,9.78,TN-22
+Mahindra XUV500 W10 AT,Mahindra,Chennai,2018,100593,Diesel,Auto,8.93,TN-56
+Mahindra KUV 100 NXT K4+ P 6 STR,Mahindra,Chennai,2018,37188,Petrol,Manual,3.68,TN-04
+Mahindra KUV 100 NXT K8 P 6 STR DUAL TONE,Mahindra,Chennai,2018,64228,Petrol,Manual,3.96,TN-72
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2018,66132,Petrol,Auto,5.35,TN-01
+Honda Amaze 1.5L I-DTEC VX CVT,Honda,Chennai,2020,132424,Diesel,Auto,6.23,TN-10
+Honda Amaze 1.2L I-VTEC SX,Honda,Chennai,2016,59978,Petrol,Manual,4.19,TN-07
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2018,58483,Petrol,Auto,4.95,TN-01
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,103383,Petrol,Auto,7.22,TN-23
+Honda Amaze 1.2L I-VTEC S,Honda,Chennai,2018,116177,Petrol,Manual,4.21,TN-14
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,62198,Petrol,Auto,7.21,TN-25
+Honda Amaze 1.2L I-VTEC VX,Honda,Chennai,2015,77055,Petrol,Manual,3.54,TN-10
+Honda Amaze 1.5L I-DTEC VX,Honda,Chennai,2013,88564,Diesel,Manual,3.41,TN-09
+Honda Amaze 1.5L I-DTEC V CVT,Honda,Chennai,2018,98473,Diesel,Auto,5.28,TN-14
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Chennai,2022,54118,Petrol,Auto,7.1,TN-10
+Honda Amaze 1.2L I-VTEC S AT,Honda,Chennai,2014,47901,Petrol,Auto,3.9,TN-07
+Honda City 1.5L I-VTEC VX,Honda,Chennai,2021,37625,Petrol,Manual,8.68,TN-06
+Honda City 1.5L I-VTEC SV CVT,Honda,Chennai,2017,51266,Petrol,Auto,5.8,TN-05
+Honda City 1.5L I-VTEC VX,Honda,Chennai,2021,93949,Petrol,Manual,7.94,TN-11
+Honda City 1.5L I-VTEC SV CVT,Honda,Chennai,2016,88045,Petrol,Auto,5.09,TN-02
+Honda City 1.5L I-VTEC ZX,Honda,Chennai,2019,113426,Petrol,Manual,7.07,TN-68
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2018,75590,Petrol,Auto,4.67,TN-14
+Honda Jazz 1.2L I-VTEC V AT,Honda,Chennai,2017,86028,Petrol,Auto,5.12,TN-06
+Honda Jazz 1.2L I-VTEC V,Honda,Chennai,2017,73087,Petrol,Manual,4.31,TN-07
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Chennai,2022,33385,Petrol,Auto,11.83,TN-73
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Chennai,2016,109026,Petrol,Manual,4.61,TN-18
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Chennai,2018,125917,Petrol,Manual,4.72,TN-22
+Volkswagen Polo 1.0 GT TSI AT,Volkswagen,Chennai,2020,123747,Petrol,Auto,6.36,TN-13
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Chennai,2019,63675,Petrol,Manual,5.13,TN-10
+Volkswagen Polo HIGHLINE1.5L,Volkswagen,Chennai,2015,129883,Diesel,Manual,4.03,TN-10
+Volkswagen Vento HIGHLINE 1.5 AT,Volkswagen,Chennai,2015,100309,Diesel,Auto,4.81,TN-02
+Volkswagen Vento HIGHLINE 1.0L TSI,Volkswagen,Chennai,2021,49343,Petrol,Manual,6.36,TN-04
+Volkswagen Vento 1.2 TSI HIGHLINE PLUS AT,Volkswagen,Chennai,2017,138455,Petrol,Auto,4.31,TN-12
+Volkswagen Vento HIGHLINE DIESEL 1.6,Volkswagen,Chennai,2014,69559,Diesel,Manual,4.07,TN-11
+Volkswagen VIRTUS HIGHLINE TSI 1.0 AT,Volkswagen,Chennai,2022,28727,Petrol,Auto,11.37,TN-06
+Volkswagen VIRTUS TOPLINE TSI 1.0 AT,Volkswagen,Chennai,2024,25536,Petrol,Auto,13.85,TN-13
+Volkswagen VIRTUS HIGHLINE TSI 1.0 MT,Volkswagen,Chennai,2022,99972,Petrol,Manual,9.09,TN-24
+Volkswagen TAIGUN GT Line 1.0L TSI MT,Volkswagen,Chennai,2024,29885,Petrol,Manual,11.16,TN-11
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Chennai,2022,93179,Petrol,Auto,10.15,TN-13
+Volkswagen TAIGUN GT PLUS 1.5 TSI DSG,Volkswagen,Chennai,2023,77773,Petrol,Auto,11.66,TN-10
+Volkswagen Ameo HIGHLINE1.2L,Volkswagen,Chennai,2017,65267,Petrol,Manual,4.28,TN-14
+Volkswagen Vento HIGHLINE PETROL AT,Volkswagen,Chennai,2015,70038,Petrol,Auto,4.9,TN-22
+Volkswagen Ameo TRENDLINE 1.5L,Volkswagen,Chennai,2019,98018,Diesel,Manual,5.44,TN-11
+Volkswagen Polo GT TSI AT,Volkswagen,Chennai,2016,59673,Petrol,Auto,4.92,TN-06
+Renault Kwid RXL 1.0 (O),Renault,Chennai,2024,39451,Petrol,Manual,4.2,TN-09
+Renault TRIBER RXT,Renault,Chennai,2022,61972,Petrol,Manual,5.21,TN-83
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,87267,Petrol,Manual,3.43,TN-20
+Renault Kwid RXL,Renault,Chennai,2016,86187,Petrol,Manual,2.47,TN-23
+Renault Kwid CLIMBER 1.0 AMT,Renault,Chennai,2017,28929,Petrol,Auto,3.28,TN-10
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,34956,Petrol,Manual,3.62,TN-97
+Renault Kiger RXE MT,Renault,Chennai,2021,108181,Petrol,Manual,4.18,TN-25
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2024,17518,Petrol,Auto,5.03,TN-11
+Renault Kiger RXL AMT,Renault,Chennai,2025,6653,Petrol,Auto,6.52,TN-12
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2016,57034,Petrol,Auto,3.02,TN-07
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Chennai,2021,59174,Petrol,Auto,3.68,TN-13
+Renault Kwid RXT 1.0 (O),Renault,Chennai,2021,52456,Petrol,Manual,3.53,TN-21
+Renault Kwid RXL 1.0,Renault,Chennai,2022,86986,Petrol,Manual,3.18,TN-18
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2017,25258,Petrol,Auto,2.66,TN-09
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2023,32132,Petrol,Auto,4.08,TN-49
+Renault Kwid RXT 1.0,Renault,Chennai,2016,60902,Petrol,Manual,2.5,TN-20
+Renault Kwid RXT 1.0 AMT,Renault,Chennai,2023,28113,Petrol,Auto,4.51,TN-18
+Renault Kwid RXT 1.0,Renault,Chennai,2017,56915,Petrol,Manual,3.13,TN-85
+Renault Kwid RXL,Renault,Chennai,2017,77764,Petrol,Manual,2.11,TN-05
+Renault Kwid RXT 0.8,Renault,Chennai,2017,29534,Petrol,Manual,2.78,TN-13
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2017,36304,Petrol,Manual,3.29,MH-12
+Maruti Baleno DELTA PETROL 1.2,Maruti,Pune,2021,59801,Petrol,Manual,5.57,MH-14
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2013,37928,Petrol,Manual,2.47,MH-12
+Maruti Swift VXI,Maruti,Pune,2021,58964,Petrol,Manual,5.41,MH-34
+Maruti Ertiga ZDI,Maruti,Pune,2014,96133,Diesel,Manual,5.22,MH-14
+Maruti Swift VXI O,Maruti,Pune,2017,35524,Petrol,Manual,4.54,MH-14
+Maruti Ertiga ZXI AT SHVS,Maruti,Pune,2021,91510,Petrol,Auto,7.7,MH-14
+Maruti Swift ZXI AMT,Maruti,Pune,2020,70311,Petrol,Auto,5.72,MH-14
+Maruti Wagon R 1.0 LXI CNG,Maruti,Pune,2018,73404,CNG,Manual,3.16,MH-14
+Maruti Swift Dzire VXI,Maruti,Pune,2015,34353,Petrol,Manual,3.7,MH-12
+Maruti Baleno ALPHA CVT PETROL 1.2,Maruti,Pune,2019,133043,Petrol,Auto,4.89,MH-12
+Maruti Ertiga ZXI,Maruti,Pune,2013,72229,Petrol,Manual,4.25,MH-49
+Maruti Wagon R 1.0 VXI,Maruti,Pune,2015,87390,Petrol,Manual,2.55,MH-29
+Maruti Ertiga VXI,Maruti,Pune,2013,49604,Petrol,Manual,3.85,MH-12
+Maruti Ciaz SIGMA 1.5 SHVS MT  PETROL,Maruti,Pune,2020,7271,Petrol,Manual,6.34,MH-48
+Maruti Baleno ALPHA 1.2 AGS,Maruti,Pune,2022,38873,Petrol,Auto,6.98,MH-12
+Maruti Vitara Brezza VXI,Maruti,Pune,2022,81081,Petrol,Manual,6.65,MH-40
+Maruti Swift VXI,Maruti,Pune,2020,118599,Petrol,Manual,4.59,MH-04
+Maruti Swift VXI,Maruti,Pune,2016,58441,Petrol,Manual,3.7,MH-12
+Maruti Wagon R 1.0 LXI,Maruti,Pune,2016,72598,Petrol,Manual,2.42,MH-14
+Hyundai VENUE SX 1.0 (O) TURBO IMT,Hyundai,Pune,2021,71443,Petrol,Manual,6.44,MH-16
+Hyundai Creta SX TECH 1.5 PETROL,Hyundai,Pune,2024,26222,Petrol,Manual,12.31,MH-12
+Hyundai Elite i20 MAGNA 1.2,Hyundai,Pune,2016,76239,Petrol,Manual,3.16,MH-47
+Hyundai Elite i20 SPORTZ 1.2,Hyundai,Pune,2017,67917,Petrol,Manual,3.89,MH-33
+Hyundai Verna SX 1.5 VTVT,Hyundai,Pune,2022,56383,Petrol,Manual,8.36,MH-14
+Hyundai Creta SX PLUS 1.6 PETROL,Hyundai,Pune,2016,96851,Petrol,Manual,5.19,MH-12
+Hyundai Grand i10 SPORTZ 1.2 KAPPA VTVT,Hyundai,Pune,2017,40302,Petrol,Manual,3.9,MH-34
+Hyundai VENUE SX 1.0 TURBO,Hyundai,Pune,2021,43717,Petrol,Manual,6.4,MH-49
+Hyundai Creta SX PLUS AT 1.6 PETROL,Hyundai,Pune,2016,73138,Petrol,Auto,5.57,MH-46
+Hyundai Creta SX (O) 1.6 DIESEL,Hyundai,Pune,2016,53531,Diesel,Manual,7.49,MH-46
+Hyundai Verna 1.4 EX PETROL,Hyundai,Pune,2018,68621,Petrol,Manual,5.49,MH-12
+Hyundai Elite i20 MAGNA EXECUTIVE 1.2,Hyundai,Pune,2017,85515,Petrol,Manual,4.31,MH-31
+Hyundai VENUE SX 1.0 (O) TURBO IMT,Hyundai,Pune,2021,67414,CNG,Manual,7.34,MH-14
+Hyundai Creta E PLUS 1.6 PETROL,Hyundai,Pune,2018,74759,Petrol,Manual,5.79,MH-02
+Hyundai Creta SX AT 1.6 PETROL,Hyundai,Pune,2018,48366,Petrol,Auto,7.86,MH-12
+Hyundai Creta EX 1.5 PETROL,Hyundai,Pune,2021,41115,Petrol,Manual,8.29,MH-14
+Hyundai Elite i20 MAGNA PLUS 1.2,Hyundai,Pune,2019,22810,Petrol,Manual,4.39,MH-01
+Hyundai Xcent S 1.2 SPECIAL EDITION,Hyundai,Pune,2016,37958,Petrol,Manual,3.33,MH-14
+Hyundai Creta SX (O) 1.6 PETROL,Hyundai,Pune,2018,28894,Petrol,Manual,7.25,MH-02
+Hyundai Creta SX 1.5 DIESEL,Hyundai,Pune,2021,84418,Diesel,Manual,10.82,MH-05
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2020,59767,Petrol,Manual,3.81,MH-20
+Tata NEXON XZA PLUS (O) PETROL,Tata,Pune,2022,16211,Petrol,Auto,8.54,MH-12
+Tata Nano TWIST XTA,Tata,Pune,2016,28626,Petrol,Auto,1.95,MH-12
+Tata Tiago XZ PLUS CNG,Tata,Pune,2022,53276,CNG,Manual,5.53,MH-14
+Tata PUNCH ADVENTURE MT,Tata,Pune,2023,35953,Petrol,Manual,5.4,MH-04
+Tata Tiago XE PETROL,Tata,Pune,2018,32303,Petrol,Manual,3.52,MH-12
+Tata NEXON XZ PLUS PETROL,Tata,Pune,2018,60474,Petrol,Manual,5.2,MH-12
+Tata Tiago XZ PETROL,Tata,Pune,2018,77165,Petrol,Manual,3.28,MH-27
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2021,41737,Petrol,Manual,5.34,MH-12
+Tata NEXON XM PLUS SUNROOF PETROL,Tata,Pune,2023,33426,Petrol,Manual,6.92,MH-12
+Tata PUNCH CREATIVE  AMT,Tata,Pune,2021,33022,Petrol,Auto,5.44,MH-01
+Tata NEXON XZ PLUS LUX SUNROOF RED DARK PETROL,Tata,Pune,2023,101260,Petrol,Manual,7.16,MH-32
+Tata NEXON Pure 1.5 Revotorq 6AMT,Tata,Pune,2024,38299,Diesel,Auto,8.88,MH-31
+Tata Tiago XZ PLUS CNG,Tata,Pune,2023,124392,CNG,Manual,5.12,MH-45
+Tata Tiago XZ PLUS PETROL,Tata,Pune,2020,96876,Petrol,Manual,3.8,MH-10
+Tata TIGOR XZ PLUS CNG,Tata,Pune,2023,54114,CNG,Manual,6.02,MH-12
+Tata PUNCH CREATIVE  MT,Tata,Pune,2022,44930,Petrol,Manual,6.41,MH-12
+Tata NEXON SMART+ 1.2 PETROL,Tata,Pune,2024,28696,Petrol,Manual,7.49,MH-14
+Tata NEXON XM PETROL,Tata,Pune,2022,6305,Petrol,Manual,6.49,MH-14
+Tata Tiago XE PETROL,Tata,Pune,2016,43033,Petrol,Manual,3.22,MH-12
+KIA SELTOS HTX 1.5 PETROL,KIA,Pune,2020,52616,Petrol,Manual,7.6,MH-03
+KIA SONET GTX PLUS 1.5 AT,KIA,Pune,2020,80455,Diesel,Auto,8.47,MH-12
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2022,60532,Petrol,Auto,9.35,MH-12
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2020,54251,Petrol,Auto,8.49,MH-12
+KIA SONET HTX 1.0 DCT,KIA,Pune,2022,116351,Petrol,Auto,7.98,MH-14
+KIA SONET HTX PLUS 1.5,KIA,Pune,2022,49016,Diesel,Manual,8.88,MH-50
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2019,45781,Petrol,Auto,9.96,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2020,78781,Petrol,Auto,10.41,MH-14
+KIA SELTOS HTK PLUS 1.5 DIESEL IMT,KIA,Pune,2022,61347,Diesel,Manual,9.79,MH-34
+KIA SELTOS HTK PLUS AT 1.5 DIESEL,KIA,Pune,2021,75439,Diesel,Auto,10.85,MH-14
+KIA SELTOS GTK 1.4 PETROL,KIA,Pune,2019,37477,Petrol,Manual,7.75,MH-12
+KIA SELTOS HTK 1.5 PETROL,KIA,Pune,2020,111608,Petrol,Manual,7.03,MH-14
+KIA SELTOS GTX PLUS 1.4 PETROL,KIA,Pune,2019,125943,Petrol,Manual,9.03,MH-09
+KIA SELTOS HTK 1.5 DIESEL IMT,KIA,Pune,2023,96736,Diesel,Manual,9.27,MH-12
+KIA CARENS PRESTIGE 1.4 PETROL 7 STR,KIA,Pune,2023,74288,Petrol,Manual,9.05,MH-14
+KIA SONET GTX PLUS 1.0 DCT,KIA,Pune,2023,39361,Petrol,Auto,8.98,MH-09
+KIA SONET HTK (O) 1.2 Petrol MT,KIA,Pune,2025,30582,Petrol,Manual,8.03,MH-51
+KIA SONET HTK PLUS 1.0 IMT,KIA,Pune,2022,57824,Petrol,Manual,7.59,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2019,42031,Petrol,Auto,11.1,MH-12
+KIA SELTOS GTX PLUS DCT 1.4 PETROL,KIA,Pune,2022,51027,Petrol,Auto,14.0,MH-12
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Pune,2022,71517,Petrol,Manual,12.5,MH-12
+Mahindra XUV300 W8 1.2 PETROL,Mahindra,Pune,2022,28344,Petrol,Manual,6.59,MH-16
+Mahindra XUV700 AX 5 P MT 7 STR,Mahindra,Pune,2022,18906,Petrol,Manual,14.38,MH-14
+Mahindra XUV500 W6,Mahindra,Pune,2014,98811,Diesel,Manual,5.07,MH-14
+Mahindra XUV700 AX 7 LUXURY D AWD AT 7 STR,Mahindra,Pune,2023,35083,Diesel,Auto,19.63,MH-13
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Pune,2022,46751,Petrol,Auto,6.94,MH-14
+Mahindra XUV700 AX 5 D AT 7 STR,Mahindra,Pune,2022,78157,Diesel,Auto,14.82,MH-14
+Mahindra XUV300 W6 1.2 PETROL AMT,Mahindra,Pune,2022,38559,Petrol,Auto,7.14,MH-14
+Mahindra Thar CRDE 4X4 AC,Mahindra,Pune,2015,74229,Diesel,Manual,5.29,MH-49
+Mahindra Kuv100 K2 6 STR,Mahindra,Pune,2016,57888,Petrol,Manual,2.19,MH-12
+Mahindra Kuv100 K4 5 STR,Mahindra,Pune,2016,70617,CNG,Manual,2.21,MH-08
+Mahindra XUV500 W10,Mahindra,Pune,2017,44939,Diesel,Manual,9.17,MH-14
+Mahindra Kuv100 K8 6 STR DUAL TONE,Mahindra,Pune,2017,100511,Petrol,Manual,2.7,MH-14
+Mahindra XUV500 W9,Mahindra,Pune,2017,141094,Diesel,Manual,6.63,MH-40
+Mahindra Kuv100 K8 6 STR,Mahindra,Pune,2017,50821,Petrol,Manual,3.28,MH-12
+Mahindra MARAZZO M 6 + 7 STR,Mahindra,Pune,2021,79760,Diesel,Manual,6.59,MH-23
+Mahindra Kuv100 K6 5 STR,Mahindra,Pune,2016,70375,Petrol,Manual,2.8,MH-16
+Mahindra Kuv100 K6 PLUS 6 STR,Mahindra,Pune,2016,78211,Petrol,Manual,2.7,MH-12
+Mahindra XUV500 W6,Mahindra,Pune,2017,40182,Diesel,Manual,6.5,MH-43
+Mahindra XUV 3XO MX2 Pro 1.2 L TCMPFI AT,Mahindra,Pune,2024,49610,Petrol,Auto,7.91,MH-14
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2022,72207,Petrol,Manual,6.25,MH-03
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2015,140840,Petrol,Manual,2.94,MH-12
+Honda City 1.5L I-VTEC ZX CVT,Honda,Pune,2017,69107,Petrol,Auto,6.34,MH-01
+Honda Amaze 1.2L I-VTEC V CVT,Honda,Pune,2019,104187,Petrol,Auto,4.7,MH-12
+Honda Mobilio 1.5L I-VTEC V,Honda,Pune,2014,87475,Petrol,Manual,3.78,MH-12
+Honda Amaze 1.2L I-VTEC VX,Honda,Pune,2022,22668,Petrol,Manual,6.25,MH-12
+Honda City 1.5L I-VTEC ZX CVT,Honda,Pune,2019,45928,Petrol,Auto,6.6,MH-03
+Honda Amaze 1.2L I-VTEC VX CVT,Honda,Pune,2022,44067,Petrol,Auto,6.54,MH-14
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2016,71961,Petrol,Auto,4.52,MH-12
+Honda Amaze 1.2L I-VTEC S,Honda,Pune,2014,51723,Petrol,Manual,3.25,MH-12
+Honda Amaze 1.2L I-VTEC S,Honda,Pune,2016,50911,Petrol,Manual,3.02,MH-14
+Honda BR-V 1.5L I-VTEC VX,Honda,Pune,2016,97814,Petrol,Manual,4.7,BR-V
+Honda Brio S MT,Honda,Pune,2016,38146,Petrol,Manual,2.61,MH-16
+Honda Brio S MT,Honda,Pune,2014,61179,Petrol,Manual,2.44,MH-14
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2019,63357,Petrol,Auto,6.4,MH-12
+Honda Jazz 1.2L I-VTEC V AT,Honda,Pune,2016,87790,Petrol,Auto,4.0,MH-12
+Honda ELEVATE VX MT,Honda,Pune,2023,82587,Petrol,Manual,9.51,MH-09
+Honda City 1.5L I-VTEC VX,Honda,Pune,2015,32625,Petrol,Manual,4.77,MH-01
+Honda Civic 1.8L I-VTEC VX CVT,Honda,Pune,2019,37402,Petrol,Auto,9.93,MH-47
+Honda City 1.5L I-VTEC VX CVT,Honda,Pune,2014,90108,Petrol,Auto,3.85,MH-06
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Pune,2016,76827,Petrol,Auto,4.63,MH-03
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,56597,Petrol,Manual,3.73,MH-47
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2013,70482,Petrol,Manual,2.33,MH-01
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,37063,Petrol,Manual,3.8,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,104102,Petrol,Manual,3.59,MH-31
+Volkswagen Polo GT TSI SPORT AT,Volkswagen,Pune,2018,147473,Petrol,Auto,4.61,MH-12
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2018,24816,Petrol,Manual,5.1,MH-14
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Pune,2015,104545,Petrol,Manual,2.71,MH-27
+Volkswagen Polo COMFORTLINE 1.2L,Volkswagen,Pune,2015,70681,Petrol,Manual,3.03,MH-04
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2015,84600,Petrol,Manual,3.3,MH-12
+Volkswagen Polo HIGHLINE1.2L,Volkswagen,Pune,2016,61738,Petrol,Manual,3.3,MH-04
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2019,43707,Petrol,Manual,5.46,MH-31
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2019,127330,Petrol,Manual,4.72,MH-12
+Volkswagen Polo COMFORTLINE 1.0L MPI,Volkswagen,Pune,2019,37255,Petrol,Manual,5.42,MH-12
+Volkswagen Ameo HIGHLINE PLUS 1.5L AT 16 ALLOY,Volkswagen,Pune,2018,56129,Diesel,Auto,4.19,MH-49
+Volkswagen Ameo HIGHLINE1.2L,Volkswagen,Pune,2016,93648,Petrol,Manual,3.5,MH-12
+Volkswagen Vento COMFORTLINE 1.6,Volkswagen,Pune,2016,118186,Petrol,Manual,3.36,MH-43
+Volkswagen Polo HIGHLINE PLUS 1.0 16 ALLOY,Volkswagen,Pune,2018,47880,Petrol,Manual,5.09,MH-01
+Volkswagen TAIGUN TOPLINE 1.0 TSI AT,Volkswagen,Pune,2022,46609,Petrol,Auto,9.45,MH-15
+Volkswagen Polo TRENDLINE 1.2L PETROL,Volkswagen,Pune,2015,36628,Petrol,Manual,3.07,MH-31
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2017,55358,Petrol,Auto,2.52,MH-12
+Renault Kwid RXL 1.0,Renault,Pune,2021,44472,Petrol,Manual,2.52,MH-13
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2021,65447,Petrol,Auto,3.51,MH-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2017,76672,Petrol,Auto,2.53,MH-12
+Renault Kwid RXT 1.0 AMT,Renault,Pune,2024,34782,Petrol,Auto,4.24,MH-12
+Renault Kwid CLIMBER MT 1.0,Renault,Pune,2022,39140,Petrol,Manual,3.32,MH-16
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2019,57637,Petrol,Auto,2.5,MH-02
+Renault Kwid RXT 1.0 (O),Renault,Pune,2019,5676,Petrol,Manual,2.9,MH-02
+Renault Kwid CLIMBER 1.0 AMT,Renault,Pune,2017,47249,Petrol,Auto,2.3,MH-27
+Renault Kwid RXT 1.0 AMT (O),Renault,Pune,2018,52873,Petrol,Auto,2.6,MH-14
+Renault Kwid RXT 1.0 (O),Renault,Pune,2019,51014,Petrol,Manual,2.7,MH-02
+Renault Kwid CLIMBER 1.0 AMT,Renault,Pune,2017,26425,Petrol,Auto,2.73,MH-31
+Renault Kwid RXT 0.8,Renault,Pune,2015,29139,Petrol,Manual,1.93,MH-20
+Renault Kwid RXL,Renault,Pune,2016,26397,Petrol,Manual,2.15,MH-02
+Renault Duster RXZ 1.5 PETROL MT,Renault,Pune,2021,142961,Petrol,Manual,5.43,MH-10
+Renault Kwid RXT 0.8,Renault,Pune,2016,53162,Petrol,Manual,1.91,MH-43
+Renault Kwid CLIMBER 1.0,Renault,Pune,2019,59544,Petrol,Manual,2.91,MH-14
+Renault Kwid CLIMBER AMT 1.0,Renault,Pune,2022,23231,Petrol,Auto,3.82,MH-12
+Renault Kwid RXL,Renault,Pune,2021,39854,Petrol,Manual,2.88,MH-24
+Renault Kwid CLIMBER 1.0 AMT (O),Renault,Pune,2020,42294,Petrol,Auto,3.39,MH-14
