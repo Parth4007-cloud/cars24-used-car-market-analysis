@@ -30,7 +30,7 @@ Python, Requests, BeautifulSoup, Pandas, Matplotlib, Seaborn
 ![Fuel type comparison](charts/Fuel%20type%20comparison%20Box%20Plot.png)
 
 ### Correlation Heatmap
-![Correlation heatmap](charts/Median%20Price%20by%20City%20and%20Brand%20(₹ Lakh).png)
+![Correlation heatmap](charts/Median%20Price%20by%20City%20and%20Brand%20(₹%20Lakh).png)
 
 ## How to Run
 pip install -r requirements.txt
