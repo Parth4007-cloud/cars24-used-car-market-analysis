@@ -18,7 +18,7 @@ Python, Requests, BeautifulSoup, Pandas, Matplotlib, Seaborn
 ## Visualizations
 
 ### Price Distribution
-![Price distribution](charts/Average price by Top Car Names.png)
+![Price distribution](charts/Average%20price%20by%20Top%20Car%20Names.png)
 
 ### Cars by Brand
 ![Cars by brand](charts/Average price by Brands.png)
