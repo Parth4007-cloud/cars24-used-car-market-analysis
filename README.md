@@ -21,16 +21,16 @@ Python, Requests, BeautifulSoup, Pandas, Matplotlib, Seaborn
 ![Price distribution](charts/Average%20price%20by%20Top%20Car%20Names.png)
 
 ### Cars by Brand
-![Cars by brand](charts/Average price by Brands.png)
+![Cars by brand](charts/Average%20price%20by%20Brands.png)
 
 ### Average Price by City
-![Average price by city](charts/Average price by city.png)
+![Average price by city](charts/Average%20price%20by%20city.png)
 
 ### Fuel type comparison
-![Fuel type comparison](charts/Fuel type comparison Box Plot.png)
+![Fuel type comparison](charts/Fuel%20type%20comparison%20Box%20Plot.png)
 
 ### Correlation Heatmap
-![Correlation heatmap](charts/Median Price by City and Brand (₹ Lakh).png)
+![Correlation heatmap](charts/Median%20Price%20by%20City%20and%20Brand%20(₹ Lakh).png)
 
 ## How to Run
 pip install -r requirements.txt
